@@ -1,0 +1,8 @@
+column_id,value
+annotation_type,protocol_deviation
+annotation_type,qc_waiver
+annotation_type,data_note
+annotation_type,suspect_value
+annotation_type,correction_note
+annotation_status,active
+annotation_status,retracted

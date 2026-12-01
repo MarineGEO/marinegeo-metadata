@@ -1,0 +1,28 @@
+protocol,table_id,column_name,data_type,missing_values,uuid_identity,column_id
+Fouling Community Monitoring,fouling-monitoring-annotations-v1,annotation_id,STRING,fail,TRUE,annotation_id
+Fouling Community Monitoring,fouling-monitoring-annotations-v1,selector,STRING,fail,,annotation_selector
+Fouling Community Monitoring,fouling-monitoring-annotations-v1,column_name,STRING,allow,,annotation_column_name
+Fouling Community Monitoring,fouling-monitoring-annotations-v1,annotation_type,STRING,fail,,annotation_type
+Fouling Community Monitoring,fouling-monitoring-annotations-v1,rule_id,STRING,allow,,annotation_rule_id
+Fouling Community Monitoring,fouling-monitoring-annotations-v1,comment,STRING,fail,,annotation_comment
+Fouling Community Monitoring,fouling-monitoring-annotations-v1,author,STRING,fail,,annotation_author
+Fouling Community Monitoring,fouling-monitoring-annotations-v1,created_date,DATE,fail,,annotation_created_date
+Fouling Community Monitoring,fouling-monitoring-annotations-v1,status,STRING,fail,,annotation_status
+Oyster Reef Monitoring,oyster-monitoring-annotations-v1,annotation_id,STRING,fail,TRUE,annotation_id
+Oyster Reef Monitoring,oyster-monitoring-annotations-v1,selector,STRING,fail,,annotation_selector
+Oyster Reef Monitoring,oyster-monitoring-annotations-v1,column_name,STRING,allow,,annotation_column_name
+Oyster Reef Monitoring,oyster-monitoring-annotations-v1,annotation_type,STRING,fail,,annotation_type
+Oyster Reef Monitoring,oyster-monitoring-annotations-v1,rule_id,STRING,allow,,annotation_rule_id
+Oyster Reef Monitoring,oyster-monitoring-annotations-v1,comment,STRING,fail,,annotation_comment
+Oyster Reef Monitoring,oyster-monitoring-annotations-v1,author,STRING,fail,,annotation_author
+Oyster Reef Monitoring,oyster-monitoring-annotations-v1,created_date,DATE,fail,,annotation_created_date
+Oyster Reef Monitoring,oyster-monitoring-annotations-v1,status,STRING,fail,,annotation_status
+Seagrass Monitoring,seagrass-monitoring-annotations-v1,annotation_id,STRING,fail,TRUE,annotation_id
+Seagrass Monitoring,seagrass-monitoring-annotations-v1,selector,STRING,fail,,annotation_selector
+Seagrass Monitoring,seagrass-monitoring-annotations-v1,column_name,STRING,allow,,annotation_column_name
+Seagrass Monitoring,seagrass-monitoring-annotations-v1,annotation_type,STRING,fail,,annotation_type
+Seagrass Monitoring,seagrass-monitoring-annotations-v1,rule_id,STRING,allow,,annotation_rule_id
+Seagrass Monitoring,seagrass-monitoring-annotations-v1,comment,STRING,fail,,annotation_comment
+Seagrass Monitoring,seagrass-monitoring-annotations-v1,author,STRING,fail,,annotation_author
+Seagrass Monitoring,seagrass-monitoring-annotations-v1,created_date,DATE,fail,,annotation_created_date
+Seagrass Monitoring,seagrass-monitoring-annotations-v1,status,STRING,fail,,annotation_status

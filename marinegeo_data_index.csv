@@ -35,3 +35,6 @@ Seagrass Monitoring,2,Seagrass Epifauna,seagrass-epifauna-monitoring-v1,epifauna
 Seagrass Monitoring,2,Seagrass Macroalgae,seagrass-macroalgae-monitoring-v1,macroalgae,marinegeo-seagrass-monitoring/L2-data/seagrass-macroalgae-monitoring-v1,marinegeo-seagrass-monitoring/scripts/seagrass-macroalgae-monitoring-v1,github
 Seagrass Monitoring,2,Seagrass Leaf Measurements,seagrass-leaf-monitoring-v1,leaf,marinegeo-seagrass-monitoring/L2-data/seagrass-leaf-monitoring-v1,marinegeo-seagrass-monitoring/scripts/seagrass-leaf-monitoring-v1,github
 Seagrass Monitoring,2,Seagrass Sheath and Epibiont Measurements,sheath-and-epibiont-monitoring-v1,shoot_length,marinegeo-seagrass-monitoring/L2-data/sheath-and-epibiont-monitoring-v1,marinegeo-seagrass-monitoring/scripts/sheath-and-epibiont-monitoring-v1,github
+Fouling Panel Monitoring,2,Fouling Panel Annotations,fouling-monitoring-annotations-v1,annotations,marinegeo-fouling-monitoring/L2-data/annotations-v1,,github
+Oyster Reef Monitoring,2,Oyster Reef Annotations,oyster-monitoring-annotations-v1,annotations,marinegeo-oyster-monitoring/L2-data/annotations-v1,,github
+Seagrass Monitoring,2,Seagrass Annotations,seagrass-monitoring-annotations-v1,annotations,marinegeo-seagrass-monitoring/L2-data/annotations-v1,,github
