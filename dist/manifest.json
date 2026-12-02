@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-19T14:01:23Z",
+  "generated_at": "2026-12-02T16:21:05Z",
   "generator": "R/generate-metadata-dist.R",
   "bundles": {
     "qc-metadata": {
@@ -145,8 +145,8 @@
     },
     "sites": {
       "path": "dist/sites.json",
-      "sha256": "62d637b605f48ec547eed2d55ff9da74f460ac88f6f2fdcfcac3a805705a2870",
-      "bytes": 54305,
+      "sha256": "4b8153faeb3d71f1a422b8e735794cfbff0ad88d5f6b27994a18165781b9b2f8",
+      "bytes": 54357,
       "tables": {
         "partner_codes": {
           "rows": 73,
@@ -384,7 +384,7 @@
     "sites-and-partners/site-names/USA-CHS_locations.csv": "b97234b23ac13e52ed8df27174b7a24bfec8543e9657a7c2b747ab451282c867",
     "sites-and-partners/site-names/USA-IRL_locations.csv": "0b4d23fc2328b884a52702d55bfa25f776ad5feeee46007faae6db3dbe4f3bbe",
     "sites-and-partners/site-names/USA-LIS_locations.csv": "9253d703be2b89b1bd8b3470688a1c1043df3bb04403a3165b26f6b7c8cb87c1",
-    "sites-and-partners/site-names/USA-MDA_locations.csv": "dde00e1c9f7bd3dd5f9c62b92d6846a4cedd2ec72c997cb745b6201d3b7dc79e",
+    "sites-and-partners/site-names/USA-MDA_locations.csv": "ec3358d9ad232f0bcfef3efbc0327002952f9fa77ba0fc9b08fea3d3b7e3a0c4",
     "sites-and-partners/site-names/USA-SFB_locations.csv": "73c189419676d9c1fb1271549df7cc82487fe51e6330209a02fefdf3fbc59779",
     "sites-and-partners/site-names/USA-TXS_locations.csv": "2c247ebbb86fa598629b7209e1879a155426e6c1b0b43902147ad775e156bed3",
     "sites-and-partners/site-names/USA-VAY_locations.csv": "136450fe33db017587e74fee78b62a1532a42b80c05a5293ad479c7465725d04",

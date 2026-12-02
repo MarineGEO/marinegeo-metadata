@@ -1,18 +1,18 @@
 partner_code,site_code,site_name,habitat,latitude,longitude
-USA-MDA,BIB-001,Big Island BS,bare sediment,NA,NA
-USA-MDA,BIC-001,Big Island CWD,coarse woody debris,NA,NA
+USA-MDA,BIB-001,Big Island BS,bare sediment,38.88194,-76.53767
+USA-MDA,BIC-001,Big Island CWD,coarse woody debris,38.88377,-76.53638
 USA-MDA,CCS-002,Cadle Creek SAV,seagrass,38.879558333333335,-76.51483
 USA-MDA,CBB-001,Canninghouse Bay BS,bare sediment,NA,NA
 USA-MDA,CBC-002,Canninghouse Bay CWD,coarse woody debris,NA,NA
 USA-MDA,CBS-005,Canninghouse Bay SAV,seagrass,38.87529037142857,-76.49700291
-USA-MDA,FPB-001,Fox Point BS,bare sediment,NA,NA
-USA-MDA,FPC-001,Fox Point CWD,coarse woody debris,NA,NA
+USA-MDA,FPB-001,Fox Point BS,bare sediment,38.88197,-76.54450
+USA-MDA,FPC-001,Fox Point CWD,coarse woody debris,38.88196,-76.54414
 USA-MDA,FPS-001,Fox Point SAV,seagrass,NA,NA
 USA-MDA,GCM-001,GCREW Marsh,salt marsh,NA,NA
 USA-MDA,GBO-001,Glebe Bay Oyster,oyster reef,NA,NA
 USA-MDA,RRM-001,Rhode River Marsh,salt marsh,NA,NA
-USA-MDA,SCB-001,Sellman Creek BS,bare sediment,NA,NA
-USA-MDA,SCC-001,Sellman Creek CWD,coarse woody debris,NA,NA
+USA-MDA,SCB-001,Sellman Creek BS,bare sediment,38.84426,-76.53461
+USA-MDA,SCC-001,Sellman Creek CWD,coarse woody debris,38.89440,-76.53506
 USA-MDA,SCM-001,Sellman Creek Marsh,salt marsh,NA,NA
 USA-MDA,SCS-001,Sellman Creek SAV,seagrass,38.89419,-76.53438625
 USA-MDA,SED-001,SERC Dock,artificial,NA,NA
