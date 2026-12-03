@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T16:21:05Z",
+  "generated_at": "2026-12-03T13:43:28Z",
   "generator": "R/generate-metadata-dist.R",
   "bundles": {
     "qc-metadata": {
@@ -145,8 +145,8 @@
     },
     "sites": {
       "path": "dist/sites.json",
-      "sha256": "4b8153faeb3d71f1a422b8e735794cfbff0ad88d5f6b27994a18165781b9b2f8",
-      "bytes": 54357,
+      "sha256": "7de0ee82394977c48e74afb0ab64e7f977ef5551793cd3be6856b455991a21cb",
+      "bytes": 55141,
       "tables": {
         "partner_codes": {
           "rows": 73,
