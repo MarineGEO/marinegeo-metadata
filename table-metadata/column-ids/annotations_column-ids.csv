@@ -1,0 +1,10 @@
+column_id,label,definition,unit
+annotation_id,Annotation id,Random UUID assigned once when the annotation is written.,
+annotation_selector,Annotation selector,"Canonical col=value;col=value key set (sorted keys, AND-joined) naming the L2 rows the annotation applies to.",
+annotation_column_name,Annotated column,Optional. The one L2 column the annotation is about.,
+annotation_type,Annotation type,,
+annotation_rule_id,Waived QC rule id,Optional. Limits a qc_waiver to one QC rule.,
+annotation_comment,Annotation comment,,
+annotation_author,Annotation author,,
+annotation_created_date,Annotation created date,,
+annotation_status,Annotation status,,
