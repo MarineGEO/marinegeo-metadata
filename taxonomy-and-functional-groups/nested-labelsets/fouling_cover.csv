@@ -181,6 +181,7 @@ Pectininae,Pectinidae,urn:lsid:marinespecies.org:taxname:393857,NA,NA,Subfamily,
 Pedinae,Pectinidae,urn:lsid:marinespecies.org:taxname:510739,NA,NA,Subfamily,NA,fouling
 Anomia,Anomiidae,urn:lsid:marinespecies.org:taxname:137650,NA,NA,Genus,NA,fouling
 Astartinae,Astartidae,urn:lsid:marinespecies.org:taxname:1817149,NA,NA,Subfamily,NA,fouling
+Laevicardiinae,Cardiidae,urn:lsid:marinespecies.org:taxname:246145,NA,NA,Subfamily,NA,fouling
 Lymnocardiinae,Cardiidae,urn:lsid:marinespecies.org:taxname:381865,NA,NA,Subfamily,NA,fouling
 Tellininae,Tellinidae,urn:lsid:marinespecies.org:taxname:225468,NA,NA,Subfamily,NA,fouling
 Macominae,Tellinidae,urn:lsid:marinespecies.org:taxname:225471,NA,NA,Subfamily,NA,fouling
@@ -340,6 +341,7 @@ Amusiini,Pectininae,urn:lsid:marinespecies.org:taxname:1150154,NA,NA,Tribe,NA,fo
 Mimachlamydini,Pedinae,urn:lsid:marinespecies.org:taxname:393722,NA,NA,Tribe,NA,fouling
 Anomia simplex,Anomia,urn:lsid:marinespecies.org:taxname:156737,NA,NA,Species,NA,fouling
 Astarte,Astartinae,urn:lsid:marinespecies.org:taxname:137683,NA,NA,Genus,NA,fouling
+Laevicardium,Laevicardiinae,urn:lsid:marinespecies.org:taxname:137738,NA,NA,Genus,NA,fouling
 Cerastodermatini,Lymnocardiinae,urn:lsid:marinespecies.org:taxname:1496553,NA,NA,Tribe,NA,fouling
 Tellina,Tellininae,urn:lsid:marinespecies.org:taxname:138533,NA,NA,Genus,NA,fouling
 Angulus,Tellininae,urn:lsid:marinespecies.org:taxname:146491,NA,NA,Genus,NA,fouling
@@ -359,6 +361,7 @@ Lima scabra,Lima,urn:lsid:marinespecies.org:taxname:582489,NA,NA,Species,NA,foul
 Ctenoides scaber,Ctenoides,urn:lsid:marinespecies.org:taxname:420747,NA,NA,Species,NA,fouling
 Ctenoides scabra,Ctenoides,urn:lsid:marinespecies.org:taxname:505429,NA,NA,Species,NA,fouling
 Cumingia mutica,Cumingia,urn:lsid:marinespecies.org:taxname:507258,NA,NA,Species,NA,fouling
+Tagelus divisus,Tagelus,urn:lsid:marinespecies.org:taxname:156999,NA,NA,Species,NA,fouling
 Tagelus plebeius,Tagelus,urn:lsid:marinespecies.org:taxname:157001,NA,NA,Species,NA,fouling
 Solemya,Solemyinae,urn:lsid:marinespecies.org:taxname:138514,NA,NA,Genus,NA,fouling
 Chama sarda,Chama,urn:lsid:marinespecies.org:taxname:420819,NA,NA,Species,NA,fouling
@@ -506,6 +509,7 @@ Nodipecten,Decatopectinini,urn:lsid:marinespecies.org:taxname:138321,NA,NA,Genus
 Argopecten,Aequipectinini,urn:lsid:marinespecies.org:taxname:156816,NA,NA,Genus,NA,fouling
 Euvola,Amusiini,urn:lsid:marinespecies.org:taxname:205700,NA,NA,Genus,NA,fouling
 Mimachlamys,Mimachlamydini,urn:lsid:marinespecies.org:taxname:236718,NA,NA,Genus,NA,fouling
+Laevicardium mortoni,Laevicardium,urn:lsid:marinespecies.org:taxname:156782,NA,NA,Species,NA,fouling
 Cerastoderma,Cerastodermatini,urn:lsid:marinespecies.org:taxname:137735,NA,NA,Genus,NA,fouling
 Angulus texanus,Angulus,urn:lsid:marinespecies.org:taxname:420862,NA,NA,Species,NA,fouling
 Ameritella mitchelli,Ameritella,urn:lsid:marinespecies.org:taxname:878513,NA,NA,Species,NA,fouling
@@ -514,6 +518,7 @@ Macoma balthica,Macoma,urn:lsid:marinespecies.org:taxname:141579,NA,NA,Species,N
 Austromacoma constricta,Austromacoma,urn:lsid:marinespecies.org:taxname:880005,NA,NA,Species,NA,fouling
 Mercenaria mercenaria,Mercenaria,urn:lsid:marinespecies.org:taxname:141919,NA,NA,Species,NA,fouling
 Chione cancellata,Chione,urn:lsid:marinespecies.org:taxname:397040,NA,NA,Species,NA,fouling
+Chione elevata,Chione,urn:lsid:marinespecies.org:taxname:420932,NA,NA,Species,NA,fouling
 Gemma gemma,Gemma,urn:lsid:marinespecies.org:taxname:156803,NA,NA,Species,NA,fouling
 Sphenia fragilis,Sphenia,urn:lsid:marinespecies.org:taxname:420973,NA,NA,Species,NA,fouling
 Solemya pusilla,Solemya,urn:lsid:marinespecies.org:taxname:507129,NA,NA,Species,NA,fouling
@@ -603,6 +608,7 @@ Halimedineae,Bryopsidales,urn:lsid:marinespecies.org:taxname:1649443,NA,NA,Subor
 Bryopsidineae,Bryopsidales,urn:lsid:marinespecies.org:taxname:1649444,NA,NA,Suborder,NA,fouling
 Anadyomenaceae,Cladophorales,urn:lsid:marinespecies.org:taxname:143686,NA,NA,Family,NA,fouling
 Cladophoraceae,Cladophorales,urn:lsid:marinespecies.org:taxname:143687,NA,NA,Family,NA,fouling
+Siphonocladaceae,Cladophorales,urn:lsid:marinespecies.org:taxname:143779,NA,NA,Family,NA,fouling
 Valoniaceae,Cladophorales,urn:lsid:marinespecies.org:taxname:143780,NA,NA,Family,NA,fouling
 Ulotrichaceae,Ulotrichales,urn:lsid:marinespecies.org:taxname:143790,NA,NA,Family,NA,fouling
 Ulvaceae,Ulvales,urn:lsid:marinespecies.org:taxname:143794,NA,NA,Family,NA,fouling
@@ -616,11 +622,13 @@ Ascophyllum,Fucaceae,urn:lsid:marinespecies.org:taxname:144128,NA,NA,Genus,NA,fo
 Fucus,Fucaceae,urn:lsid:marinespecies.org:taxname:144129,NA,NA,Genus,NA,fouling
 Cystoseira,Sargassaceae,urn:lsid:marinespecies.org:taxname:144126,NA,NA,Genus,NA,fouling
 Sargassum,Sargassaceae,urn:lsid:marinespecies.org:taxname:144132,NA,NA,Genus,NA,fouling
+Turbinaria,Sargassaceae,urn:lsid:marinespecies.org:taxname:206630,NA,NA,Genus,NA,fouling
 Abylinae,Abylidae,urn:lsid:marinespecies.org:taxname:709060,NA,NA,Subfamily,NA,fouling
 Millepora,Milleporidae,urn:lsid:marinespecies.org:taxname:205902,NA,NA,Genus,NA,fouling
 Bougainvillia,Bougainvilliidae,urn:lsid:marinespecies.org:taxname:117015,NA,NA,Genus,NA,fouling
 Eudendrium,Eudendriidae,urn:lsid:marinespecies.org:taxname:117093,NA,NA,Genus,NA,fouling
 Stylaster,Stylasteridae,urn:lsid:marinespecies.org:taxname:117246,NA,NA,Genus,NA,fouling
+Obelia longissima,Obelia,urn:lsid:marinespecies.org:taxname:117389,NA,NA,Species,NA,fouling
 Kirchenpaueria,Kirchenpaueriidae,urn:lsid:marinespecies.org:taxname:117125,NA,NA,Genus,NA,fouling
 Sertularia,Sertulariidae,urn:lsid:marinespecies.org:taxname:117234,NA,NA,Genus,NA,fouling
 Tridentata,Sertulariidae,urn:lsid:marinespecies.org:taxname:152168,NA,NA,Genus,NA,fouling
@@ -659,6 +667,8 @@ Halimedaceae,Halimedineae,urn:lsid:marinespecies.org:taxname:368715,NA,NA,Family
 Bryopsidaceae,Bryopsidineae,urn:lsid:marinespecies.org:taxname:143666,NA,NA,Family,NA,fouling
 Anadyomene,Anadyomenaceae,urn:lsid:marinespecies.org:taxname:143992,NA,NA,Genus,NA,fouling
 Chaetomorpha,Cladophoraceae,urn:lsid:marinespecies.org:taxname:143995,NA,NA,Genus,NA,fouling
+Cladophora,Cladophoraceae,urn:lsid:marinespecies.org:taxname:143996,NA,NA,Genus,NA,fouling
+Dictyosphaeria,Siphonocladaceae,urn:lsid:marinespecies.org:taxname:144265,NA,NA,Genus,NA,fouling
 Valonia,Valoniaceae,urn:lsid:marinespecies.org:taxname:144267,NA,NA,Genus,NA,fouling
 Ulothrix,Ulotrichaceae,urn:lsid:marinespecies.org:taxname:144287,NA,NA,Genus,NA,fouling
 Percursaria,Ulvaceae,urn:lsid:marinespecies.org:taxname:144295,NA,NA,Genus,NA,fouling
@@ -671,6 +681,7 @@ Dictyota,Dictyoteae,urn:lsid:marinespecies.org:taxname:144086,NA,NA,Genus,NA,fou
 Canistrocarpus,Dictyoteae,urn:lsid:marinespecies.org:taxname:369437,NA,NA,Genus,NA,fouling
 Ectocarpus siliculosus,Ectocarpus,urn:lsid:marinespecies.org:taxname:145410,NA,NA,Species,NA,fouling
 Colpomenia,Hydroclathreae,urn:lsid:marinespecies.org:taxname:144253,NA,NA,Genus,NA,fouling
+Hydroclathrus,Hydroclathreae,urn:lsid:marinespecies.org:taxname:144255,NA,NA,Genus,NA,fouling
 Fucus serratus,Fucus,urn:lsid:marinespecies.org:taxname:145546,NA,NA,Species,NA,fouling
 Abyla,Abylinae,urn:lsid:marinespecies.org:taxname:135351,NA,NA,Genus,NA,fouling
 Millepora alcicornis,Millepora,urn:lsid:marinespecies.org:taxname:210726,NA,NA,Species,NA,fouling
@@ -728,10 +739,12 @@ Dasycladeae,Dasycladoideae,urn:lsid:marinespecies.org:taxname:1633706,NA,NA,Trib
 Batophoreae,Dasycladoideae,urn:lsid:marinespecies.org:taxname:1635736,NA,NA,Tribe,NA,fouling
 Acetabularia acetabulum,Acetabularia,urn:lsid:marinespecies.org:taxname:494795,NA,NA,Species,NA,fouling
 Lobophora variegata,Lobophora,urn:lsid:marinespecies.org:taxname:145381,NA,NA,Species,NA,fouling
+Padina gymnospora,Padina,urn:lsid:marinespecies.org:taxname:145384,NA,NA,Species,NA,fouling
 Padina pavonica,Padina,urn:lsid:marinespecies.org:taxname:145385,NA,NA,Species,NA,fouling
 Dictyota dichotoma,Dictyota,urn:lsid:marinespecies.org:taxname:145367,NA,NA,Species,NA,fouling
 Canistrocarpus cervicornis,Canistrocarpus,urn:lsid:marinespecies.org:taxname:377141,NA,NA,Species,NA,fouling
 Colpomenia sinuosa,Colpomenia,urn:lsid:marinespecies.org:taxname:145857,NA,NA,Species,NA,fouling
+Hydroclathrus clathratus,Hydroclathrus,urn:lsid:marinespecies.org:taxname:145861,NA,NA,Species,NA,fouling
 Mycale (Carmia) microsigmatosa,Mycale (Carmia),urn:lsid:marinespecies.org:taxname:168590,NA,NA,Species,NA,fouling
 Geodia,Geodiinae,urn:lsid:marinespecies.org:taxname:132005,NA,NA,Genus,NA,fouling
 Balanus,Balaninae,urn:lsid:marinespecies.org:taxname:106122,NA,NA,Genus,NA,fouling

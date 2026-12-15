@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T20:10:28Z",
+  "generated_at": "2026-12-15T14:53:52Z",
   "generator": "R/generate-metadata-dist.R",
   "bundles": {
     "qc-metadata": {
@@ -243,8 +243,8 @@
     },
     "taxonomy": {
       "path": "dist/taxonomy.json",
-      "sha256": "eb2d1c2155a84775dcd72fc01358580b49e95cf0de55232226345657b5fc2063",
-      "bytes": 1686419,
+      "sha256": "ba4df9019f1ae29c09380592198c1506bd9998a0b12dff5f0e092f1697155a40",
+      "bytes": 1703856,
       "tables": {
         "observation_lookup": {
           "rows": 1731,
@@ -260,7 +260,7 @@
           ]
         },
         "taxonomic_lookup": {
-          "rows": 3244,
+          "rows": 3266,
           "columns": [
             {
               "name": "scientific_id",
@@ -285,7 +285,7 @@
           ]
         },
         "nested_labelsets": {
-          "rows": 5043,
+          "rows": 5114,
           "columns": [
             {
               "name": "from",
@@ -392,13 +392,13 @@
     "sites-and-partners/site-names/USA-TXS_locations.csv": "2c247ebbb86fa598629b7209e1879a155426e6c1b0b43902147ad775e156bed3",
     "sites-and-partners/site-names/USA-VAY_locations.csv": "136450fe33db017587e74fee78b62a1532a42b80c05a5293ad479c7465725d04",
     "sites-and-partners/site-names/USA-WAS_locations.csv": "d4ada93de797bcd4c9db2a6061013a1ccbfaf585047713debba0b737f013e0b8",
-    "taxonomy-and-functional-groups/nested-labelsets/fouling_cover.csv": "3111d067413c0dd8d2f0a003d12e121485ad53d29af3d1f144e9b36a8320f803",
+    "taxonomy-and-functional-groups/nested-labelsets/fouling_cover.csv": "13edf4e51f46fef5d22a15c6758a6aa1b7c9a5a8a25e38360b43b66119018e0b",
     "taxonomy-and-functional-groups/nested-labelsets/oyster_composition.csv": "d3741ee45d0539aa7c3a1ef4f44aafb0731926ebf8fb2257d5a9c804446b4d18",
-    "taxonomy-and-functional-groups/nested-labelsets/oyster_density.csv": "26f5909a13262af68a3f712190f04887484238a1ca4bc7955650228a0e0491bf",
+    "taxonomy-and-functional-groups/nested-labelsets/oyster_density.csv": "cae70ce5b6725f8fb4ff23d0f19a85aec8d054934ce09b27d85d2af628c0829f",
     "taxonomy-and-functional-groups/nested-labelsets/reef_life_survey.csv": "6cd224c480fe6ebced57093722c353881f4fd953f2b1e9b3b40b9ffec49c56b5",
     "taxonomy-and-functional-groups/nested-labelsets/vegetation.csv": "26c12e36a3f1f884340d6ad2ed500724a6300199f8f06ded20493881d59aa3f2",
     "taxonomy-and-functional-groups/observation-lookup/marinegeo_observation_ids.csv": "d56d81f9068a459bc8eab42b42b751ea3f1f8740a0cefb86fffbee4df68c498c",
-    "taxonomy-and-functional-groups/taxonomic-lookup/marinegeo_taxonomic_lookup.csv": "b7a2e39b3becbecf6c83d972698179425b18de125982416b9982d8af365f97f0",
+    "taxonomy-and-functional-groups/taxonomic-lookup/marinegeo_taxonomic_lookup.csv": "448863d9a22aeb30c37bb3ed847c8065129351313206ed8bf0b6338e743941ad",
     "marinegeo_data_index.csv": "ba1fb4708848d5f7627b99c1eb53b6d5205d858c51d157e696225e14a763b7ae"
   }
 }

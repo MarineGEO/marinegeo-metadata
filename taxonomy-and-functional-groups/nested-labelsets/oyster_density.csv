@@ -11,6 +11,7 @@ Arcidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:208,NA,NA,Family,
 Mytilidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:211,NA,NA,Family,NA,oyster_density
 Pectinidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:213,NA,NA,Family,NA,oyster_density
 Anomiidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:214,NA,NA,Family,NA,oyster_density
+Lucinidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:218,NA,NA,Family,NA,oyster_density
 Lasaeidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:222,NA,NA,Family,NA,oyster_density
 Astartidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:228,NA,NA,Family,NA,oyster_density
 Cardiidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:229,NA,NA,Family,NA,oyster_density
@@ -19,6 +20,7 @@ Donacidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:236,NA,NA,Famil
 Veneridae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:243,NA,NA,Family,NA,oyster_density
 Myidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:247,NA,NA,Family,NA,oyster_density
 Hiatellidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:251,NA,NA,Family,NA,oyster_density
+Pteriidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:1775,NA,NA,Family,NA,oyster_density
 Pinnidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:1776,NA,NA,Family,NA,oyster_density
 Limidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:1778,NA,NA,Family,NA,oyster_density
 Semelidae,Non-oyster bivalves,urn:lsid:marinespecies.org:taxname:1781,NA,NA,Family,NA,oyster_density
@@ -49,6 +51,7 @@ Pectininae,Pectinidae,urn:lsid:marinespecies.org:taxname:393857,NA,NA,Subfamily,
 Pedinae,Pectinidae,urn:lsid:marinespecies.org:taxname:510739,NA,NA,Subfamily,NA,oyster_density
 Anomia,Anomiidae,urn:lsid:marinespecies.org:taxname:137650,NA,NA,Genus,NA,oyster_density
 Astartinae,Astartidae,urn:lsid:marinespecies.org:taxname:1817149,NA,NA,Subfamily,NA,oyster_density
+Laevicardiinae,Cardiidae,urn:lsid:marinespecies.org:taxname:246145,NA,NA,Subfamily,NA,oyster_density
 Lymnocardiinae,Cardiidae,urn:lsid:marinespecies.org:taxname:381865,NA,NA,Subfamily,NA,oyster_density
 Tellininae,Tellinidae,urn:lsid:marinespecies.org:taxname:225468,NA,NA,Subfamily,NA,oyster_density
 Macominae,Tellinidae,urn:lsid:marinespecies.org:taxname:225471,NA,NA,Subfamily,NA,oyster_density
@@ -102,6 +105,7 @@ Amusiini,Pectininae,urn:lsid:marinespecies.org:taxname:1150154,NA,NA,Tribe,NA,oy
 Mimachlamydini,Pedinae,urn:lsid:marinespecies.org:taxname:393722,NA,NA,Tribe,NA,oyster_density
 Anomia simplex,Anomia,urn:lsid:marinespecies.org:taxname:156737,NA,NA,Species,NA,oyster_density
 Astarte,Astartinae,urn:lsid:marinespecies.org:taxname:137683,NA,NA,Genus,NA,oyster_density
+Laevicardium,Laevicardiinae,urn:lsid:marinespecies.org:taxname:137738,NA,NA,Genus,NA,oyster_density
 Cerastodermatini,Lymnocardiinae,urn:lsid:marinespecies.org:taxname:1496553,NA,NA,Tribe,NA,oyster_density
 Tellina,Tellininae,urn:lsid:marinespecies.org:taxname:138533,NA,NA,Genus,NA,oyster_density
 Angulus,Tellininae,urn:lsid:marinespecies.org:taxname:146491,NA,NA,Genus,NA,oyster_density
@@ -116,10 +120,12 @@ Mya,Myinae,urn:lsid:marinespecies.org:taxname:138211,NA,NA,Genus,NA,oyster_densi
 Sphenia,Cryptomyinae,urn:lsid:marinespecies.org:taxname:138212,NA,NA,Genus,NA,oyster_density
 Pinna nobilis,Pinna,urn:lsid:marinespecies.org:taxname:140780,NA,NA,Species,NA,oyster_density
 Pinna carnea,Pinna,urn:lsid:marinespecies.org:taxname:420742,NA,NA,Species,NA,oyster_density
+Lima caribaea,Lima,urn:lsid:marinespecies.org:taxname:420749,NA,NA,Species,NA,oyster_density
 Lima scabra,Lima,urn:lsid:marinespecies.org:taxname:582489,NA,NA,Species,NA,oyster_density
 Ctenoides scaber,Ctenoides,urn:lsid:marinespecies.org:taxname:420747,NA,NA,Species,NA,oyster_density
 Ctenoides scabra,Ctenoides,urn:lsid:marinespecies.org:taxname:505429,NA,NA,Species,NA,oyster_density
 Cumingia mutica,Cumingia,urn:lsid:marinespecies.org:taxname:507258,NA,NA,Species,NA,oyster_density
+Tagelus divisus,Tagelus,urn:lsid:marinespecies.org:taxname:156999,NA,NA,Species,NA,oyster_density
 Tagelus plebeius,Tagelus,urn:lsid:marinespecies.org:taxname:157001,NA,NA,Species,NA,oyster_density
 Solemya,Solemyinae,urn:lsid:marinespecies.org:taxname:138514,NA,NA,Genus,NA,oyster_density
 Chama sarda,Chama,urn:lsid:marinespecies.org:taxname:420819,NA,NA,Species,NA,oyster_density
@@ -170,6 +176,7 @@ Nodipecten,Decatopectinini,urn:lsid:marinespecies.org:taxname:138321,NA,NA,Genus
 Argopecten,Aequipectinini,urn:lsid:marinespecies.org:taxname:156816,NA,NA,Genus,NA,oyster_density
 Euvola,Amusiini,urn:lsid:marinespecies.org:taxname:205700,NA,NA,Genus,NA,oyster_density
 Mimachlamys,Mimachlamydini,urn:lsid:marinespecies.org:taxname:236718,NA,NA,Genus,NA,oyster_density
+Laevicardium mortoni,Laevicardium,urn:lsid:marinespecies.org:taxname:156782,NA,NA,Species,NA,oyster_density
 Cerastoderma,Cerastodermatini,urn:lsid:marinespecies.org:taxname:137735,NA,NA,Genus,NA,oyster_density
 Angulus texanus,Angulus,urn:lsid:marinespecies.org:taxname:420862,NA,NA,Species,NA,oyster_density
 Ameritella mitchelli,Ameritella,urn:lsid:marinespecies.org:taxname:878513,NA,NA,Species,NA,oyster_density
@@ -178,6 +185,7 @@ Macoma balthica,Macoma,urn:lsid:marinespecies.org:taxname:141579,NA,NA,Species,N
 Austromacoma constricta,Austromacoma,urn:lsid:marinespecies.org:taxname:880005,NA,NA,Species,NA,oyster_density
 Mercenaria mercenaria,Mercenaria,urn:lsid:marinespecies.org:taxname:141919,NA,NA,Species,NA,oyster_density
 Chione cancellata,Chione,urn:lsid:marinespecies.org:taxname:397040,NA,NA,Species,NA,oyster_density
+Chione elevata,Chione,urn:lsid:marinespecies.org:taxname:420932,NA,NA,Species,NA,oyster_density
 Gemma gemma,Gemma,urn:lsid:marinespecies.org:taxname:156803,NA,NA,Species,NA,oyster_density
 Sphenia fragilis,Sphenia,urn:lsid:marinespecies.org:taxname:420973,NA,NA,Species,NA,oyster_density
 Solemya pusilla,Solemya,urn:lsid:marinespecies.org:taxname:507129,NA,NA,Species,NA,oyster_density
@@ -219,6 +227,7 @@ Clathrinida,Calcinea,urn:lsid:marinespecies.org:taxname:131593,NA,NA,Order,NA,oy
 Dendroceratida,Keratosa,urn:lsid:marinespecies.org:taxname:131594,NA,NA,Order,NA,oyster_density
 Haplosclerida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:131598,NA,NA,Order,NA,oyster_density
 Poecilosclerida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:131599,NA,NA,Order,NA,oyster_density
+Agelasida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:164813,NA,NA,Order,NA,oyster_density
 Tetractinellida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:597812,NA,NA,Order,NA,oyster_density
 Biemnida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:736911,NA,NA,Order,NA,oyster_density
 Clionaida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:845506,NA,NA,Order,NA,oyster_density
@@ -247,9 +256,11 @@ Perophoridae,Phlebobranchia,urn:lsid:marinespecies.org:taxname:103447,NA,NA,Fami
 Molgulidae,Stolidobranchia,urn:lsid:marinespecies.org:taxname:103448,NA,NA,Family,NA,oyster_density
 Pyuridae,Stolidobranchia,urn:lsid:marinespecies.org:taxname:103449,NA,NA,Family,NA,oyster_density
 Styelidae,Stolidobranchia,urn:lsid:marinespecies.org:taxname:103450,NA,NA,Family,NA,oyster_density
+Spirorbini,Spirorbinae,urn:lsid:marinespecies.org:taxname:719188,NA,NA,Tribe,NA,oyster_density
 Filograna,Filograninae,urn:lsid:marinespecies.org:taxname:129563,NA,NA,Genus,NA,oyster_density
 Salmacina,Filograninae,urn:lsid:marinespecies.org:taxname:129578,NA,NA,Genus,NA,oyster_density
 Serpulini,Serpulinae,urn:lsid:marinespecies.org:taxname:1647419,NA,NA,Tribe,NA,oyster_density
+Ficopomatini,Serpulinae,urn:lsid:marinespecies.org:taxname:1647424,NA,NA,Tribe,NA,oyster_density
 Bispira,Sabellinae,urn:lsid:marinespecies.org:taxname:129523,NA,NA,Genus,NA,oyster_density
 Branchiomma,Sabellinae,urn:lsid:marinespecies.org:taxname:129524,NA,NA,Genus,NA,oyster_density
 Parasabella,Sabellinae,urn:lsid:marinespecies.org:taxname:325958,NA,NA,Genus,NA,oyster_density
@@ -331,12 +342,14 @@ Tateidae,Truncatelloidea,urn:lsid:marinespecies.org:taxname:722759,NA,NA,Family,
 Nacellidae,Nacelloidea,urn:lsid:marinespecies.org:taxname:23075,NA,NA,Family,NA,oyster_density
 Lottiidae,Lottioidea,urn:lsid:marinespecies.org:taxname:7173,NA,NA,Family,NA,oyster_density
 Eoacmaeidae,Lottioidea,urn:lsid:marinespecies.org:taxname:411583,NA,NA,Family,NA,oyster_density
+Amphoriscidae,Leucosolenida,urn:lsid:marinespecies.org:taxname:131613,NA,NA,Family,NA,oyster_density
 Syconidae,Leucosolenida,urn:lsid:marinespecies.org:taxname:1447711,NA,NA,Family,NA,oyster_density
 Clathrinidae,Clathrinida,urn:lsid:marinespecies.org:taxname:131619,NA,NA,Family,NA,oyster_density
 Darwinellidae,Dendroceratida,urn:lsid:marinespecies.org:taxname:131623,NA,NA,Family,NA,oyster_density
 Chalinidae,Haplosclerida,urn:lsid:marinespecies.org:taxname:131636,NA,NA,Family,NA,oyster_density
 Mycalidae,Poecilosclerida,urn:lsid:marinespecies.org:taxname:131649,NA,NA,Family,NA,oyster_density
 Tedaniidae,Poecilosclerida,urn:lsid:marinespecies.org:taxname:131659,NA,NA,Family,NA,oyster_density
+Hymerhabdiidae,Agelasida,urn:lsid:marinespecies.org:taxname:598619,NA,NA,Family,NA,oyster_density
 Astrophorina,Tetractinellida,urn:lsid:marinespecies.org:taxname:131602,NA,NA,Suborder,NA,oyster_density
 Biemnidae,Biemnida,urn:lsid:marinespecies.org:taxname:150266,NA,NA,Family,NA,oyster_density
 Clionaidae,Clionaida,urn:lsid:marinespecies.org:taxname:170417,NA,NA,Family,NA,oyster_density
@@ -374,6 +387,7 @@ Clavelina,Clavelinidae,urn:lsid:marinespecies.org:taxname:103453,NA,NA,Genus,NA,
 Didemnum,Didemnidae,urn:lsid:marinespecies.org:taxname:103456,NA,NA,Genus,NA,oyster_density
 Diplosoma,Didemnidae,urn:lsid:marinespecies.org:taxname:103457,NA,NA,Genus,NA,oyster_density
 Lissoclinum,Didemnidae,urn:lsid:marinespecies.org:taxname:103459,NA,NA,Genus,NA,oyster_density
+Trididemnum,Didemnidae,urn:lsid:marinespecies.org:taxname:103461,NA,NA,Genus,NA,oyster_density
 Eudistoma,Polycitoridae,urn:lsid:marinespecies.org:taxname:103465,NA,NA,Genus,NA,oyster_density
 Aplidium,Polyclinidae,urn:lsid:marinespecies.org:taxname:103471,NA,NA,Genus,NA,oyster_density
 Polyclinum,Polyclinidae,urn:lsid:marinespecies.org:taxname:103474,NA,NA,Genus,NA,oyster_density
@@ -391,8 +405,11 @@ Botryllus,Styelidae,urn:lsid:marinespecies.org:taxname:103529,NA,NA,Genus,NA,oys
 Polyandrocarpa,Styelidae,urn:lsid:marinespecies.org:taxname:103537,NA,NA,Genus,NA,oyster_density
 Styela,Styelidae,urn:lsid:marinespecies.org:taxname:103543,NA,NA,Genus,NA,oyster_density
 Symplegma,Styelidae,urn:lsid:marinespecies.org:taxname:206885,NA,NA,Genus,NA,oyster_density
+Spirorbis,Spirorbini,urn:lsid:marinespecies.org:taxname:129642,NA,NA,Genus,NA,oyster_density
+Salmacina dysteri,Salmacina,urn:lsid:marinespecies.org:taxname:131038,NA,NA,Species,NA,oyster_density
 Salmacina huxleyi,Salmacina,urn:lsid:marinespecies.org:taxname:369269,NA,NA,Species,NA,oyster_density
 Hydroides,Serpulini,urn:lsid:marinespecies.org:taxname:129566,NA,NA,Genus,NA,oyster_density
+Spirobranchus,Ficopomatini,urn:lsid:marinespecies.org:taxname:129582,NA,NA,Genus,NA,oyster_density
 Bispira brunnea,Bispira,urn:lsid:marinespecies.org:taxname:421069,NA,NA,Species,NA,oyster_density
 Branchiomma nigromaculatum,Branchiomma,urn:lsid:marinespecies.org:taxname:209930,NA,NA,Species,NA,oyster_density
 Branchiomma bairdi,Branchiomma,urn:lsid:marinespecies.org:taxname:421070,NA,NA,Species,NA,oyster_density
@@ -505,18 +522,21 @@ Testudinalia,Lottiidae,urn:lsid:marinespecies.org:taxname:234207,NA,NA,Genus,NA,
 Lottiinae,Lottiidae,urn:lsid:marinespecies.org:taxname:411585,NA,NA,Subfamily,NA,oyster_density
 Tecturinae,Lottiidae,urn:lsid:marinespecies.org:taxname:411589,NA,NA,Subfamily,NA,oyster_density
 Eoacmaea,Eoacmaeidae,urn:lsid:marinespecies.org:taxname:456551,NA,NA,Genus,NA,oyster_density
+Paraleucilla,Amphoriscidae,urn:lsid:marinespecies.org:taxname:164221,NA,NA,Genus,NA,oyster_density
 Sycon,Syconidae,urn:lsid:marinespecies.org:taxname:131723,NA,NA,Genus,NA,oyster_density
 Clathrina,Clathrinidae,urn:lsid:marinespecies.org:taxname:131729,NA,NA,Genus,NA,oyster_density
 Darwinella,Darwinellidae,urn:lsid:marinespecies.org:taxname:131740,NA,NA,Genus,NA,oyster_density
 Haliclona,Chalinidae,urn:lsid:marinespecies.org:taxname:131834,NA,NA,Genus,NA,oyster_density
 Mycale,Mycalidae,urn:lsid:marinespecies.org:taxname:131907,NA,NA,Genus,NA,oyster_density
 Tedania,Tedaniidae,urn:lsid:marinespecies.org:taxname:131974,NA,NA,Genus,NA,oyster_density
+Prosuberites,Hymerhabdiidae,urn:lsid:marinespecies.org:taxname:132068,NA,NA,Genus,NA,oyster_density
 Geodiidae,Astrophorina,urn:lsid:marinespecies.org:taxname:131664,NA,NA,Family,NA,oyster_density
 Theneidae,Astrophorina,urn:lsid:marinespecies.org:taxname:131666,NA,NA,Family,NA,oyster_density
 Biemna,Biemnidae,urn:lsid:marinespecies.org:taxname:131897,NA,NA,Genus,NA,oyster_density
 Cliona,Clionaidae,urn:lsid:marinespecies.org:taxname:132026,NA,NA,Genus,NA,oyster_density
 Ciocalypta,Halichondriidae,urn:lsid:marinespecies.org:taxname:131804,NA,NA,Genus,NA,oyster_density
 Halichondria,Halichondriidae,urn:lsid:marinespecies.org:taxname:131807,NA,NA,Genus,NA,oyster_density
+Hymeniacidon,Halichondriidae,urn:lsid:marinespecies.org:taxname:131808,NA,NA,Genus,NA,oyster_density
 Actinioidea,Enthemonae,urn:lsid:marinespecies.org:taxname:853973,NA,NA,Superfamily,NA,oyster_density
 Metridioidea,Enthemonae,urn:lsid:marinespecies.org:taxname:854224,NA,NA,Superfamily,NA,oyster_density
 Rhizangiidae,Refertina,urn:lsid:marinespecies.org:taxname:135080,NA,NA,Family,NA,oyster_density
@@ -549,6 +569,7 @@ Calycophorae,Siphonophorae,urn:lsid:marinespecies.org:taxname:135333,NA,NA,Subor
 Capitata,Anthoathecata,urn:lsid:marinespecies.org:taxname:16351,NA,NA,Suborder,NA,oyster_density
 Filifera,Anthoathecata,urn:lsid:marinespecies.org:taxname:16352,NA,NA,Suborder,NA,oyster_density
 Campanulariidae,Leptothecata,urn:lsid:marinespecies.org:taxname:1606,NA,NA,Family,NA,oyster_density
+Plumularioidea,Leptothecata,urn:lsid:marinespecies.org:taxname:731048,NA,NA,Superfamily,NA,oyster_density
 Sertularioidea,Leptothecata,urn:lsid:marinespecies.org:taxname:1041959,NA,NA,Superfamily,NA,oyster_density
 Kolpophorae,Rhizostomeae,urn:lsid:marinespecies.org:taxname:411574,NA,NA,Suborder,NA,oyster_density
 Ulmaridae,Semaeostomeae,urn:lsid:marinespecies.org:taxname:135241,NA,NA,Family,NA,oyster_density
@@ -572,27 +593,37 @@ Victorellidae,Victorelloidea,urn:lsid:marinespecies.org:taxname:110803,NA,NA,Fam
 Balanidae,Balanoidea,urn:lsid:marinespecies.org:taxname:106057,NA,NA,Family,NA,oyster_density
 Chthamalidae,Chthamaloidea,urn:lsid:marinespecies.org:taxname:106059,NA,NA,Family,NA,oyster_density
 Clavelina oblonga,Clavelina,urn:lsid:marinespecies.org:taxname:103554,NA,NA,Species,NA,oyster_density
+Clavelina sabbadini,Clavelina,urn:lsid:marinespecies.org:taxname:103556,NA,NA,Species,NA,oyster_density
 Clavelina picta,Clavelina,urn:lsid:marinespecies.org:taxname:250323,NA,NA,Species,NA,oyster_density
 Didemnum perlucidum,Didemnum,urn:lsid:marinespecies.org:taxname:212506,NA,NA,Species,NA,oyster_density
 Didemnum psammatodes,Didemnum,urn:lsid:marinespecies.org:taxname:252853,NA,NA,Species,NA,oyster_density
 Diplosoma listerianum,Diplosoma,urn:lsid:marinespecies.org:taxname:103579,NA,NA,Species,NA,oyster_density
 Diplosoma spongiforme,Diplosoma,urn:lsid:marinespecies.org:taxname:103582,NA,NA,Species,NA,oyster_density
 Diplosoma glandulosum,Diplosoma,urn:lsid:marinespecies.org:taxname:250134,NA,NA,Species,NA,oyster_density
+Trididemnum cereum,Trididemnum,urn:lsid:marinespecies.org:taxname:103594,NA,NA,Species,NA,oyster_density
+Trididemnum solidum,Trididemnum,urn:lsid:marinespecies.org:taxname:251537,NA,NA,Species,NA,oyster_density
+Eudistoma clarum,Eudistoma,urn:lsid:marinespecies.org:taxname:103613,NA,NA,Species,NA,oyster_density
 Eudistoma capsulatum,Eudistoma,urn:lsid:marinespecies.org:taxname:250201,NA,NA,Species,NA,oyster_density
 Eudistoma olivaceum,Eudistoma,urn:lsid:marinespecies.org:taxname:250236,NA,NA,Species,NA,oyster_density
+Aplidium glabrum,Aplidium,urn:lsid:marinespecies.org:taxname:103647,NA,NA,Species,NA,oyster_density
 Aplidium antillense,Aplidium,urn:lsid:marinespecies.org:taxname:249816,NA,NA,Species,NA,oyster_density
 Polyclinum constellatum,Polyclinum,urn:lsid:marinespecies.org:taxname:215891,NA,NA,Species,NA,oyster_density
 Distaplia bermudensis,Distaplia,urn:lsid:marinespecies.org:taxname:103604,NA,NA,Species,NA,oyster_density
+Distaplia corolla,Distaplia,urn:lsid:marinespecies.org:taxname:103606,NA,NA,Species,NA,oyster_density
+Ascidia interrupta,Ascidia,urn:lsid:marinespecies.org:taxname:103706,NA,NA,Species,NA,oyster_density
 Ascidia sydneiensis,Ascidia,urn:lsid:marinespecies.org:taxname:215940,NA,NA,Species,NA,oyster_density
 Ascidia archaia,Ascidia,urn:lsid:marinespecies.org:taxname:249968,NA,NA,Species,NA,oyster_density
 Ascidia curvata,Ascidia,urn:lsid:marinespecies.org:taxname:249981,NA,NA,Species,NA,oyster_density
 Phallusia nigra,Phallusia,urn:lsid:marinespecies.org:taxname:103725,NA,NA,Species,NA,oyster_density
 Ecteinascidia turbinata,Ecteinascidia,urn:lsid:marinespecies.org:taxname:103756,NA,NA,Species,NA,oyster_density
+Perophora listeri,Perophora,urn:lsid:marinespecies.org:taxname:103759,NA,NA,Species,NA,oyster_density
 Perophora viridis,Perophora,urn:lsid:marinespecies.org:taxname:103761,NA,NA,Species,NA,oyster_density
 Molgula manhattensis,Molgula,urn:lsid:marinespecies.org:taxname:103788,NA,NA,Species,NA,oyster_density
 Molgula occidentalis,Molgula,urn:lsid:marinespecies.org:taxname:103790,NA,NA,Species,NA,oyster_density
 Microcosmus exasperatus,Microcosmus,urn:lsid:marinespecies.org:taxname:103838,NA,NA,Species,NA,oyster_density
 Herdmania momus,Herdmania,urn:lsid:marinespecies.org:taxname:103830,NA,NA,Species,NA,oyster_density
+Herdmania pallida,Herdmania,urn:lsid:marinespecies.org:taxname:250697,NA,NA,Species,NA,oyster_density
+Botrylloides violaceus,Botrylloides,urn:lsid:marinespecies.org:taxname:148715,NA,NA,Species,NA,oyster_density
 Botrylloides nigrum,Botrylloides,urn:lsid:marinespecies.org:taxname:215857,NA,NA,Species,NA,oyster_density
 Botrylloides niger,Botrylloides,urn:lsid:marinespecies.org:taxname:252289,NA,NA,Species,NA,oyster_density
 Botryllus schlosseri,Botryllus,urn:lsid:marinespecies.org:taxname:103862,NA,NA,Species,NA,oyster_density
@@ -602,15 +633,17 @@ Styela canopus,Styela,urn:lsid:marinespecies.org:taxname:103926,NA,NA,Species,NA
 Styela plicata,Styela,urn:lsid:marinespecies.org:taxname:103936,NA,NA,Species,NA,oyster_density
 Symplegma rubra,Symplegma,urn:lsid:marinespecies.org:taxname:212500,NA,NA,Species,NA,oyster_density
 Symplegma brakenhielmi,Symplegma,urn:lsid:marinespecies.org:taxname:251435,NA,NA,Species,NA,oyster_density
+Spirorbis marioni,Spirorbis,urn:lsid:marinespecies.org:taxname:131229,NA,NA,Species,NA,oyster_density
 Hydroides dianthus,Hydroides,urn:lsid:marinespecies.org:taxname:131000,NA,NA,Species,NA,oyster_density
 Hydroides dirampha,Hydroides,urn:lsid:marinespecies.org:taxname:131001,NA,NA,Species,NA,oyster_density
 Hydroides elegans,Hydroides,urn:lsid:marinespecies.org:taxname:131002,NA,NA,Species,NA,oyster_density
 Hydroides sanctaecrucis,Hydroides,urn:lsid:marinespecies.org:taxname:333645,NA,NA,Species,NA,oyster_density
 Hydroides diramphus,Hydroides,urn:lsid:marinespecies.org:taxname:872636,NA,NA,Species,NA,oyster_density
+Spirobranchus triqueter,Spirobranchus,urn:lsid:marinespecies.org:taxname:555935,NA,NA,Species,NA,oyster_density
 Rissoella,Rissoellidae,urn:lsid:marinespecies.org:taxname:138438,NA,NA,Genus,NA,oyster_density
 Japonactaeon,Acteonidae,urn:lsid:marinespecies.org:taxname:415521,NA,NA,Genus,NA,oyster_density
+Doridina,Nudibranchia,urn:lsid:marinespecies.org:taxname:1052385,NA,NA,Suborder,NA,oyster_density
 Tritonina,Nudibranchia,urn:lsid:marinespecies.org:taxname:1829315,NA,NA,Suborder,NA,oyster_density
-Doridoidei,Doridida,urn:lsid:marinespecies.org:taxname:246038,NA,NA,Infraorder,NA,oyster_density
 Aglajidae,Philinoidea,urn:lsid:marinespecies.org:taxname:22981,NA,NA,Family,NA,oyster_density
 Bullidae,Bulloidea,urn:lsid:marinespecies.org:taxname:9845,NA,NA,Family,NA,oyster_density
 Tornatinidae,Bulloidea,urn:lsid:marinespecies.org:taxname:511913,NA,NA,Family,NA,oyster_density
@@ -655,6 +688,7 @@ Murexsul,Aspellinae,urn:lsid:marinespecies.org:taxname:397215,NA,NA,Genus,NA,oys
 Conus anabathrum,Conus,urn:lsid:marinespecies.org:taxname:420200,NA,NA,Species,NA,oyster_density
 Conus daucus,Conus,urn:lsid:marinespecies.org:taxname:420208,NA,NA,Species,NA,oyster_density
 Conus floridanus,Conus,urn:lsid:marinespecies.org:taxname:429079,NA,NA,Species,NA,oyster_density
+Conus cedonulli,Conus,urn:lsid:marinespecies.org:taxname:430327,NA,NA,Species,NA,oyster_density
 Pyrgocythara plicosa,Pyrgocythara,urn:lsid:marinespecies.org:taxname:160476,NA,NA,Species,NA,oyster_density
 Pyrgospira tampaensis,Pyrgospira,urn:lsid:marinespecies.org:taxname:420266,NA,NA,Species,NA,oyster_density
 Buccinum,Buccininae,urn:lsid:marinespecies.org:taxname:137701,NA,NA,Genus,NA,oyster_density
@@ -716,6 +750,7 @@ Naria,Erosariinae,urn:lsid:marinespecies.org:taxname:573905,NA,NA,Genus,NA,oyste
 Luriini,Luriinae,urn:lsid:marinespecies.org:taxname:411680,NA,NA,Tribe,NA,oyster_density
 Sinum,Sininae,urn:lsid:marinespecies.org:taxname:138244,NA,NA,Genus,NA,oyster_density
 Lampasopsis thomae,Lampasopsis,urn:lsid:marinespecies.org:taxname:1472329,NA,NA,Species,NA,oyster_density
+Cypraecassis,Cassinae,urn:lsid:marinespecies.org:taxname:204021,NA,NA,Genus,NA,oyster_density
 Cassis,Cassinae,urn:lsid:marinespecies.org:taxname:206265,NA,NA,Genus,NA,oyster_density
 Monoplex parthenopeus,Monoplex,urn:lsid:marinespecies.org:taxname:476531,NA,NA,Species,NA,oyster_density
 Monoplex martinianus,Monoplex,urn:lsid:marinespecies.org:taxname:1023582,NA,NA,Species,NA,oyster_density
@@ -744,17 +779,21 @@ Testudinalia testudinalis,Testudinalia,urn:lsid:marinespecies.org:taxname:234208
 Lottiini,Lottiinae,urn:lsid:marinespecies.org:taxname:411586,NA,NA,Tribe,NA,oyster_density
 Tectura,Tecturinae,urn:lsid:marinespecies.org:taxname:138142,NA,NA,Genus,NA,oyster_density
 Eoacmaea pustulata,Eoacmaea,urn:lsid:marinespecies.org:taxname:458655,NA,NA,Species,NA,oyster_density
+Paraleucilla magna,Paraleucilla,urn:lsid:marinespecies.org:taxname:362608,NA,NA,Species,NA,oyster_density
 Sycon ciliatum,Sycon,urn:lsid:marinespecies.org:taxname:132251,NA,NA,Species,NA,oyster_density
 Darwinella rosacea,Darwinella,urn:lsid:marinespecies.org:taxname:164872,NA,NA,Species,NA,oyster_density
 Haliclona tubulifera,Haliclona,urn:lsid:marinespecies.org:taxname:166490,NA,NA,Species,NA,oyster_density
 Haliclona implexiformis,Haliclona,urn:lsid:marinespecies.org:taxname:345570,NA,NA,Species,NA,oyster_density
 Mycale (Carmia),Mycale,urn:lsid:marinespecies.org:taxname:168568,NA,NA,Subgenus,NA,oyster_density
 Mycale microsigmatosa,Mycale,urn:lsid:marinespecies.org:taxname:192555,NA,NA,Species,NA,oyster_density
+Mycale senegalensis,Mycale,urn:lsid:marinespecies.org:taxname:192581,NA,NA,Species,NA,oyster_density
 Tedania (Tedania),Tedania,urn:lsid:marinespecies.org:taxname:169545,NA,NA,Subgenus,NA,oyster_density
 Tedania ignis,Tedania,urn:lsid:marinespecies.org:taxname:404078,NA,NA,Species,NA,oyster_density
+Prosuberites longispinus,Prosuberites,urn:lsid:marinespecies.org:taxname:134252,NA,NA,Species,NA,oyster_density
 Geodiinae,Geodiidae,urn:lsid:marinespecies.org:taxname:597252,NA,NA,Subfamily,NA,oyster_density
 Dorvillia,Theneidae,urn:lsid:marinespecies.org:taxname:184684,NA,NA,Genus,NA,oyster_density
 Biemna caribea,Biemna,urn:lsid:marinespecies.org:taxname:168252,NA,NA,Species,NA,oyster_density
+Hymeniacidon heliophila,Hymeniacidon,urn:lsid:marinespecies.org:taxname:132652,NA,NA,Species,NA,oyster_density
 Actiniidae,Actinioidea,urn:lsid:marinespecies.org:taxname:100653,NA,NA,Family,NA,oyster_density
 Aiptasiidae,Metridioidea,urn:lsid:marinespecies.org:taxname:100656,NA,NA,Family,NA,oyster_density
 Diadumenidae,Metridioidea,urn:lsid:marinespecies.org:taxname:100664,NA,NA,Family,NA,oyster_density
@@ -784,13 +823,18 @@ Bougainvilliidae,Filifera,urn:lsid:marinespecies.org:taxname:1594,NA,NA,Family,N
 Eudendriidae,Filifera,urn:lsid:marinespecies.org:taxname:1600,NA,NA,Family,NA,oyster_density
 Stylasteridae,Filifera,urn:lsid:marinespecies.org:taxname:22805,NA,NA,Family,NA,oyster_density
 Obelia,Campanulariidae,urn:lsid:marinespecies.org:taxname:117034,NA,NA,Genus,NA,oyster_density
+Kirchenpaueriidae,Plumularioidea,urn:lsid:marinespecies.org:taxname:22796,NA,NA,Family,NA,oyster_density
 Sertulariidae,Sertularioidea,urn:lsid:marinespecies.org:taxname:1614,NA,NA,Family,NA,oyster_density
+Sertularellidae,Sertularioidea,urn:lsid:marinespecies.org:taxname:1041929,NA,NA,Family,NA,oyster_density
 Kampylomyaria,Kolpophorae,urn:lsid:marinespecies.org:taxname:1393205,NA,NA,Infraorder,NA,oyster_density
 Aureliinae,Ulmaridae,urn:lsid:marinespecies.org:taxname:1393118,NA,NA,Subfamily,NA,oyster_density
 Crisia eburnea,Crisia,urn:lsid:marinespecies.org:taxname:111696,NA,NA,Species,NA,oyster_density
+Crisia noronhai,Crisia,urn:lsid:marinespecies.org:taxname:1668879,NA,NA,Species,NA,oyster_density
 Bugula,Bugulidae,urn:lsid:marinespecies.org:taxname:110839,NA,NA,Genus,NA,oyster_density
 Caulibugula,Bugulidae,urn:lsid:marinespecies.org:taxname:225832,NA,NA,Genus,NA,oyster_density
 Bugulina,Bugulidae,urn:lsid:marinespecies.org:taxname:574248,NA,NA,Genus,NA,oyster_density
+Virididentula,Bugulidae,urn:lsid:marinespecies.org:taxname:833986,NA,NA,Genus,NA,oyster_density
+Scrupocellaria,Candidae,urn:lsid:marinespecies.org:taxname:110866,NA,NA,Genus,NA,oyster_density
 Licornia,Candidae,urn:lsid:marinespecies.org:taxname:723635,NA,NA,Genus,NA,oyster_density
 Cradoscrupocellaria,Candidae,urn:lsid:marinespecies.org:taxname:738968,NA,NA,Genus,NA,oyster_density
 Hippopodina,Hippopodinidae,urn:lsid:marinespecies.org:taxname:110925,NA,NA,Genus,NA,oyster_density
@@ -815,9 +859,8 @@ Amphibalaninae,Balanidae,urn:lsid:marinespecies.org:taxname:394026,NA,NA,Subfami
 Chthamalus,Chthamalidae,urn:lsid:marinespecies.org:taxname:106126,NA,NA,Genus,NA,oyster_density
 Rissoella caribaea,Rissoella,urn:lsid:marinespecies.org:taxname:420414,NA,NA,Species,NA,oyster_density
 Japonactaeon punctostriatus,Japonactaeon,urn:lsid:marinespecies.org:taxname:420514,NA,NA,Species,NA,oyster_density
+Doridoidei,Doridina,urn:lsid:marinespecies.org:taxname:246038,NA,NA,Infraorder,NA,oyster_density
 Tritonioidea,Tritonina,urn:lsid:marinespecies.org:taxname:412595,NA,NA,Superfamily,NA,oyster_density
-Onchidoridoidea,Doridoidei,urn:lsid:marinespecies.org:taxname:246152,NA,NA,Superfamily,NA,oyster_density
-Chromodoridoidea,Doridoidei,urn:lsid:marinespecies.org:taxname:1370609,NA,NA,Superfamily,NA,oyster_density
 Chelidonura,Aglajidae,urn:lsid:marinespecies.org:taxname:137638,NA,NA,Genus,NA,oyster_density
 Bulla,Bullidae,urn:lsid:marinespecies.org:taxname:137716,NA,NA,Genus,NA,oyster_density
 Acteocina,Tornatinidae,urn:lsid:marinespecies.org:taxname:137866,NA,NA,Genus,NA,oyster_density
@@ -888,8 +931,10 @@ Littorina littorea,Littorina,urn:lsid:marinespecies.org:taxname:140262,NA,NA,Spe
 Cyphoma gibbosum,Cyphoma,urn:lsid:marinespecies.org:taxname:432297,NA,NA,Species,NA,oyster_density
 Macrocypraea,Mauritiini,urn:lsid:marinespecies.org:taxname:415594,NA,NA,Genus,NA,oyster_density
 Naria acicularis,Naria,urn:lsid:marinespecies.org:taxname:1075023,NA,NA,Species,NA,oyster_density
+Naria turdus,Naria,urn:lsid:marinespecies.org:taxname:1079151,NA,NA,Species,NA,oyster_density
 Luria,Luriini,urn:lsid:marinespecies.org:taxname:137877,NA,NA,Genus,NA,oyster_density
 Sinum perspectivum,Sinum,urn:lsid:marinespecies.org:taxname:160053,NA,NA,Species,NA,oyster_density
+Cypraecassis testiculus,Cypraecassis,urn:lsid:marinespecies.org:taxname:224277,NA,NA,Species,NA,oyster_density
 Cassis tuberosa,Cassis,urn:lsid:marinespecies.org:taxname:224977,NA,NA,Species,NA,oyster_density
 Peringia ulvae,Peringia,urn:lsid:marinespecies.org:taxname:151628,NA,NA,Species,NA,oyster_density
 Ecrobia ventrosa,Ecrobia,urn:lsid:marinespecies.org:taxname:238104,NA,NA,Species,NA,oyster_density
@@ -954,23 +999,30 @@ Millepora,Milleporidae,urn:lsid:marinespecies.org:taxname:205902,NA,NA,Genus,NA,
 Bougainvillia,Bougainvilliidae,urn:lsid:marinespecies.org:taxname:117015,NA,NA,Genus,NA,oyster_density
 Eudendrium,Eudendriidae,urn:lsid:marinespecies.org:taxname:117093,NA,NA,Genus,NA,oyster_density
 Stylaster,Stylasteridae,urn:lsid:marinespecies.org:taxname:117246,NA,NA,Genus,NA,oyster_density
+Obelia longissima,Obelia,urn:lsid:marinespecies.org:taxname:117389,NA,NA,Species,NA,oyster_density
+Kirchenpaueria,Kirchenpaueriidae,urn:lsid:marinespecies.org:taxname:117125,NA,NA,Genus,NA,oyster_density
 Sertularia,Sertulariidae,urn:lsid:marinespecies.org:taxname:117234,NA,NA,Genus,NA,oyster_density
 Tridentata,Sertulariidae,urn:lsid:marinespecies.org:taxname:152168,NA,NA,Genus,NA,oyster_density
+Sertularella,Sertularellidae,urn:lsid:marinespecies.org:taxname:117233,NA,NA,Genus,NA,oyster_density
 Cassiopeidae,Kampylomyaria,urn:lsid:marinespecies.org:taxname:135234,NA,NA,Family,NA,oyster_density
 Aurelia,Aureliinae,urn:lsid:marinespecies.org:taxname:135263,NA,NA,Genus,NA,oyster_density
 Bugula neritina,Bugula,urn:lsid:marinespecies.org:taxname:111158,NA,NA,Species,NA,oyster_density
 Bugula stolonifera,Bugula,urn:lsid:marinespecies.org:taxname:111164,NA,NA,Species,NA,oyster_density
 Caulibugula armata,Caulibugula,urn:lsid:marinespecies.org:taxname:448282,NA,NA,Species,NA,oyster_density
+Bugulina simplex,Bugulina,urn:lsid:marinespecies.org:taxname:834016,NA,NA,Species,NA,oyster_density
 Bugulina stolonifera,Bugulina,urn:lsid:marinespecies.org:taxname:834018,NA,NA,Species,NA,oyster_density
+Virididentula dentata,Virididentula,urn:lsid:marinespecies.org:taxname:833987,NA,NA,Species,NA,oyster_density
 Licornia regularis,Licornia,urn:lsid:marinespecies.org:taxname:760385,NA,NA,Species,NA,oyster_density
 Cradoscrupocellaria atlantica,Cradoscrupocellaria,urn:lsid:marinespecies.org:taxname:738972,NA,NA,Species,NA,oyster_density
 Cradoscrupocellaria bertholletii,Cradoscrupocellaria,urn:lsid:marinespecies.org:taxname:738973,NA,NA,Species,NA,oyster_density
 Hippopodina feegeensis,Hippopodina,urn:lsid:marinespecies.org:taxname:111389,NA,NA,Species,NA,oyster_density
 Margaretta buski,Margaretta,urn:lsid:marinespecies.org:taxname:422371,NA,NA,Species,NA,oyster_density
+Schizoporella errata,Schizoporella,urn:lsid:marinespecies.org:taxname:111527,NA,NA,Species,NA,oyster_density
 Schizoporella floridana,Schizoporella,urn:lsid:marinespecies.org:taxname:422362,NA,NA,Species,NA,oyster_density
 Schizoporella pungens,Schizoporella,urn:lsid:marinespecies.org:taxname:422363,NA,NA,Species,NA,oyster_density
 Hippoporina indica,Hippoporina,urn:lsid:marinespecies.org:taxname:469112,NA,NA,Species,NA,oyster_density
 Parasmittina nitida,Parasmittina,urn:lsid:marinespecies.org:taxname:422348,NA,NA,Species,NA,oyster_density
+Parasmittina alba,Parasmittina,urn:lsid:marinespecies.org:taxname:573180,NA,NA,Species,NA,oyster_density
 Watersipora subtorquata,Watersipora,urn:lsid:marinespecies.org:taxname:111592,NA,NA,Species,NA,oyster_density
 Celleporaria brunnea,Celleporaria,urn:lsid:marinespecies.org:taxname:394868,NA,NA,Species,NA,oyster_density
 Celleporaria sherryae,Celleporaria,urn:lsid:marinespecies.org:taxname:422328,NA,NA,Species,NA,oyster_density
@@ -993,9 +1045,9 @@ Balanus,Balaninae,urn:lsid:marinespecies.org:taxname:106122,NA,NA,Genus,NA,oyste
 Megabalanus,Megabalaninae,urn:lsid:marinespecies.org:taxname:106123,NA,NA,Genus,NA,oyster_density
 Amphibalanus,Amphibalaninae,urn:lsid:marinespecies.org:taxname:415046,NA,NA,Genus,NA,oyster_density
 Chthamalus fragilis,Chthamalus,urn:lsid:marinespecies.org:taxname:157793,NA,NA,Species,NA,oyster_density
+Onchidoridoidea,Doridoidei,urn:lsid:marinespecies.org:taxname:246152,NA,NA,Superfamily,NA,oyster_density
+Chromodoridoidea,Doridoidei,urn:lsid:marinespecies.org:taxname:1370609,NA,NA,Superfamily,NA,oyster_density
 Tritoniidae,Tritonioidea,urn:lsid:marinespecies.org:taxname:183,NA,NA,Family,NA,oyster_density
-Corambidae,Onchidoridoidea,urn:lsid:marinespecies.org:taxname:10124,NA,NA,Family,NA,oyster_density
-Chromodorididae,Chromodoridoidea,urn:lsid:marinespecies.org:taxname:23003,NA,NA,Family,NA,oyster_density
 Chelidonura hirundinina,Chelidonura,urn:lsid:marinespecies.org:taxname:420528,NA,NA,Species,NA,oyster_density
 Bulla striata,Bulla,urn:lsid:marinespecies.org:taxname:138940,NA,NA,Species,NA,oyster_density
 Bulla gouldiana,Bulla,urn:lsid:marinespecies.org:taxname:510427,NA,NA,Species,NA,oyster_density
@@ -1043,6 +1095,8 @@ Millepora squarrosa,Millepora,urn:lsid:marinespecies.org:taxname:287425,NA,NA,Sp
 Bougainvillia carolinensis,Bougainvillia,urn:lsid:marinespecies.org:taxname:157917,NA,NA,Species,NA,oyster_density
 Eudendrium carneum,Eudendrium,urn:lsid:marinespecies.org:taxname:117545,NA,NA,Species,NA,oyster_density
 Stylaster roseus,Stylaster,urn:lsid:marinespecies.org:taxname:285905,NA,NA,Species,NA,oyster_density
+Kirchenpaueria halecioides,Kirchenpaueria,urn:lsid:marinespecies.org:taxname:117673,NA,NA,Species,NA,oyster_density
+Sertularella diaphana,Sertularella,urn:lsid:marinespecies.org:taxname:285502,NA,NA,Species,NA,oyster_density
 Cassiopea,Cassiopeidae,urn:lsid:marinespecies.org:taxname:135253,NA,NA,Genus,NA,oyster_density
 Aurelia aurita,Aurelia,urn:lsid:marinespecies.org:taxname:135306,NA,NA,Species,NA,oyster_density
 Balanus trigonus,Balanus,urn:lsid:marinespecies.org:taxname:106223,NA,NA,Species,NA,oyster_density
@@ -1053,19 +1107,23 @@ Amphibalanus eburneus,Amphibalanus,urn:lsid:marinespecies.org:taxname:421138,NA,
 Amphibalanus improvisus,Amphibalanus,urn:lsid:marinespecies.org:taxname:421139,NA,NA,Species,NA,oyster_density
 Amphibalanus reticulatus,Amphibalanus,urn:lsid:marinespecies.org:taxname:421140,NA,NA,Species,NA,oyster_density
 Amphibalanus venustus,Amphibalanus,urn:lsid:marinespecies.org:taxname:421142,NA,NA,Species,NA,oyster_density
+Corambidae,Onchidoridoidea,urn:lsid:marinespecies.org:taxname:10124,NA,NA,Family,NA,oyster_density
+Chromodorididae,Chromodoridoidea,urn:lsid:marinespecies.org:taxname:23003,NA,NA,Family,NA,oyster_density
 Tritoniinae,Tritoniidae,urn:lsid:marinespecies.org:taxname:1669234,NA,NA,Subfamily,NA,oyster_density
-Corambe,Corambidae,urn:lsid:marinespecies.org:taxname:137839,NA,NA,Genus,NA,oyster_density
-Chromodoridinae,Chromodorididae,urn:lsid:marinespecies.org:taxname:1370610,NA,NA,Subfamily,NA,oyster_density
 Ampullaceana,Peregrianini,urn:lsid:marinespecies.org:taxname:1288015,NA,NA,Genus,NA,oyster_density
 Pyramidella,Pyramidellini,urn:lsid:marinespecies.org:taxname:160041,NA,NA,Genus,NA,oyster_density
 Turbonilla toyatani,Turbonilla,urn:lsid:marinespecies.org:taxname:160091,NA,NA,Species,NA,oyster_density
 Turbonilla dalli,Turbonilla,urn:lsid:marinespecies.org:taxname:420483,NA,NA,Species,NA,oyster_density
 Cassiopea frondosa,Cassiopea,urn:lsid:marinespecies.org:taxname:287166,NA,NA,Species,NA,oyster_density
 Cassiopea xamachana,Cassiopea,urn:lsid:marinespecies.org:taxname:287172,NA,NA,Species,NA,oyster_density
+Corambe,Corambidae,urn:lsid:marinespecies.org:taxname:137839,NA,NA,Genus,NA,oyster_density
+Chromodoridinae,Chromodorididae,urn:lsid:marinespecies.org:taxname:1370610,NA,NA,Subfamily,NA,oyster_density
 Tritonia,Tritoniinae,urn:lsid:marinespecies.org:taxname:138580,NA,NA,Genus,NA,oyster_density
+Ampullaceana balthica,Ampullaceana,urn:lsid:marinespecies.org:taxname:1288085,NA,NA,Species,NA,oyster_density
 Corambe obscura,Corambe,urn:lsid:marinespecies.org:taxname:139407,NA,NA,Species,NA,oyster_density
 Chromodoris,Chromodoridinae,urn:lsid:marinespecies.org:taxname:137782,NA,NA,Genus,NA,oyster_density
 Doriprismatica,Chromodoridinae,urn:lsid:marinespecies.org:taxname:558470,NA,NA,Genus,NA,oyster_density
-Ampullaceana balthica,Ampullaceana,urn:lsid:marinespecies.org:taxname:1288085,NA,NA,Species,NA,oyster_density
+Neptunazurea,Chromodoridinae,urn:lsid:marinespecies.org:taxname:1845213,NA,NA,Genus,NA,oyster_density
 Chromodoris kempfi,Chromodoris,urn:lsid:marinespecies.org:taxname:558675,NA,NA,Species,NA,oyster_density
 Doriprismatica sedna,Doriprismatica,urn:lsid:marinespecies.org:taxname:597380,NA,NA,Species,NA,oyster_density
+Neptunazurea kempfi,Neptunazurea,urn:lsid:marinespecies.org:taxname:1845214,NA,NA,Species,NA,oyster_density
