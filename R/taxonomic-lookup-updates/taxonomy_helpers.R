@@ -33,11 +33,11 @@ get_taxonomic_tree <- function(df){
 
 get_wide_form_taxonomy <- function(df){
   
-  classifications_df <- taxa_df |>
+  classifications_df <- df |>
     #dplyr::filter(.data$scientific_id %in% scientific_ids) |>
     dplyr::mutate(
       parent_ranks = purrr::map(.data$id, \(id) {
-        .get_parent_rank(id, taxa_df)
+        .get_parent_rank(id, df)
       }),
       classifications_df = purrr::map(.data$parent_ranks, \(a) {
         tibble::as_tibble(as.list(a))
@@ -60,7 +60,7 @@ get_wide_form_taxonomy <- function(df){
       ))
     )
   
-  ranks_df <- taxa_df |>
+  ranks_df <- df |>
     #dplyr::filter(.data$scientific_id %in% scientific_ids) |>
     dplyr::select("scientific_id", "rank")
   
@@ -79,7 +79,8 @@ get_wide_form_taxonomy <- function(df){
   row <- dplyr::filter(df, .data$id == node_id)
   
   while (nrow(row) > 0) {
-    parent_ranks[[row$rank]] <- row$name
+    rank_key <- sub(" \\(.*\\)$", "", row$rank)  # "Phylum (Division)" -> "Phylum"
+    parent_ranks[[rank_key]] <- row$name
     parent_val <- row$parent_id
     if (is.na(parent_val)) {
       break

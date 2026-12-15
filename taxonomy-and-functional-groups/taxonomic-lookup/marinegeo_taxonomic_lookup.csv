@@ -609,6 +609,7 @@ urn:lsid:marinespecies.org:taxname:117125,Kirchenpaueria,Genus,117125,urn:lsid:m
 urn:lsid:marinespecies.org:taxname:117233,Sertularella,Genus,117233,urn:lsid:marinespecies.org:taxname:1041929
 urn:lsid:marinespecies.org:taxname:117234,Sertularia,Genus,117234,urn:lsid:marinespecies.org:taxname:1614
 urn:lsid:marinespecies.org:taxname:117246,Stylaster,Genus,117246,urn:lsid:marinespecies.org:taxname:22805
+urn:lsid:marinespecies.org:taxname:117389,Obelia longissima,Species,117389,urn:lsid:marinespecies.org:taxname:117034
 urn:lsid:marinespecies.org:taxname:117545,Eudendrium carneum,Species,117545,urn:lsid:marinespecies.org:taxname:117093
 urn:lsid:marinespecies.org:taxname:117673,Kirchenpaueria halecioides,Species,117673,urn:lsid:marinespecies.org:taxname:117125
 urn:lsid:marinespecies.org:taxname:118088,Diptera,Order,118088,urn:lsid:marinespecies.org:taxname:151152
@@ -973,6 +974,7 @@ urn:lsid:marinespecies.org:taxname:137718,Caecum,Genus,137718,urn:lsid:marinespe
 urn:lsid:marinespecies.org:taxname:137721,Calyptraea,Genus,137721,urn:lsid:marinespecies.org:taxname:141
 urn:lsid:marinespecies.org:taxname:137722,Crepidula,Genus,137722,urn:lsid:marinespecies.org:taxname:141
 urn:lsid:marinespecies.org:taxname:137735,Cerastoderma,Genus,137735,urn:lsid:marinespecies.org:taxname:1496553
+urn:lsid:marinespecies.org:taxname:137738,Laevicardium,Genus,137738,urn:lsid:marinespecies.org:taxname:246145
 urn:lsid:marinespecies.org:taxname:137758,Bittium,Genus,137758,urn:lsid:marinespecies.org:taxname:411649
 urn:lsid:marinespecies.org:taxname:137760,Cerithium,Genus,137760,urn:lsid:marinespecies.org:taxname:225178
 urn:lsid:marinespecies.org:taxname:137775,Chama,Genus,137775,urn:lsid:marinespecies.org:taxname:23001
@@ -1102,6 +1104,7 @@ urn:lsid:marinespecies.org:taxname:143770,Zosteraceae,Family,143770,urn:lsid:mar
 urn:lsid:marinespecies.org:taxname:143773,Champiaceae,Family,143773,urn:lsid:marinespecies.org:taxname:15241
 urn:lsid:marinespecies.org:taxname:143776,Rhodymeniaceae,Family,143776,urn:lsid:marinespecies.org:taxname:15241
 urn:lsid:marinespecies.org:taxname:143777,Scytosiphonaceae,Family,143777,urn:lsid:marinespecies.org:taxname:842
+urn:lsid:marinespecies.org:taxname:143779,Siphonocladaceae,Family,143779,urn:lsid:marinespecies.org:taxname:813
 urn:lsid:marinespecies.org:taxname:143780,Valoniaceae,Family,143780,urn:lsid:marinespecies.org:taxname:813
 urn:lsid:marinespecies.org:taxname:143790,Ulotrichaceae,Family,143790,urn:lsid:marinespecies.org:taxname:824
 urn:lsid:marinespecies.org:taxname:143794,Ulvaceae,Family,143794,urn:lsid:marinespecies.org:taxname:827
@@ -1116,6 +1119,7 @@ urn:lsid:marinespecies.org:taxname:143909,Digenea,Genus,143909,urn:lsid:marinesp
 urn:lsid:marinespecies.org:taxname:143914,Laurencia,Genus,143914,urn:lsid:marinespecies.org:taxname:494006
 urn:lsid:marinespecies.org:taxname:143992,Anadyomene,Genus,143992,urn:lsid:marinespecies.org:taxname:143686
 urn:lsid:marinespecies.org:taxname:143995,Chaetomorpha,Genus,143995,urn:lsid:marinespecies.org:taxname:143687
+urn:lsid:marinespecies.org:taxname:143996,Cladophora,Genus,143996,urn:lsid:marinespecies.org:taxname:143687
 urn:lsid:marinespecies.org:taxname:143999,Codium,Genus,143999,urn:lsid:marinespecies.org:taxname:143689
 urn:lsid:marinespecies.org:taxname:144000,Flabellia,Genus,144000,urn:lsid:marinespecies.org:taxname:1635982
 urn:lsid:marinespecies.org:taxname:144003,Amphiroa,Genus,144003,urn:lsid:marinespecies.org:taxname:1309282
@@ -1146,6 +1150,8 @@ urn:lsid:marinespecies.org:taxname:144233,Zostera,Genus,144233,urn:lsid:marinesp
 urn:lsid:marinespecies.org:taxname:144237,Champia,Genus,144237,urn:lsid:marinespecies.org:taxname:143773
 urn:lsid:marinespecies.org:taxname:144247,Botryocladia,Genus,144247,urn:lsid:marinespecies.org:taxname:143776
 urn:lsid:marinespecies.org:taxname:144253,Colpomenia,Genus,144253,urn:lsid:marinespecies.org:taxname:1652948
+urn:lsid:marinespecies.org:taxname:144255,Hydroclathrus,Genus,144255,urn:lsid:marinespecies.org:taxname:1652948
+urn:lsid:marinespecies.org:taxname:144265,Dictyosphaeria,Genus,144265,urn:lsid:marinespecies.org:taxname:143779
 urn:lsid:marinespecies.org:taxname:144267,Valonia,Genus,144267,urn:lsid:marinespecies.org:taxname:143780
 urn:lsid:marinespecies.org:taxname:144287,Ulothrix,Genus,144287,urn:lsid:marinespecies.org:taxname:143790
 urn:lsid:marinespecies.org:taxname:144295,Percursaria,Genus,144295,urn:lsid:marinespecies.org:taxname:143794
@@ -1167,6 +1173,7 @@ urn:lsid:marinespecies.org:taxname:145152,Lithophyllum incrustans,Species,145152
 urn:lsid:marinespecies.org:taxname:145301,Dasycladus vermicularis,Species,145301,urn:lsid:marinespecies.org:taxname:144058
 urn:lsid:marinespecies.org:taxname:145367,Dictyota dichotoma,Species,145367,urn:lsid:marinespecies.org:taxname:144086
 urn:lsid:marinespecies.org:taxname:145381,Lobophora variegata,Species,145381,urn:lsid:marinespecies.org:taxname:144087
+urn:lsid:marinespecies.org:taxname:145384,Padina gymnospora,Species,145384,urn:lsid:marinespecies.org:taxname:144088
 urn:lsid:marinespecies.org:taxname:145385,Padina pavonica,Species,145385,urn:lsid:marinespecies.org:taxname:144088
 urn:lsid:marinespecies.org:taxname:145410,Ectocarpus siliculosus,Species,145410,urn:lsid:marinespecies.org:taxname:144099
 urn:lsid:marinespecies.org:taxname:145546,Fucus serratus,Species,145546,urn:lsid:marinespecies.org:taxname:144129
@@ -1178,6 +1185,7 @@ urn:lsid:marinespecies.org:taxname:145714,Halophila stipulacea,Species,145714,ur
 urn:lsid:marinespecies.org:taxname:145793,Cymodocea nodosa,Species,145793,urn:lsid:marinespecies.org:taxname:144231
 urn:lsid:marinespecies.org:taxname:145794,Posidonia oceanica,Species,145794,urn:lsid:marinespecies.org:taxname:144232
 urn:lsid:marinespecies.org:taxname:145857,Colpomenia sinuosa,Species,145857,urn:lsid:marinespecies.org:taxname:144253
+urn:lsid:marinespecies.org:taxname:145861,Hydroclathrus clathratus,Species,145861,urn:lsid:marinespecies.org:taxname:144255
 urn:lsid:marinespecies.org:taxname:145884,Valonia utricularis,Species,145884,urn:lsid:marinespecies.org:taxname:144267
 urn:lsid:marinespecies.org:taxname:145930,Ulothrix speciosa,Species,145930,urn:lsid:marinespecies.org:taxname:144287
 urn:lsid:marinespecies.org:taxname:145979,Percursaria percursa,Species,145979,urn:lsid:marinespecies.org:taxname:144295
@@ -1333,6 +1341,7 @@ urn:lsid:marinespecies.org:taxname:156486,Fissurelloidea,Superfamily,156486,urn:
 urn:lsid:marinespecies.org:taxname:156489,Trochoidea,Superfamily,156489,urn:lsid:marinespecies.org:taxname:1052448
 urn:lsid:marinespecies.org:taxname:156734,Anadara transversa,Species,156734,urn:lsid:marinespecies.org:taxname:137669
 urn:lsid:marinespecies.org:taxname:156737,Anomia simplex,Species,156737,urn:lsid:marinespecies.org:taxname:137650
+urn:lsid:marinespecies.org:taxname:156782,Laevicardium mortoni,Species,156782,urn:lsid:marinespecies.org:taxname:137738
 urn:lsid:marinespecies.org:taxname:156802,Gemma,Genus,156802,urn:lsid:marinespecies.org:taxname:510754
 urn:lsid:marinespecies.org:taxname:156803,Gemma gemma,Species,156803,urn:lsid:marinespecies.org:taxname:156802
 urn:lsid:marinespecies.org:taxname:156816,Argopecten,Genus,156816,urn:lsid:marinespecies.org:taxname:577989
@@ -1347,6 +1356,7 @@ urn:lsid:marinespecies.org:taxname:156884,Dreissenidae,Family,156884,urn:lsid:ma
 urn:lsid:marinespecies.org:taxname:156885,Mytilopsis,Genus,156885,urn:lsid:marinespecies.org:taxname:1495377
 urn:lsid:marinespecies.org:taxname:156887,Mytilopsis leucophaeata,Species,156887,urn:lsid:marinespecies.org:taxname:156885
 urn:lsid:marinespecies.org:taxname:156997,Tagelus,Genus,156997,urn:lsid:marinespecies.org:taxname:1784
+urn:lsid:marinespecies.org:taxname:156999,Tagelus divisus,Species,156999,urn:lsid:marinespecies.org:taxname:156997
 urn:lsid:marinespecies.org:taxname:157001,Tagelus plebeius,Species,157001,urn:lsid:marinespecies.org:taxname:156997
 urn:lsid:marinespecies.org:taxname:157179,Aonides mayaguezensis,Species,157179,urn:lsid:marinespecies.org:taxname:129605
 urn:lsid:marinespecies.org:taxname:157220,Armandia maculata,Species,157220,urn:lsid:marinespecies.org:taxname:129410
@@ -1388,6 +1398,7 @@ urn:lsid:marinespecies.org:taxname:158355,Crangon septemspinosa,Species,158355,u
 urn:lsid:marinespecies.org:taxname:158360,Hippolyte pleuracantha,Species,158360,urn:lsid:marinespecies.org:taxname:106987
 urn:lsid:marinespecies.org:taxname:158361,Hippolyte zostericola,Species,158361,urn:lsid:marinespecies.org:taxname:106987
 urn:lsid:marinespecies.org:taxname:158365,Lysmata wurdemanni,Species,158365,urn:lsid:marinespecies.org:taxname:106992
+urn:lsid:marinespecies.org:taxname:158371,Palaemonetes vulgaris,Species,158371,urn:lsid:marinespecies.org:taxname:107034
 urn:lsid:marinespecies.org:taxname:158375,Tozeuma,Genus,158375,urn:lsid:marinespecies.org:taxname:106777
 urn:lsid:marinespecies.org:taxname:158408,Inachoididae,Family,158408,urn:lsid:marinespecies.org:taxname:106700
 urn:lsid:marinespecies.org:taxname:158411,Dissodactylus,Genus,158411,urn:lsid:marinespecies.org:taxname:439165
@@ -1740,6 +1751,7 @@ urn:lsid:marinespecies.org:taxname:206475,Eucheuma,Genus,206475,urn:lsid:marines
 urn:lsid:marinespecies.org:taxname:206485,Porites,Genus,206485,urn:lsid:marinespecies.org:taxname:196105
 urn:lsid:marinespecies.org:taxname:206495,Solenostomus,Genus,206495,urn:lsid:marinespecies.org:taxname:154578
 urn:lsid:marinespecies.org:taxname:206577,Paradexamine,Genus,206577,urn:lsid:marinespecies.org:taxname:176774
+urn:lsid:marinespecies.org:taxname:206630,Turbinaria,Genus,206630,urn:lsid:marinespecies.org:taxname:143725
 urn:lsid:marinespecies.org:taxname:206653,Santia,Genus,206653,urn:lsid:marinespecies.org:taxname:196136
 urn:lsid:marinespecies.org:taxname:206665,Caprellina,Genus,206665,urn:lsid:marinespecies.org:taxname:431115
 urn:lsid:marinespecies.org:taxname:206732,Cephalopholis,Genus,206732,urn:lsid:marinespecies.org:taxname:1776907
@@ -1850,8 +1862,11 @@ urn:lsid:marinespecies.org:taxname:234107,Chaetodon sedentarius,Species,234107,u
 urn:lsid:marinespecies.org:taxname:234207,Testudinalia,Genus,234207,urn:lsid:marinespecies.org:taxname:7173
 urn:lsid:marinespecies.org:taxname:234208,Testudinalia testudinalis,Species,234208,urn:lsid:marinespecies.org:taxname:234207
 urn:lsid:marinespecies.org:taxname:234471,Ulva intestinalis,Species,234471,urn:lsid:marinespecies.org:taxname:144296
+urn:lsid:marinespecies.org:taxname:234494,Rhizophoraceae,Family,234494,urn:lsid:marinespecies.org:taxname:413964
 urn:lsid:marinespecies.org:taxname:234848,Alitta,Genus,234848,urn:lsid:marinespecies.org:taxname:324346
 urn:lsid:marinespecies.org:taxname:234850,Alitta succinea,Species,234850,urn:lsid:marinespecies.org:taxname:234848
+urn:lsid:marinespecies.org:taxname:235091,Rhizophora,Genus,235091,urn:lsid:marinespecies.org:taxname:234494
+urn:lsid:marinespecies.org:taxname:235094,Rhizophora mangle,Species,235094,urn:lsid:marinespecies.org:taxname:235091
 urn:lsid:marinespecies.org:taxname:236157,Gracilaria vermiculophylla,Species,236157,urn:lsid:marinespecies.org:taxname:144188
 urn:lsid:marinespecies.org:taxname:236494,Apolochus,Genus,236494,urn:lsid:marinespecies.org:taxname:101365
 urn:lsid:marinespecies.org:taxname:236496,Apolochus picadurus,Species,236496,urn:lsid:marinespecies.org:taxname:236494
@@ -1883,6 +1898,7 @@ urn:lsid:marinespecies.org:taxname:242203,Gorgonocephalinae,Subfamily,242203,urn
 urn:lsid:marinespecies.org:taxname:243214,Astrophyton muricatum,Species,243214,urn:lsid:marinespecies.org:taxname:123583
 urn:lsid:marinespecies.org:taxname:245516,Ophioderma brevispinum,Species,245516,urn:lsid:marinespecies.org:taxname:123547
 urn:lsid:marinespecies.org:taxname:246038,Doridoidei,Infraorder,246038,urn:lsid:marinespecies.org:taxname:1052385
+urn:lsid:marinespecies.org:taxname:246145,Laevicardiinae,Subfamily,246145,urn:lsid:marinespecies.org:taxname:229
 urn:lsid:marinespecies.org:taxname:246152,Onchidoridoidea,Superfamily,246152,urn:lsid:marinespecies.org:taxname:246038
 urn:lsid:marinespecies.org:taxname:246153,Limoidea,Superfamily,246153,urn:lsid:marinespecies.org:taxname:1777
 urn:lsid:marinespecies.org:taxname:246229,Axiopsis,Genus,246229,urn:lsid:marinespecies.org:taxname:106798
@@ -2049,6 +2065,7 @@ urn:lsid:marinespecies.org:taxname:275232,Syngnathus scovelli,Species,275232,urn
 urn:lsid:marinespecies.org:taxname:275239,Chilomycterus antennatus,Species,275239,urn:lsid:marinespecies.org:taxname:126230
 urn:lsid:marinespecies.org:taxname:275240,Chilomycterus antillarum,Species,275240,urn:lsid:marinespecies.org:taxname:126230
 urn:lsid:marinespecies.org:taxname:275276,Sphoeroides greeleyi,Species,275276,urn:lsid:marinespecies.org:taxname:126241
+urn:lsid:marinespecies.org:taxname:275645,Opsanus beta,Species,275645,urn:lsid:marinespecies.org:taxname:158781
 urn:lsid:marinespecies.org:taxname:275721,Haemulon album,Species,275721,urn:lsid:marinespecies.org:taxname:158806
 urn:lsid:marinespecies.org:taxname:275724,Haemulon carbonarium,Species,275724,urn:lsid:marinespecies.org:taxname:158806
 urn:lsid:marinespecies.org:taxname:275725,Haemulon chrysargyreum,Species,275725,urn:lsid:marinespecies.org:taxname:158806
@@ -2478,6 +2495,7 @@ urn:lsid:marinespecies.org:taxname:413459,Lirularia,Genus,413459,urn:lsid:marine
 urn:lsid:marinespecies.org:taxname:413476,Cittarium,Genus,413476,urn:lsid:marinespecies.org:taxname:715868
 urn:lsid:marinespecies.org:taxname:413480,Areneidae,Family,413480,urn:lsid:marinespecies.org:taxname:156489
 urn:lsid:marinespecies.org:taxname:413481,Arene,Genus,413481,urn:lsid:marinespecies.org:taxname:413480
+urn:lsid:marinespecies.org:taxname:413964,Malpighiales,Order,413964,urn:lsid:marinespecies.org:taxname:449897
 urn:lsid:marinespecies.org:taxname:414697,Saxifragales,Order,414697,urn:lsid:marinespecies.org:taxname:886436
 urn:lsid:marinespecies.org:taxname:414725,Asterigerinoidea,Superfamily,414725,urn:lsid:marinespecies.org:taxname:163158
 urn:lsid:marinespecies.org:taxname:414754,Amaranthaceae,Family,414754,urn:lsid:marinespecies.org:taxname:196217
@@ -2582,6 +2600,7 @@ urn:lsid:marinespecies.org:taxname:420747,Ctenoides scaber,Species,420747,urn:ls
 urn:lsid:marinespecies.org:taxname:420749,Lima caribaea,Species,420749,urn:lsid:marinespecies.org:taxname:138125
 urn:lsid:marinespecies.org:taxname:420819,Chama sarda,Species,420819,urn:lsid:marinespecies.org:taxname:137775
 urn:lsid:marinespecies.org:taxname:420862,Angulus texanus,Species,420862,urn:lsid:marinespecies.org:taxname:146491
+urn:lsid:marinespecies.org:taxname:420932,Chione elevata,Species,420932,urn:lsid:marinespecies.org:taxname:206343
 urn:lsid:marinespecies.org:taxname:420973,Sphenia fragilis,Species,420973,urn:lsid:marinespecies.org:taxname:138212
 urn:lsid:marinespecies.org:taxname:421069,Bispira brunnea,Species,421069,urn:lsid:marinespecies.org:taxname:129523
 urn:lsid:marinespecies.org:taxname:421070,Branchiomma bairdi,Species,421070,urn:lsid:marinespecies.org:taxname:129524
@@ -2628,6 +2647,7 @@ urn:lsid:marinespecies.org:taxname:422076,Eurypanopeus turgidus,Species,422076,u
 urn:lsid:marinespecies.org:taxname:422081,Hexapanopeus paulensis,Species,422081,urn:lsid:marinespecies.org:taxname:158423
 urn:lsid:marinespecies.org:taxname:422085,Panopeus obesus,Species,422085,urn:lsid:marinespecies.org:taxname:106937
 urn:lsid:marinespecies.org:taxname:422086,Panopeus occidentalis,Species,422086,urn:lsid:marinespecies.org:taxname:106937
+urn:lsid:marinespecies.org:taxname:422088,Panopeus simpsoni,Species,422088,urn:lsid:marinespecies.org:taxname:106937
 urn:lsid:marinespecies.org:taxname:422097,Pilumnus floridanus,Species,422097,urn:lsid:marinespecies.org:taxname:106941
 urn:lsid:marinespecies.org:taxname:422105,Pilumnus sayi,Species,422105,urn:lsid:marinespecies.org:taxname:106941
 urn:lsid:marinespecies.org:taxname:422113,Nanoplax xanthiformis,Species,422113,urn:lsid:marinespecies.org:taxname:415677
@@ -2689,6 +2709,7 @@ urn:lsid:marinespecies.org:taxname:446438,Lampanella minima,Species,446438,urn:l
 urn:lsid:marinespecies.org:taxname:446893,Lacuna turrita,Species,446893,urn:lsid:marinespecies.org:taxname:138099
 urn:lsid:marinespecies.org:taxname:448282,Caulibugula armata,Species,448282,urn:lsid:marinespecies.org:taxname:225832
 urn:lsid:marinespecies.org:taxname:449895,Lilianae,Superorder,449895,urn:lsid:marinespecies.org:taxname:182757
+urn:lsid:marinespecies.org:taxname:449897,Rosanae,Superorder,449897,urn:lsid:marinespecies.org:taxname:182757
 urn:lsid:marinespecies.org:taxname:449898,Caryophyllanae,Superorder,449898,urn:lsid:marinespecies.org:taxname:182757
 urn:lsid:marinespecies.org:taxname:450194,Omalacantha,Genus,450194,urn:lsid:marinespecies.org:taxname:439056
 urn:lsid:marinespecies.org:taxname:451838,Achelous ordwayi,Species,451838,urn:lsid:marinespecies.org:taxname:206816
@@ -2924,6 +2945,7 @@ urn:lsid:marinespecies.org:taxname:758262,Orbicella franksi,Species,758262,urn:l
 urn:lsid:marinespecies.org:taxname:760385,Licornia regularis,Species,760385,urn:lsid:marinespecies.org:taxname:723635
 urn:lsid:marinespecies.org:taxname:760683,Acariformes,Superorder,760683,urn:lsid:marinespecies.org:taxname:292684
 urn:lsid:marinespecies.org:taxname:760885,Mitrella aurantiaca,Species,760885,urn:lsid:marinespecies.org:taxname:137804
+urn:lsid:marinespecies.org:taxname:762818,Penaeus setiferus,Species,762818,urn:lsid:marinespecies.org:taxname:106822
 urn:lsid:marinespecies.org:taxname:765242,Angustassiminea,Genus,765242,urn:lsid:marinespecies.org:taxname:390915
 urn:lsid:marinespecies.org:taxname:766775,Eatoniella afronigra,Species,766775,urn:lsid:marinespecies.org:taxname:196950
 urn:lsid:marinespecies.org:taxname:798765,Tanaidoidea,Superfamily,798765,urn:lsid:marinespecies.org:taxname:136152
