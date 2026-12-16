@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T16:57:13Z",
+  "generated_at": "2026-12-16T19:21:51Z",
   "generator": "R/generate-metadata-dist.R",
   "bundles": {
     "qc-metadata": {
       "path": "dist/qc-metadata.json",
-      "sha256": "07c8e01da947722f7095a81b9721b009099a1ea6cf4dec99c63695d55506df5e",
-      "bytes": 172703,
+      "sha256": "28ab9ca8a6f9a6792a96bda827f809f1213d42ed1c8765119d05f15864be6b73",
+      "bytes": 172711,
       "tables": {
         "database_structure": {
           "rows": 597,
@@ -348,7 +348,7 @@
     "table-metadata/column-ids/seagrass-monitoring_column-ids.csv": "4a5efab51b22f090a3bad09f2a356cd3327dba006ab0e227e50e61ec8a30c869",
     "table-metadata/column-ids/sites-and-partners_column-ids.csv": "cd23ea18d583c6d7c728afd925e31bc467392e25a009e20387b1cd54fc6a0776",
     "table-metadata/column-ids/taxonomy-and-functional-groups_column-ids.csv": "7fe2ae68d980ed441510c16420b6d61b501750eeeb9affaf7535dc18d849a97f",
-    "table-metadata/column-lookups/column_lookups.csv": "238dc945b07e32d34c5050e487174951b351a643f9ade35100b5d4c6ac3cdd9a",
+    "table-metadata/column-lookups/column_lookups.csv": "6aa00d668cc1cca6cd76a027d192357fb54c1e5f2640ffe02efe1a2b8d07ca65",
     "table-metadata/controlled-vocabularies/annotations_controlled-vocabularies.csv": "f3ccdf63ea843881bada03115c754839c1116e717a5434669cd8c9a3abb833f3",
     "table-metadata/controlled-vocabularies/cross_protocol_vocabularies.csv": "3baaa4d513822156bbec2f6da6c46d1899c5d97ab23dc6f7e746d29daab6714e",
     "table-metadata/controlled-vocabularies/fouling-panels_controlled-vocabularies.csv": "1200df8d50c1fec5115655f37155684940c1d8b88e6d317df620dc559ef88849",
