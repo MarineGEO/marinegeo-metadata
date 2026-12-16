@@ -1,25 +1,25 @@
 column_id,label,definition,unit
 decimal_latitude,Decimal latitude,,degree
 decimal_longitude,Decimal longitude,,degree
-density_quadrat_dimensions,Density quadrat dimensions,,
+density_quadrat_dimensions,Density quadrat dimensions,The size of the quadrat used for density estimation; recommended as ".25m x .25m" in the MarineGEO protocol.,
 deployment_date,Deployment date,,
-depth_max_m,Maximum depth,,m
-depth_min_m,Minimum depth,,m
+depth_max_m,Maximum depth,Maximum depth of transect at time of sampling in meters,m
+depth_min_m,Minimum depth,Minimum depth of transect at time of sampling in meters,m
 habitat_marinegeo,Habitat (MarineGEO),,
 identification_notes,Identification notes,,
 input_filename,Input filename,,
 oyster_height_mm,Oyster shell height,,mm
-partner_code,Partner code,,
+partner_code,Partner code,Partner codes are six digit codes that uniquely identify partner institutions,
 retrieval_date,Retrieval date,,
-row_uuid,Row uuid,,
+row_uuid,Row uuid,A row-based unique identifier generated via a hash of column values that represent an observation for a given table,
 rugosity,Rugosity index,,
-sample_collection_date,Sample collection date,,
-sample_event_id,Sample event id,,
+sample_collection_date,Sample collection date,The date of sample collection in the format YYYY-MM-DD,
+sample_event_id,Sample event id,Sample Event IDs represent a sampling event - such as seagrass monitoring protocols - at a specific site.  They provide clarity in instances where the same protocol may be conducted at a site more than once per year and be distinguished as separate sampling events or when transects are sampled on different days at a site but should be considered a single sample event.,
 sample_height_notes,Sample height notes,,
 sample_metadata_notes,Sample metadata notes,,
 scientific_name,Scientific name,,
-site_code_marinegeo,Site code (MarineGEO),,
-site_name_marinegeo,Site name (MarineGEO),,
+site_code_marinegeo,Site code (MarineGEO),A unique six digit code that uniquely identifies sites within the MarineGEO network.,
+site_name_marinegeo,Site name (MarineGEO),Name of the sampled site. These may not be universally unique among MarineGEO partners; use the site_code column as a unique site identifier for MarineGEO data.,
 table_id,Table id,,
-transect,Transect,,
-transect_length_m,Transect length,,m
+transect,Transect,The number of the transect sampled (e.g. 1;2;3),
+transect_length_m,Transect length,Length of transect in meters. This is usually 50 but could vary depending on site characteristics.,m
