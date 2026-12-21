@@ -17,11 +17,11 @@ taxonomy-and-functional-groups,nested_labelsets,tree_name,STRING,,TRUE,functiona
 sites-and-partners,site_lookup,partner_code,STRING,fail,,partner_code
 sites-and-partners,site_lookup,site_code,STRING,fail,TRUE,site_code_marinegeo
 sites-and-partners,site_lookup,site_name,STRING,fail,,site_name_marinegeo
+sites-and-partners,site_lookup,country,STRING,fail,,country
 sites-and-partners,site_lookup,habitat,STRING,,,habitat_marinegeo
 sites-and-partners,site_lookup,latitude,DOUBLE,,,decimal_latitude
 sites-and-partners,site_lookup,longitude,DOUBLE,,,decimal_longitude
 sites-and-partners,partner_lookup,partner_code,STRING,fail,TRUE,partner_code
 sites-and-partners,partner_lookup,partner_name,STRING,fail,,partner_name
 sites-and-partners,partner_lookup,institution,STRING,,,institution
-sites-and-partners,partner_lookup,country,STRING,,,country
 sites-and-partners,partner_lookup,partner_type,STRING,warn,,partner_type

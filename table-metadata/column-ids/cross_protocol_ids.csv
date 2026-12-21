@@ -22,4 +22,8 @@ site_code_marinegeo,Site code (MarineGEO),A unique six digit code that uniquely 
 site_name_marinegeo,Site name (MarineGEO),Name of the sampled site. These may not be universally unique among MarineGEO partners; use the site_code column as a unique site identifier for MarineGEO data.,
 table_id,Table id,,
 transect,Transect,The number of the transect sampled (e.g. 1;2;3),
+transect_begin_decimal_latitude,Transect start latitude,Latitude of the start point of the transect in decimal degrees (WGS84).,degree
+transect_begin_decimal_longitude,Transect start longitude,Longitude of the start point of the transect in decimal degrees (WGS84).,degree
+transect_end_decimal_latitude,Transect end latitude,Latitude of the end point of the transect in decimal degrees (WGS84).,degree
+transect_end_decimal_longitude,Transect end longitude,Longitude of the end point of the transect in decimal degrees (WGS84).,degree
 transect_length_m,Transect length,Length of transect in meters. This is usually 50 but could vary depending on site characteristics.,m

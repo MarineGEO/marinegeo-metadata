@@ -82,7 +82,7 @@ sorted filename order, then the row order within each file.
 
 `column_id,label,definition,unit`
 
-One row per unique column ID — 239 ids covering all 570
+One row per unique column ID — 254 ids covering all 597
 `database_structure` rows. `column_id` is lower-case `^[a-z0-9_]+$` and unique.
 The split
 across files is purely for navigation: `cross_protocol_ids.csv` for ids used by

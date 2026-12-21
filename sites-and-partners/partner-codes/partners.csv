@@ -1,74 +1,74 @@
-partner_code,partner_name,institution,country,partner_type
-AUS-COR,AUS-COR Project Partner,NA,Australia,project
-AUS-FNQ,AUS-FNQ Project Partner,NA,Australia,project
-AUS-PRB,AUS-PRB Project Partner,NA,Australia,project
-AUS-SEQ,AUS-SEQ Project Partner,NA,Australia,project
-AUS-USC,AUS-USC Project Partner,NA,Australia,project
-BLZ-CBC,"Carrie Bow Cay, Belize",Carrie Bow Cay field station Belize,Belize,observatory
-BRA-SSC,São Sebastião Channel,CEBIMAR,Brazil,observatory
-CAN-BCC,"British Columbia, Canada",Hakai Institute,Canada,observatory
-CAN-SLR,"St. Lawrence River, Canada",,Canada,observatory
-CHI-HKG,Hong Kong,Hong Kong University,China,observatory
-CHL-CQB,CHL-CQB Project Partner,Universidad Catolica del Norte,Chile,project
-FIN-GOF,FIN-GOF Project Partner,NA,Finland,project
-FRA-SUD,FRA-SUD Project Partner,NA,France,project
-HRV-ZAD,HRV-ZAD Project Partner,NA,Croatia,project
-IDN-SIR,IDN-SIR Project Partner,NA,Indonesia,project
-IRL-DUB,IRL-DUB Project Partner,NA,Ireland,project
-KOR-DDB,KOR-DDB Project Partner,NA,Korea,project
-MDG-RGN,MDG-RGN Project Partner,NA,Madagascar,project
-MDV-OIL,MDV-OIL Project Partner,NA,Maldives,project
-MEX-ENS,MEX-ENS Project Partner,NA,Mexico,project
-MEX-PUM,MEX-PUM Project Partner,NA,Mexico,project
-NOR-ROV,NOR-ROV Project Partner,NORD University,Norway,project
-PAN-BDT,"Bocas del Toro, Panama",Smithsonian Tropical Research Station,Panama,observatory
-PER-CCP,"Central Coast, Peru",Smithsonian Conservation Biology Institute,Peru,observatory
-PHL-PBT,PHL-PBT Project Partner,Mindanao State University Tawi-Tawi,Philippines,project
-POR-MAD,"Madeira Island, Portugal",MARE â€“ Marine and Environmental Sciences Centre,Portugal,observatory
-SAU-RSK,"Red Sea, Saudi Arabia",KAUST,Saudi Arabia,observatory
-SWE-KAT,SWE-KAT Project Partner,Uppsala University,Sweden,project
-TUN-MON,"Monastir Bay, Tunisia",Notre Grand Bleu,Tunisia,observatory
-USA-AKA,USA-AKA Project Partner,NA,USA,project
-USA-ALD,"Dauphin Island, USA",Dauphin Island Sea Lab,USA,observatory
-USA-DEB,USA-DEB,,USA,observatory
-USA-GAL,USA-GAL,,USA,observatory
-USA-HAT,USA-HAT Project Partner,NA,USA,project
-USA-IRL,"Indian River Lagoon, USA",Smithsonian Marine Station,USA,observatory
-USA-LIS,"Long Island Sound, USA",Stony Brook University,USA,observatory
-USA-LJC,USA-LJC Project Partner,NA,USA,project
-USA-MDA,"Upper Chesapeake Bay, USA",Smithsonian Environmental Research Center,USA,observatory
-USA-MIA,"Miami-Dade, USA",,USA,observatory
-USA-NCC,USA-NCC Project Partner,NA,USA,project
-USA-NCT,USA-NCT Project Partner,NA,USA,project
-USA-ORC,USA-ORC Project Partner,NA,USA,project
-USA-SFB,San Francisco Bay,NA,USA,observatory
-USA-TXS,"Gulf Coast, Texas, USA",Texas A&M University Corpus Christi,USA,observatory
-USA-VAS,USA-VAS Project Partner,NA,USA,project
-USA-VAY,"Lower Chesapeake Bay, USA",Virginia Institute of Marine Sceince,USA,observatory
-USA-WAR,USA-WAR Project Partner,NA,USA,project
-VEN-LCO,VEN-LCO Project Partner,NA,Venezuela,project
-IRL-KYF,IRL-KYF,,,
-CAN-BCQ,CAN-BCQ,,,
-USA-SBC,USA-SBC,,,
-USA-MWH,USA-MWH,,,
-USA-CBB,USA-CBB,,,
-USA-HIK,USA-HIK,,,
-USA-WAS,USA-WAS,,,
-USA-PIS,USA-PIS,,USA,project
-USA-RCR,USA-RCR,,USA,project
-USA-TMR,USA-TMR,,USA,project
-USA-SRI,USA-SRI,,USA,project
-USA-PDI,USA-PDI,,USA,project
-USA-BGS,USA-BGS,,USA,project
-USA-SPI,USA-SPI,,USA,project
-USA-IRN,USA-IRN,,USA,project
-USA-CHC,USA-CHC,,USA,project
-CAN-PEI,CAN-PEI,,USA,project
-USA-SGI,USA-SGI,,USA,project
-USA-HTR,USA-HTR,,USA,project
-PRI-PAR,PRI-PAR,,Puerto Rico,project
-URY-ROC,URY-ROC,,Uruguay,project
-USA-KEN,USA-KEN,,USA,project
-USA-ORE,USA-ORE,,USA,project
-GBR-SCT,"Loch Craignish, Scotland",SAMS,Scotland,
-USA-CHS,"Charleston, USA",College of Charleston,USA,
+partner_code,partner_name,institution,partner_type
+AUS-COR,AUS-COR Project Partner,NA,project
+AUS-FNQ,AUS-FNQ Project Partner,NA,project
+AUS-PRB,AUS-PRB Project Partner,NA,project
+AUS-SEQ,AUS-SEQ Project Partner,NA,project
+AUS-USC,AUS-USC Project Partner,NA,project
+BLZ-CBC,"Carrie Bow Cay, Belize",Carrie Bow Cay field station Belize,observatory
+BRA-SSC,São Sebastião Channel,CEBIMAR,observatory
+CAN-BCC,"British Columbia, Canada",Hakai Institute,observatory
+CAN-SLR,"St. Lawrence River, Canada",,observatory
+CHI-HKG,Hong Kong,Hong Kong University,observatory
+CHL-CQB,CHL-CQB Project Partner,Universidad Catolica del Norte,project
+FIN-GOF,FIN-GOF Project Partner,NA,project
+FRA-SUD,FRA-SUD Project Partner,NA,project
+HRV-ZAD,HRV-ZAD Project Partner,NA,project
+IDN-SIR,IDN-SIR Project Partner,NA,project
+IRL-DUB,IRL-DUB Project Partner,NA,project
+KOR-DDB,KOR-DDB Project Partner,NA,project
+MDG-RGN,MDG-RGN Project Partner,NA,project
+MDV-OIL,MDV-OIL Project Partner,NA,project
+MEX-ENS,MEX-ENS Project Partner,NA,project
+MEX-PUM,MEX-PUM Project Partner,NA,project
+NOR-ROV,NOR-ROV Project Partner,NORD University,project
+PAN-BDT,"Bocas del Toro, Panama",Smithsonian Tropical Research Station,observatory
+PER-CCP,"Central Coast, Peru",Smithsonian Conservation Biology Institute,observatory
+PHL-PBT,PHL-PBT Project Partner,Mindanao State University Tawi-Tawi,project
+POR-MAD,"Madeira Island, Portugal",MARE â€“ Marine and Environmental Sciences Centre,observatory
+SAU-RSK,"Red Sea, Saudi Arabia",KAUST,observatory
+SWE-KAT,SWE-KAT Project Partner,Uppsala University,project
+TUN-MON,"Monastir Bay, Tunisia",Notre Grand Bleu,observatory
+USA-AKA,USA-AKA Project Partner,NA,project
+USA-ALD,"Dauphin Island, USA",Dauphin Island Sea Lab,observatory
+USA-DEB,USA-DEB,,observatory
+USA-GAL,USA-GAL,,observatory
+USA-HAT,USA-HAT Project Partner,NA,project
+USA-IRL,"Indian River Lagoon, USA",Smithsonian Marine Station,observatory
+USA-LIS,"Long Island Sound, USA",Stony Brook University,observatory
+USA-LJC,USA-LJC Project Partner,NA,project
+USA-MDA,"Upper Chesapeake Bay, USA",Smithsonian Environmental Research Center,observatory
+USA-MIA,"Miami-Dade, USA",,observatory
+USA-NCC,USA-NCC Project Partner,NA,project
+USA-NCT,USA-NCT Project Partner,NA,project
+USA-ORC,USA-ORC Project Partner,NA,project
+USA-SFB,San Francisco Bay,NA,observatory
+USA-TXS,"Gulf Coast, Texas, USA",Texas A&M University Corpus Christi,observatory
+USA-VAS,USA-VAS Project Partner,NA,project
+USA-VAY,"Lower Chesapeake Bay, USA",Virginia Institute of Marine Sceince,observatory
+USA-WAR,USA-WAR Project Partner,NA,project
+VEN-LCO,VEN-LCO Project Partner,NA,project
+IRL-KYF,IRL-KYF,,
+CAN-BCQ,CAN-BCQ,,
+USA-SBC,USA-SBC,,
+USA-MWH,USA-MWH,,
+USA-CBB,USA-CBB,,
+USA-HIK,USA-HIK,,
+USA-WAS,USA-WAS,,
+USA-PIS,USA-PIS,,project
+USA-RCR,USA-RCR,,project
+USA-TMR,USA-TMR,,project
+USA-SRI,USA-SRI,,project
+USA-PDI,USA-PDI,,project
+USA-BGS,USA-BGS,,project
+USA-SPI,USA-SPI,,project
+USA-IRN,USA-IRN,,project
+USA-CHC,USA-CHC,,project
+CAN-PEI,CAN-PEI,,project
+USA-SGI,USA-SGI,,project
+USA-HTR,USA-HTR,,project
+PRI-PAR,PRI-PAR,,project
+URY-ROC,URY-ROC,,project
+USA-KEN,USA-KEN,,project
+USA-ORE,USA-ORE,,project
+GBR-SCT,"Loch Craignish, Scotland",SAMS,
+USA-CHS,"Charleston, USA",College of Charleston,
