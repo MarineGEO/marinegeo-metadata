@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T20:26:11Z",
+  "generated_at": "2026-12-21T20:17:59Z",
   "generator": "R/generate-metadata-dist.R",
   "bundles": {
     "qc-metadata": {
       "path": "dist/qc-metadata.json",
-      "sha256": "4265b9811a7c3f0fbfae89085e2f413c2a2e1215abacd57f60a3d9684a78ebc1",
-      "bytes": 175488,
+      "sha256": "0a15640e45fd9fb58ed05af45a78775491d032962d3562b1d4ae7b325077a7f3",
+      "bytes": 176480,
       "tables": {
         "database_structure": {
           "rows": 597,
@@ -345,9 +345,9 @@
     "table-metadata/column-ids/oyster-experiment-2025_column-ids.csv": "2232c6a426276e0160aa13f6f8d1894fe402a8453e8530d7fa465d7ebb18b818",
     "table-metadata/column-ids/oyster-reef-monitoring_column-ids.csv": "7bbb2772391077f43638e2929aeb12146be6ae571b0da73679a12f21687eb82d",
     "table-metadata/column-ids/reef-life-survey_column-ids.csv": "c7193e8a74f7ca02e8ad61b42bcaad7f12a364ba54de6d4422bd8938fcff6659",
-    "table-metadata/column-ids/seagrass-monitoring_column-ids.csv": "c29eb71a1ceccf1a32ce8e6ef64819db289f37fcc57572d2ce57d843c5029279",
+    "table-metadata/column-ids/seagrass-monitoring_column-ids.csv": "26e96e5e171617fbe5ce1f7074c0813250e258b7661e15e8ad1d7f369768014f",
     "table-metadata/column-ids/sites-and-partners_column-ids.csv": "cd23ea18d583c6d7c728afd925e31bc467392e25a009e20387b1cd54fc6a0776",
-    "table-metadata/column-ids/taxonomy-and-functional-groups_column-ids.csv": "7fe2ae68d980ed441510c16420b6d61b501750eeeb9affaf7535dc18d849a97f",
+    "table-metadata/column-ids/taxonomy-and-functional-groups_column-ids.csv": "05373e741aeae1192e3f147c19b761a4cb80f884d79a9c942d5821d21e54018c",
     "table-metadata/column-lookups/column_lookups.csv": "6aa00d668cc1cca6cd76a027d192357fb54c1e5f2640ffe02efe1a2b8d07ca65",
     "table-metadata/controlled-vocabularies/annotations_controlled-vocabularies.csv": "f3ccdf63ea843881bada03115c754839c1116e717a5434669cd8c9a3abb833f3",
     "table-metadata/controlled-vocabularies/cross_protocol_vocabularies.csv": "3baaa4d513822156bbec2f6da6c46d1899c5d97ab23dc6f7e746d29daab6714e",

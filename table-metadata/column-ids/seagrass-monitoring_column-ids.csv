@@ -2,7 +2,7 @@ column_id,label,definition,unit
 abundance_per_macrophyte_g,Abundance per macrophyte mass,,individuals per g
 biomass_type,Biomass type,,
 blades_dry_mass_g,Blade dry mass,The dry mass of seagrass blades,g
-compass_bearing,Compass bearing,,
+compass_bearing,Compass bearing,The compass bearing of the transect in degrees. Used when no end coordinates are recorded but the start latitude and longitude should still be recorded.,
 corer_dimensions,Corer dimensions,,
 cover_code,Cover code,Braun-Blanquet ordinal scale: 0 = no cover; 0.1 = a single shoot or 1-2% cover; 0.5 = a few shoots or 3-5% cover; 1 = 5 - 25% cover; 2 = 25 to 50% cover; 3 = 50 to 75% cover;  4 = 75 to 100% cover,
 cover_method,Cover method,The method used to estimate cover: visual estimation; Braun-Blanquet; point count (in-situ with quadrat); 5% bins; photoquadrats,
@@ -13,10 +13,10 @@ epifauna_count,Epifauna count,,individuals
 epifauna_notes,Epifauna notes,,
 flowers_present,Flowers present,The presence or absence of flowers on shoots within the density quadrat.,
 grazing_scars_present,Grazing scars present,The presence or absence of grazing scars on the seagrass shoot. ,
-leaf_length_mm,Leaf length,,mm
+leaf_length_mm,Leaf length,The length of the seagrass leaf in millimeters,mm
 leaf_measurement_notes,Leaf measurement notes,,
-leaf_rank,Leaf rank,,
-leaf_width_mm,Leaf width,,mm
+leaf_rank,Leaf rank,The age rank of the leaf; innermost/youngest =1; next = 2; etc.,
+leaf_width_mm,Leaf width,The width of the seagrass leaf in millimeters,mm
 macro_invert_id,Macro invert id,,
 macro_invert_sample_notes,Macro invert sample notes,,
 macroalgae_dry_mass_g,Macroalgae dry mass,,g
@@ -25,13 +25,13 @@ macroinvertebrate_size_mm,Macroinvertebrate size,,mm
 macrophyte_mass_notes,Macrophyte mass notes,,
 median_leaf_length_mm,Median leaf length,The median leaf length of the five leaves/blades measured for the shoot,mm
 percent_cover_seagrass,Percent cover,The estimated percent cover. Note that if the method is Braun-Blanquet then percent cover represents the estimated cover for a given class in the ordinal scale. Point count results represent the product of the point count with the number of points sampled.,percent
-point_count_seagrass_cover,Point count,,
-points_in_quadrat_seagrass_cover,Points in quadrat,,
+point_count_seagrass_cover,Point count,The number of points intersecting overlaying the target species; only used with the point count method,
+points_in_quadrat_seagrass_cover,Points in quadrat,The number of points in the quadrat; only used with the point count method,
 quadrat_in_transect_50m,Quadrat number in a 50 m transect,The quadrat number along the transect that the sample was collected from. Usually  represented as an integer 1 - 6. Alternatively may represent the distance along the transect that the sample was collected (1-50m). In either case quadrats will be consistant across tables for a given sample event.,
 sample_data_notes,Sample data notes,,
 sample_dry_mass_g,Sample dry mass,,g
-scientific_name_seagrass_cover,Scientific name,,
-scientific_name_seagrass_only,Scientific name,,
+scientific_name_seagrass_cover,Scientific name,Scientific name using standard scientific nomenclature. If the species cannot be identified to species; genus or higher classification or a functional group may be provided.,
+scientific_name_seagrass_only,Scientific name,Scientific name using standard scientific nomenclature. If the species cannot be identified to species; genus or higher classification or a functional group may be provided.,
 sediment_type,Sediment type,The type of sediment: mixed; sand; mud; shell; rock,
 sheath_and_epibiont_notes,Sheath and epibiont notes,,
 sheath_length_mm,Sheath length,The length of the sheath measured for the sample,mm
