@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T21:23:12Z",
+  "generated_at": "2026-12-21T21:43:52Z",
   "generator": "R/generate-metadata-dist.R",
   "bundles": {
     "qc-metadata": {
       "path": "dist/qc-metadata.json",
-      "sha256": "a2b2a92d9b15523c4823bb1b21bd16c600cf0a8ea3bfc75035cc1ae4e2886259",
-      "bytes": 178186,
+      "sha256": "ed9955056d25e1ee520d740b08fd1c551579429169f9109a36fcd38b37594b4c",
+      "bytes": 178236,
       "tables": {
         "database_structure": {
           "rows": 597,
@@ -145,8 +145,8 @@
     },
     "sites": {
       "path": "dist/sites.json",
-      "sha256": "7de0ee82394977c48e74afb0ab64e7f977ef5551793cd3be6856b455991a21cb",
-      "bytes": 55141,
+      "sha256": "1f6df6b29009178c5079b4b9f637200508b75c2db04561fd80ea5fb6433492a0",
+      "bytes": 57562,
       "tables": {
         "partner_codes": {
           "rows": 73,
@@ -161,10 +161,6 @@
             },
             {
               "name": "institution",
-              "type": "character"
-            },
-            {
-              "name": "country",
               "type": "character"
             },
             {
@@ -186,6 +182,10 @@
             },
             {
               "name": "site_name",
+              "type": "character"
+            },
+            {
+              "name": "country",
               "type": "character"
             },
             {
@@ -346,7 +346,7 @@
     "table-metadata/column-ids/oyster-reef-monitoring_column-ids.csv": "7bbb2772391077f43638e2929aeb12146be6ae571b0da73679a12f21687eb82d",
     "table-metadata/column-ids/reef-life-survey_column-ids.csv": "c7193e8a74f7ca02e8ad61b42bcaad7f12a364ba54de6d4422bd8938fcff6659",
     "table-metadata/column-ids/seagrass-monitoring_column-ids.csv": "ebf5beb4c28607197db1457d3f100470bcbc9dc01e74d6556c819ac3ebb2e56d",
-    "table-metadata/column-ids/sites-and-partners_column-ids.csv": "cd23ea18d583c6d7c728afd925e31bc467392e25a009e20387b1cd54fc6a0776",
+    "table-metadata/column-ids/sites-and-partners_column-ids.csv": "609bfb0f132de6cfc6489a3de11f3d84b1b04ffe03fd514a499c3051f629d247",
     "table-metadata/column-ids/taxonomy-and-functional-groups_column-ids.csv": "9c33e15ff4f3e86daf156d739b279e82b1ec30fa07f911b6d978215063b7d800",
     "table-metadata/column-lookups/column_lookups.csv": "6aa00d668cc1cca6cd76a027d192357fb54c1e5f2640ffe02efe1a2b8d07ca65",
     "table-metadata/controlled-vocabularies/annotations_controlled-vocabularies.csv": "f3ccdf63ea843881bada03115c754839c1116e717a5434669cd8c9a3abb833f3",
@@ -358,7 +358,7 @@
     "table-metadata/data-structure/annotations_data-structure.csv": "0891e40e14258483b65739527eb6afecae2b921d191c338a6a36ce64d13d2b55",
     "table-metadata/data-structure/darwin-core_data-structure.csv": "ac7b00dd61a8a30951bcbeb237242b303861127117ba4735e4b8fcc92715fa99",
     "table-metadata/data-structure/fouling-panels_data-structure.csv": "d329fb3a27c36b1c929488e5346503cc7bb537aaa16d65cdba7389526aab48ab",
-    "table-metadata/data-structure/marinegeo_metadata_tables.csv": "e6e461a3be267a8f69d66017c4d91440be5b08a03bf7821969b2500c99b9b413",
+    "table-metadata/data-structure/marinegeo_metadata_tables.csv": "295d0bf8eddb58ecff649747598c2f5c48ff7b774f23c0f319f3f545d7072c2e",
     "table-metadata/data-structure/oyster-experiment-2025_data-structure.csv": "8545956a24a0baf56b002092645a96fc40db4a063fd69b24ffea76ee9ea467a4",
     "table-metadata/data-structure/oyster-reef-monitoring_data-structure.csv": "4ea42cae81ce03b74a45c42686572927122289f474bba66321a2366a22920812",
     "table-metadata/data-structure/reef-life-survey_data-structure.csv": "ab98334ab104c5264f0fbdf6e02598ade5e0d53eda6b022d35f53b042fb84287",
@@ -367,31 +367,31 @@
     "table-metadata/numeric-ranges/oyster-reef-monitoring_numeric-ranges.csv": "8891db027a577bd93bdd0f3903d70289d6e028309edc3d08b6dccd682050d502",
     "table-metadata/numeric-ranges/reef-life-survey_numeric-ranges.csv": "16966871e3171c6e7033688ba8b92abd14bb438f6cb99ad70734da2be99e4c1b",
     "table-metadata/numeric-ranges/seagrass-monitoring_numeric-ranges.csv": "8ca11c25f73bbfe30967d1238e44bf2283fd4ec30812fc977e8e1779ce6df6d8",
-    "sites-and-partners/partner-codes/partners.csv": "836a397546cf4c55148d73f495833569c1a72327a008ed853ff08e3f336b3937",
-    "sites-and-partners/site-names/3M_partners_locations.csv": "8cf0733171468bfc75c3bcc95f3fb99efb5c40fe22241c8e2722d925c22e83fb",
-    "sites-and-partners/site-names/BLZ-CBC_locations.csv": "f65b903241bbb9e730ad295ced90efa4d76a1b9a964d73ffff6d60e6ab914a44",
-    "sites-and-partners/site-names/BRA-SSC_locations.csv": "e77c340c3eecb01129e1f71186ba05b60f48891bf26e55177b7dfc3a5d4191b9",
-    "sites-and-partners/site-names/CAN-BCC_locations.csv": "fa30c455f89c5d10f627d5cded7e6eed105c1b1edcd23e0554b31aee81c557b1",
-    "sites-and-partners/site-names/CAN-BCQ_locations.csv": "d03c9c175aadf229209d1841842bd982f5cb7a4d8c10eebead4064958e9ec081",
-    "sites-and-partners/site-names/CAN-SLR_locations.csv": "5fe939722208c689ae11d087d733d35efb70b9692358dea9646338b6d62e4556",
-    "sites-and-partners/site-names/CHI-HKG_locations.csv": "c914318db6ceb7aad99e991f9eb1c08f3a887fc71d7ca1a010915c7af8ad8b1a",
-    "sites-and-partners/site-names/GBR-SCT_locations.csv": "33584cde9649e73b6c834ecd0944a5299222bc962a3dbd722a46916c46a9f2e8",
-    "sites-and-partners/site-names/IRL-KYF_locations.csv": "252393fa1c5330a4811cdc70fa0879ca468afee7b20068a23eaf2ec011aa308a",
-    "sites-and-partners/site-names/oyster_project_partners.csv": "6f9c4461a9477a592671254c630eb7aee819129a3d4c756e5962a9622d41e4f6",
-    "sites-and-partners/site-names/PAN-BDT_locations.csv": "1f4150099e1bc9dc4c2be6ac7f57938516d94a291caad8ce0629c0da3c28d29a",
-    "sites-and-partners/site-names/PER-CCP_locations.csv": "0fad6eae2ce49e286537d72482e0345977665219bcdf64b25b3cf5112d515060",
-    "sites-and-partners/site-names/POR-MAD_locations.csv": "ec923db602fd72fcb5246aed4238392b6e6782f6e7162fadcfdf7ed5134eeb66",
-    "sites-and-partners/site-names/project-partners_locations.csv": "7bb94c333d475a62ebe2a1f19d875adc0f39012b66ecd5adae1ccc4aa78588bc",
-    "sites-and-partners/site-names/SAU-RSK_locations.csv": "163c5b38f08d33dd994873ac70f76fc2fd84fb50a1b12ed5397bfc32b039b38b",
-    "sites-and-partners/site-names/USA-ALD_locations.csv": "2f304b13d0e404a06b567bbb7b25ae726fe83b2407556e89c9ad5820e06267c5",
-    "sites-and-partners/site-names/USA-CHS_locations.csv": "b97234b23ac13e52ed8df27174b7a24bfec8543e9657a7c2b747ab451282c867",
-    "sites-and-partners/site-names/USA-IRL_locations.csv": "0b4d23fc2328b884a52702d55bfa25f776ad5feeee46007faae6db3dbe4f3bbe",
-    "sites-and-partners/site-names/USA-LIS_locations.csv": "9253d703be2b89b1bd8b3470688a1c1043df3bb04403a3165b26f6b7c8cb87c1",
-    "sites-and-partners/site-names/USA-MDA_locations.csv": "ec3358d9ad232f0bcfef3efbc0327002952f9fa77ba0fc9b08fea3d3b7e3a0c4",
-    "sites-and-partners/site-names/USA-SFB_locations.csv": "73c189419676d9c1fb1271549df7cc82487fe51e6330209a02fefdf3fbc59779",
-    "sites-and-partners/site-names/USA-TXS_locations.csv": "2c247ebbb86fa598629b7209e1879a155426e6c1b0b43902147ad775e156bed3",
-    "sites-and-partners/site-names/USA-VAY_locations.csv": "136450fe33db017587e74fee78b62a1532a42b80c05a5293ad479c7465725d04",
-    "sites-and-partners/site-names/USA-WAS_locations.csv": "d4ada93de797bcd4c9db2a6061013a1ccbfaf585047713debba0b737f013e0b8",
+    "sites-and-partners/partner-codes/partners.csv": "a58966a09845fa2faabf2adc97bb76576e00af54aece5ada6fd615c27da255ac",
+    "sites-and-partners/site-names/3M_partners_locations.csv": "cee9655b3e1a2c145f9e664459d7124603503d876a618573db9a22d6b85054b3",
+    "sites-and-partners/site-names/BLZ-CBC_locations.csv": "e01aafd9115be9ad1be19c5d2371c49182891120c2979394f4988cba067efa07",
+    "sites-and-partners/site-names/BRA-SSC_locations.csv": "1f8de1e16efa63229c76425b28f13d661cc8fa0d4c8cc70fa99dbcb5b5ca493f",
+    "sites-and-partners/site-names/CAN-BCC_locations.csv": "3bbbd46d897226cf35a298efccf1d0f39c26854cf173dc77d0bee74c9e4f9fc7",
+    "sites-and-partners/site-names/CAN-BCQ_locations.csv": "28b176b51382925a62e69046a276fb71b0fdb286d4e3b1f70586d53056a195eb",
+    "sites-and-partners/site-names/CAN-SLR_locations.csv": "0184b51413dc383a17ebc72f01da99cd1c2629e971c9032f804d1b2f5c7dd288",
+    "sites-and-partners/site-names/CHI-HKG_locations.csv": "923ae8524cd655fe4879745f09c749adec5479930921aa85af8fd4005b408e79",
+    "sites-and-partners/site-names/GBR-SCT_locations.csv": "7600f428e8e0344db5d85e5f410d8ca876121c324a7f602fcbe0310167a55600",
+    "sites-and-partners/site-names/IRL-KYF_locations.csv": "02452aa54d91480ab6b11c17e64cf466ce11d6f79c7ad80db3e7484e8c859b4b",
+    "sites-and-partners/site-names/oyster_project_partners.csv": "09b16d4fb15533685eaf3e2e3f88420a2df7cb6acde035f412d2bd7062da3f4f",
+    "sites-and-partners/site-names/PAN-BDT_locations.csv": "6cef3c351c5d607a527bd41785242c1db8137bd67a76192b96ed64e07419e7ec",
+    "sites-and-partners/site-names/PER-CCP_locations.csv": "9709ce014f58abfe7180abf260bae19f5efa490c50dd01fa2b6d533f99adbb74",
+    "sites-and-partners/site-names/POR-MAD_locations.csv": "5abd7ee1a7aab86409151db7daa6689b3217877fe31b17691f1ab67a0dd827ae",
+    "sites-and-partners/site-names/project-partners_locations.csv": "0488a4ed9453b28242e2a9a822979bc01ede5d16091645b6c57344446845cc21",
+    "sites-and-partners/site-names/SAU-RSK_locations.csv": "e216222906e16ad6d9f04d5b110cb6e1415071f975005128008756b496b76d07",
+    "sites-and-partners/site-names/USA-ALD_locations.csv": "b8911513505400d4a1ec7c124e0c16d0a6b388d3eacbe43bce7458ac43b81ab3",
+    "sites-and-partners/site-names/USA-CHS_locations.csv": "e1c789576dd0c7636aa4eb84ea4f7154a27d7b8cd841fb2fb1be464347f1b958",
+    "sites-and-partners/site-names/USA-IRL_locations.csv": "9790bdbd6d66e7553c994ab1cf41b1d676f3bd4fd742d35616e3f04f30340228",
+    "sites-and-partners/site-names/USA-LIS_locations.csv": "75f4fa0c00ff1e41595a8176e36cc38eb16311f8fd20b5a5ac24deadfba27a15",
+    "sites-and-partners/site-names/USA-MDA_locations.csv": "ba3a49ff19b807ec2cc1c1778d65095f68427c623844deb73ab12693427dcae9",
+    "sites-and-partners/site-names/USA-SFB_locations.csv": "5a2f5e400a87adab206af7dbeff306b8258117610093303016e30c3eb690cca7",
+    "sites-and-partners/site-names/USA-TXS_locations.csv": "7867920544f1a802ea958dfe5d8356c76ebb9e6a0ea4b428db9dc87590d7c12c",
+    "sites-and-partners/site-names/USA-VAY_locations.csv": "de8ea911bb163c59b82a9535456c5af9f70d48d30adcc8fe140e027f5e2b9b08",
+    "sites-and-partners/site-names/USA-WAS_locations.csv": "a0b28c7c5309f932dd1727a161364cb88269c8ba561d64127987908de281d14c",
     "taxonomy-and-functional-groups/nested-labelsets/fouling_cover.csv": "13edf4e51f46fef5d22a15c6758a6aa1b7c9a5a8a25e38360b43b66119018e0b",
     "taxonomy-and-functional-groups/nested-labelsets/oyster_composition.csv": "d3741ee45d0539aa7c3a1ef4f44aafb0731926ebf8fb2257d5a9c804446b4d18",
     "taxonomy-and-functional-groups/nested-labelsets/oyster_density.csv": "cae70ce5b6725f8fb4ff23d0f19a85aec8d054934ce09b27d85d2af628c0829f",
