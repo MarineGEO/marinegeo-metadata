@@ -1,4 +1,5 @@
 column_id,label,definition,unit
+dataset_doi,Dataset DOI,"DOI of the published dataset that the row belongs to, assigned from its data policy; embargoed rows carry a note in place of a DOI",
 decimal_latitude,Decimal latitude,,degree
 decimal_longitude,Decimal longitude,,degree
 density_quadrat_dimensions,Density quadrat dimensions,The size of the quadrat used for density estimation; recommended as ".25m x .25m" in the MarineGEO protocol.,
