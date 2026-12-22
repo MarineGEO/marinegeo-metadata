@@ -1,0 +1,8 @@
+column_id,value
+dash_policy,EOV
+dwc_policy,embargo
+dwc_policy,IPT monitoring
+dwc_policy,IPT monitoring - EOV
+dwc_policy,public
+pub_policy,embargo
+pub_policy,public

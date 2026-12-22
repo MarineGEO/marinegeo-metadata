@@ -18,6 +18,7 @@ table-metadata/
     oyster-experiment-2025_data-structure.csv
     oyster-reef-monitoring_data-structure.csv
     reef-life-survey_data-structure.csv
+    seagrass-l3-and-figshare_data-structure.csv  # marinegeo-to-DwC outputs
     seagrass-monitoring_data-structure.csv
   column-ids/                          # what each column holds: label, unit
     cross_protocol_ids.csv             # ids used by more than one protocol
@@ -26,6 +27,7 @@ table-metadata/
     oyster-experiment-2025_column-ids.csv
     oyster-reef-monitoring_column-ids.csv
     reef-life-survey_column-ids.csv
+    seagrass-l3-and-figshare_column-ids.csv
     seagrass-monitoring_column-ids.csv
     sites-and-partners_column-ids.csv
     taxonomy-and-functional-groups_column-ids.csv
@@ -38,6 +40,7 @@ table-metadata/
     fouling-panels_controlled-vocabularies.csv
     oyster-experiment-2025_controlled-vocabularies.csv
     oyster-reef-monitoring_controlled-vocabularies.csv
+    seagrass-l3-and-figshare_controlled-vocabularies.csv
     seagrass-monitoring_controlled-vocabularies.csv
   column-lookups/                      # which columns are registry-checked
     cross_protocol_lookups.csv
@@ -82,7 +85,7 @@ sorted filename order, then the row order within each file.
 
 `column_id,label,definition,unit`
 
-One row per unique column ID — 254 ids covering all 597
+One row per unique column ID — 264 ids covering all 807
 `database_structure` rows. `column_id` is lower-case `^[a-z0-9_]+$` and unique.
 The split
 across files is purely for navigation: `cross_protocol_ids.csv` for ids used by

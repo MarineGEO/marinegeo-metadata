@@ -38,3 +38,15 @@ Seagrass Monitoring,2,Seagrass Sheath and Epibiont Measurements,sheath-and-epibi
 Fouling Panel Monitoring,2,Fouling Panel Annotations,fouling-annotations,annotations,marinegeo-fouling-monitoring/L2-data/fouling-annotations,,github
 Oyster Reef Monitoring,2,Oyster Reef Annotations,oyster-annotations,annotations,marinegeo-oyster-monitoring/L2-data/oyster-annotations,,github
 Seagrass Monitoring,2,Seagrass Annotations,seagrass-annotations,annotations,marinegeo-seagrass-monitoring/L2-data/seagrass-annotations,,github
+Seagrass Monitoring L3,3,Seagrass Cover (L3),seagrass-cover-L3,cover,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-cover,,
+Seagrass Monitoring L3,3,Seagrass Density (L3),seagrass-density-L3,density,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-density,,
+Seagrass Monitoring L3,3,Seagrass Shoot Metrics (L3),seagrass-shoot-metrics-L3,shoot_length,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-shoot-metrics,,
+Seagrass Monitoring L3,3,Seagrass Leaf Metrics (L3),seagrass-leaf-metrics-L3,leaf,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-leaf-metrics,,
+Seagrass Monitoring L3,3,Seagrass Transect Metadata (L3),seagrass-transect-metadata-L3,transect,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-transect-metadata,,
+Seagrass Monitoring Figshare,3,Seagrass Cover (Figshare),seagrass-cover-figshare,cover,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
+Seagrass Monitoring Figshare,3,Seagrass Density (Figshare),seagrass-density-figshare,density,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
+Seagrass Monitoring Figshare,3,Seagrass Shoot Metrics (Figshare),seagrass-shoot-metrics-figshare,shoot_length,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
+Seagrass Monitoring Figshare,3,Seagrass Leaf Metrics (Figshare),seagrass-leaf-metrics-figshare,leaf,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
+Seagrass Monitoring Figshare,3,Seagrass Transect Metadata (Figshare),seagrass-transect-metadata-figshare,transect,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
+Seagrass Monitoring Figshare,3,Seagrass Site Metadata (Figshare),seagrass-site-metadata-figshare,sites,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
+Seagrass Monitoring Figshare,3,Seagrass Data Dictionary (Figshare),seagrass-data-dictionary-figshare,dictionary,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
