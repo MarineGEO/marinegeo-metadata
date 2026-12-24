@@ -1,52 +1,47 @@
-protocol,level,table_name,table_id,short_name,directory,script_directory,location
-MarineGEO DarwinCore Tables,3,MG-DwC Event,mg-darwincore-event,mg_event,marinegeo-to-DwC/mg-DwC-tables/mg-darwincore-event,,
-Fouling Panel Monitoring,2,Fouling Panel Cover,fouling-cover-v1,cover,marinegeo-fouling-monitoring/L2-data/fouling-cover-v1,,github
-Fouling Panel Monitoring,2,Fouling Panel Biomass,fouling-biomass-v1,biomass,marinegeo-fouling-monitoring/L2-data/fouling-biomass-v1,,github
-Fouling Panel Monitoring,2,Fouling Panel Metadata,fouling-panel-metadata-v1,metadata,marinegeo-fouling-monitoring/L2-data/fouling-panel-metadata-v1,,github
-Fouling Panel Monitoring,2,Fouling Panel Sessile Species,fouling-sessile-v1,sessile,marinegeo-fouling-monitoring/L2-data/fouling-sessile-v1,,github
-Oyster Reef Monitoring,2,Oyster Transect Metadata,oyster-transect-metadata-monitoring-v1,transect,marinegeo-oyster-monitoring/L2-data/oyster-transect-metadata-monitoring-v1,marinegeo-oyster-monitoring/scripts/oyster-transect-metadata-monitoring-v1,github
-Oyster Reef Monitoring,2,Oyster Composition,oyster-substrate-composition-monitoring-v1,composition,marinegeo-oyster-monitoring/L2-data/oyster-substrate-composition-monitoring-v1,marinegeo-oyster-monitoring/scripts/oyster-substrate-composition-monitoring-v1,github
-Oyster Reef Monitoring,2,Oyster Height,oyster-height-monitoring-v1,height,marinegeo-oyster-monitoring/L2-data/oyster-height-monitoring-v1,marinegeo-oyster-monitoring/scripts/oyster-height-monitoring-v1,github
-Oyster Reef Monitoring,2,Oyster Density,oyster-count-monitoring-v1,count,marinegeo-oyster-monitoring/L2-data/oyster-count-monitoring-v1,marinegeo-oyster-monitoring/scripts/oyster-count-monitoring-v1,github
-Oyster Reef Monitoring,2,Oyster Habitat Complexity,oyster-habitat-complexity-monitoring-v1,complexity,marinegeo-oyster-monitoring/L2-data/oyster-habitat-complexity-monitoring-v1,marinegeo-oyster-monitoring/scripts/oyster-habitat-complexity-monitoring-v1,github
-Oyster Reef Monitoring,2,Oyster Biobox Data,oyster-biobox-monitoring-v1,biobox,marinegeo-oyster-monitoring/L2-data/oyster-biobox-monitoring-v1,marinegeo-oyster-monitoring/scripts/oyster-biobox-monitoring-v1,github
-Reef Life Survey,1,Reef Life Survey Data (L1),reef-life-survey-data-marinegeo-input,,marinegeo-reef-life-survey/L1-data/rls-data,,github
-Reef Life Survey,1,Reef Life Survey Dive Roster (L1),,,marinegeo-reef-life-survey/L1-data/rls-data,,github
-Reef Life Survey,2,Reef Life Survey Data (L2),reef-life-survey-data-marinegeo-v1,,marinegeo-reef-life-survey/L2-data/reef-life-survey-data-marinegeo-v1,marinegeo-reef-life-survey/scripts/reef-life-survey-data-marinegeo-v1,github
-Oyster Experiment 2025,1,Oyster Experiment 2025 Deployment (L1),oyster-2025-deployment-input,,oyster-network-project-2025/L1-data/oyster-2025-deployment-input,,github
-Oyster Experiment 2025,2,Oyster Experiment 2025 Deployment (L2),oyster-2025-reef-metadata-deployment,deployment,oyster-network-project-2025/L2-data/oyster-2025-reef-metadata-deployment,oyster-network-project-2025/scripts/oyster-2025-reef-metadata-deployment,github
-Oyster Experiment 2025,2,Oyster Experiment 2025 Rugosity (L2),oyster-2025-rugosity,rugosity,oyster-network-project-2025/L2-data/oyster-2025-rugosity,oyster-network-project-2025/scripts/oyster-2025-rugosity,github
-Oyster Experiment 2025,1,Oyster Experiment 2025 Retrieval (L1),oyster-2025-retrieval-input,,oyster-network-project-2025/L1-data/oyster-2025-retrieval-input,,github
-Oyster Experiment 2025,2,Oyster Experiment 2025 Retrieval (L2),oyster-2025-reef-metadata-retrieval,retrieval,oyster-network-project-2025/L2-data/oyster-2025-reef-metadata-retrieval,oyster-network-project-2025/scripts/oyster-2025-reef-metadata-retrieval,github
-Oyster Experiment 2025,2,Oyster Experiment 2025 Count (L2),oyster-2025-count,count,oyster-network-project-2025/L2-data/oyster-2025-count,oyster-network-project-2025/scripts/oyster-2025-count,github
-Oyster Experiment 2025,2,Oyster Experiment 2025 Oyster Height (L2),oyster-2025-oyster-height,height,oyster-network-project-2025/L2-data/oyster-2025-oyster-height,oyster-network-project-2025/scripts/oyster-2025-oyster-height,github
-Oyster Experiment 2025,2,Oyster Experiment 2025 Bivalve Height (L2),oyster-2025-bivalve-height,bivalve_height,oyster-network-project-2025/L2-data/oyster-2025-bivalve-height,oyster-network-project-2025/scripts/oyster-2025-bivalve-height,github
-Oyster Experiment 2025,2,Oyster Experiment 2025 Weight (L2),oyster-2025-weight,weight,oyster-network-project-2025/L2-data/oyster-2025-weight,oyster-network-project-2025/scripts/oyster-2025-weight,github
-Oyster Experiment 2025,2,Oyster Experiment 2025 Mobile Fauna (L2),oyster-2025-mobile-fauna,mobile,oyster-network-project-2025/L2-data/oyster-2025-mobile-fauna,oyster-network-project-2025/scripts/oyster-2025-mobile-fauna,github
-Oyster Experiment 2025,2,Oyster Experiment 2025 Sessile Fauna (L2),oyster-2025-sessile-fauna,sessile,oyster-network-project-2025/L2-data/oyster-2025-sessile-fauna,oyster-network-project-2025/scripts/oyster-2025-sessile-fauna,github
-Seagrass Monitoring,1,Seagrass Monitoring (L1),seagrass-monitoring-marinegeo,,marinegeo-seagrass-monitoring/L1-data/seagrass-monitoring-marinegeo/marinegeo-excel-v1/seagrass-required,,github
-Seagrass Monitoring,2,Seagrass Biomass (core),seagrass-biomass-monitoring-v1,biomass,marinegeo-seagrass-monitoring/L2-data/seagrass-biomass-monitoring-v1,marinegeo-seagrass-monitoring/scripts/seagrass-biomass-monitoring-v1,github
-Seagrass Monitoring,2,Seagrass Cover,seagrass-cover-monitoring-v1,cover,marinegeo-seagrass-monitoring/L2-data/seagrass-cover-monitoring-v1,marinegeo-seagrass-monitoring/scripts/seagrass-cover-monitoring-v1,github
-Seagrass Monitoring,2,Seagrass Macroinvertebrates,seagrass-macroinvertebrates-monitoring-v1,macroinvert,marinegeo-seagrass-monitoring/L2-data/seagrass-macroinvertebrates-monitoring-v1,marinegeo-seagrass-monitoring/scripts/seagrass-macroinvertebrates-monitoring-v1,github
-Seagrass Monitoring,2,Seagrass Density,shoot-count-monitoring-v1,density,marinegeo-seagrass-monitoring/L2-data/shoot-count-monitoring-v1,marinegeo-seagrass-monitoring/scripts/shoot-count-monitoring-v1,github
-Seagrass Monitoring,2,Seagrass Metadata,seagrass-metadata-monitoring-v1,transect,marinegeo-seagrass-monitoring/L2-data/seagrass-metadata-monitoring-v1,marinegeo-seagrass-monitoring/scripts/seagrass-metadata-monitoring-v1,github
-Seagrass Monitoring,2,Seagrass Macrophyte Mass,seagrass-macrophyte-monitoring-v1,macrophyte,marinegeo-seagrass-monitoring/L2-data/seagrass-macrophyte-monitoring-v1,marinegeo-seagrass-monitoring/scripts/seagrass-macrophyte-monitoring-v1,github
-Seagrass Monitoring,2,Seagrass Epifauna,seagrass-epifauna-monitoring-v1,epifauna,marinegeo-seagrass-monitoring/L2-data/seagrass-epifauna-monitoring-v1,marinegeo-seagrass-monitoring/scripts/seagrass-epifauna-monitoring-v1,github
-Seagrass Monitoring,2,Seagrass Macroalgae,seagrass-macroalgae-monitoring-v1,macroalgae,marinegeo-seagrass-monitoring/L2-data/seagrass-macroalgae-monitoring-v1,marinegeo-seagrass-monitoring/scripts/seagrass-macroalgae-monitoring-v1,github
-Seagrass Monitoring,2,Seagrass Leaf Measurements,seagrass-leaf-monitoring-v1,leaf,marinegeo-seagrass-monitoring/L2-data/seagrass-leaf-monitoring-v1,marinegeo-seagrass-monitoring/scripts/seagrass-leaf-monitoring-v1,github
-Seagrass Monitoring,2,Seagrass Sheath and Epibiont Measurements,sheath-and-epibiont-monitoring-v1,shoot_length,marinegeo-seagrass-monitoring/L2-data/sheath-and-epibiont-monitoring-v1,marinegeo-seagrass-monitoring/scripts/sheath-and-epibiont-monitoring-v1,github
-Fouling Panel Monitoring,2,Fouling Panel Annotations,fouling-annotations,annotations,marinegeo-fouling-monitoring/L2-data/fouling-annotations,,github
-Oyster Reef Monitoring,2,Oyster Reef Annotations,oyster-annotations,annotations,marinegeo-oyster-monitoring/L2-data/oyster-annotations,,github
-Seagrass Monitoring,2,Seagrass Annotations,seagrass-annotations,annotations,marinegeo-seagrass-monitoring/L2-data/seagrass-annotations,,github
-Seagrass Monitoring L3,3,Seagrass Cover (L3),seagrass-cover-L3,cover,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-cover,,
-Seagrass Monitoring L3,3,Seagrass Density (L3),seagrass-density-L3,density,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-density,,
-Seagrass Monitoring L3,3,Seagrass Shoot Metrics (L3),seagrass-shoot-metrics-L3,shoot_length,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-shoot-metrics,,
-Seagrass Monitoring L3,3,Seagrass Leaf Metrics (L3),seagrass-leaf-metrics-L3,leaf,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-leaf-metrics,,
-Seagrass Monitoring L3,3,Seagrass Transect Metadata (L3),seagrass-transect-metadata-L3,transect,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-transect-metadata,,
-Seagrass Monitoring Figshare,3,Seagrass Cover (Figshare),seagrass-cover-figshare,cover,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
-Seagrass Monitoring Figshare,3,Seagrass Density (Figshare),seagrass-density-figshare,density,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
-Seagrass Monitoring Figshare,3,Seagrass Shoot Metrics (Figshare),seagrass-shoot-metrics-figshare,shoot_length,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
-Seagrass Monitoring Figshare,3,Seagrass Leaf Metrics (Figshare),seagrass-leaf-metrics-figshare,leaf,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
-Seagrass Monitoring Figshare,3,Seagrass Transect Metadata (Figshare),seagrass-transect-metadata-figshare,transect,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
-Seagrass Monitoring Figshare,3,Seagrass Site Metadata (Figshare),seagrass-site-metadata-figshare,sites,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
-Seagrass Monitoring Figshare,3,Seagrass Data Dictionary (Figshare),seagrass-data-dictionary-figshare,dictionary,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,,
+protocol,level,table_name,table_id,short_name,directory,location
+MarineGEO DarwinCore Tables,3,MG-DwC Event,mg-darwincore-event,mg_event,marinegeo-to-DwC/mg-DwC-tables/mg-darwincore-event,
+Fouling Panel Monitoring,2,Fouling Panel Cover,fouling-cover-v1,cover,marinegeo-fouling-monitoring/L2-data/fouling-cover-v1,github
+Fouling Panel Monitoring,2,Fouling Panel Biomass,fouling-biomass-v1,biomass,marinegeo-fouling-monitoring/L2-data/fouling-biomass-v1,github
+Fouling Panel Monitoring,2,Fouling Panel Metadata,fouling-panel-metadata-v1,metadata,marinegeo-fouling-monitoring/L2-data/fouling-panel-metadata-v1,github
+Fouling Panel Monitoring,2,Fouling Panel Sessile Species,fouling-sessile-v1,sessile,marinegeo-fouling-monitoring/L2-data/fouling-sessile-v1,github
+Oyster Reef Monitoring,2,Oyster Transect Metadata,oyster-transect-metadata-monitoring-v1,transect,marinegeo-oyster-monitoring/L2-data/oyster-transect-metadata-monitoring-v1,github
+Oyster Reef Monitoring,2,Oyster Composition,oyster-substrate-composition-monitoring-v1,composition,marinegeo-oyster-monitoring/L2-data/oyster-substrate-composition-monitoring-v1,github
+Oyster Reef Monitoring,2,Oyster Height,oyster-height-monitoring-v1,height,marinegeo-oyster-monitoring/L2-data/oyster-height-monitoring-v1,github
+Oyster Reef Monitoring,2,Oyster Density,oyster-count-monitoring-v1,count,marinegeo-oyster-monitoring/L2-data/oyster-count-monitoring-v1,github
+Oyster Reef Monitoring,2,Oyster Habitat Complexity,oyster-habitat-complexity-monitoring-v1,complexity,marinegeo-oyster-monitoring/L2-data/oyster-habitat-complexity-monitoring-v1,github
+Oyster Reef Monitoring,2,Oyster Biobox Data,oyster-biobox-monitoring-v1,biobox,marinegeo-oyster-monitoring/L2-data/oyster-biobox-monitoring-v1,github
+Reef Life Survey,2,Reef Life Survey Data (L2),reef-life-survey-data-marinegeo-v1,,marinegeo-reef-life-survey/L2-data/reef-life-survey-data-marinegeo-v1,github
+Oyster Experiment 2025,2,Oyster Experiment 2025 Deployment (L2),oyster-2025-reef-metadata-deployment,deployment,oyster-network-project-2025/L2-data/oyster-2025-reef-metadata-deployment,github
+Oyster Experiment 2025,2,Oyster Experiment 2025 Rugosity (L2),oyster-2025-rugosity,rugosity,oyster-network-project-2025/L2-data/oyster-2025-rugosity,github
+Oyster Experiment 2025,2,Oyster Experiment 2025 Retrieval (L2),oyster-2025-reef-metadata-retrieval,retrieval,oyster-network-project-2025/L2-data/oyster-2025-reef-metadata-retrieval,github
+Oyster Experiment 2025,2,Oyster Experiment 2025 Count (L2),oyster-2025-count,count,oyster-network-project-2025/L2-data/oyster-2025-count,github
+Oyster Experiment 2025,2,Oyster Experiment 2025 Oyster Height (L2),oyster-2025-oyster-height,height,oyster-network-project-2025/L2-data/oyster-2025-oyster-height,github
+Oyster Experiment 2025,2,Oyster Experiment 2025 Bivalve Height (L2),oyster-2025-bivalve-height,bivalve_height,oyster-network-project-2025/L2-data/oyster-2025-bivalve-height,github
+Oyster Experiment 2025,2,Oyster Experiment 2025 Weight (L2),oyster-2025-weight,weight,oyster-network-project-2025/L2-data/oyster-2025-weight,github
+Oyster Experiment 2025,2,Oyster Experiment 2025 Mobile Fauna (L2),oyster-2025-mobile-fauna,mobile,oyster-network-project-2025/L2-data/oyster-2025-mobile-fauna,github
+Oyster Experiment 2025,2,Oyster Experiment 2025 Sessile Fauna (L2),oyster-2025-sessile-fauna,sessile,oyster-network-project-2025/L2-data/oyster-2025-sessile-fauna,github
+Seagrass Monitoring,2,Seagrass Biomass (core),seagrass-biomass-monitoring-v1,biomass,marinegeo-seagrass-monitoring/L2-data/seagrass-biomass-monitoring-v1,github
+Seagrass Monitoring,2,Seagrass Cover,seagrass-cover-monitoring-v1,cover,marinegeo-seagrass-monitoring/L2-data/seagrass-cover-monitoring-v1,github
+Seagrass Monitoring,2,Seagrass Macroinvertebrates,seagrass-macroinvertebrates-monitoring-v1,macroinvert,marinegeo-seagrass-monitoring/L2-data/seagrass-macroinvertebrates-monitoring-v1,github
+Seagrass Monitoring,2,Seagrass Density,shoot-count-monitoring-v1,density,marinegeo-seagrass-monitoring/L2-data/shoot-count-monitoring-v1,github
+Seagrass Monitoring,2,Seagrass Metadata,seagrass-metadata-monitoring-v1,transect,marinegeo-seagrass-monitoring/L2-data/seagrass-metadata-monitoring-v1,github
+Seagrass Monitoring,2,Seagrass Macrophyte Mass,seagrass-macrophyte-monitoring-v1,macrophyte,marinegeo-seagrass-monitoring/L2-data/seagrass-macrophyte-monitoring-v1,github
+Seagrass Monitoring,2,Seagrass Epifauna,seagrass-epifauna-monitoring-v1,epifauna,marinegeo-seagrass-monitoring/L2-data/seagrass-epifauna-monitoring-v1,github
+Seagrass Monitoring,2,Seagrass Macroalgae,seagrass-macroalgae-monitoring-v1,macroalgae,marinegeo-seagrass-monitoring/L2-data/seagrass-macroalgae-monitoring-v1,github
+Seagrass Monitoring,2,Seagrass Leaf Measurements,seagrass-leaf-monitoring-v1,leaf,marinegeo-seagrass-monitoring/L2-data/seagrass-leaf-monitoring-v1,github
+Seagrass Monitoring,2,Seagrass Sheath and Epibiont Measurements,sheath-and-epibiont-monitoring-v1,shoot_length,marinegeo-seagrass-monitoring/L2-data/sheath-and-epibiont-monitoring-v1,github
+Fouling Panel Monitoring,2,Fouling Panel Annotations,fouling-annotations,annotations,marinegeo-fouling-monitoring/L2-data/fouling-annotations,github
+Oyster Reef Monitoring,2,Oyster Reef Annotations,oyster-annotations,annotations,marinegeo-oyster-monitoring/L2-data/oyster-annotations,github
+Seagrass Monitoring,2,Seagrass Annotations,seagrass-annotations,annotations,marinegeo-seagrass-monitoring/L2-data/seagrass-annotations,github
+Seagrass Monitoring L3,3,Seagrass Cover (L3),seagrass-cover-L3,cover,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-cover,
+Seagrass Monitoring L3,3,Seagrass Density (L3),seagrass-density-L3,density,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-density,
+Seagrass Monitoring L3,3,Seagrass Shoot Metrics (L3),seagrass-shoot-metrics-L3,shoot_length,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-shoot-metrics,
+Seagrass Monitoring L3,3,Seagrass Leaf Metrics (L3),seagrass-leaf-metrics-L3,leaf,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-leaf-metrics,
+Seagrass Monitoring L3,3,Seagrass Transect Metadata (L3),seagrass-transect-metadata-L3,transect,marinegeo-to-DwC/L3-data/marinegeo-monitoring/seagrass-transect-metadata,
+Seagrass Monitoring Figshare,3,Seagrass Cover (Figshare),seagrass-cover-figshare,cover,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,
+Seagrass Monitoring Figshare,3,Seagrass Density (Figshare),seagrass-density-figshare,density,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,
+Seagrass Monitoring Figshare,3,Seagrass Shoot Metrics (Figshare),seagrass-shoot-metrics-figshare,shoot_length,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,
+Seagrass Monitoring Figshare,3,Seagrass Leaf Metrics (Figshare),seagrass-leaf-metrics-figshare,leaf,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,
+Seagrass Monitoring Figshare,3,Seagrass Transect Metadata (Figshare),seagrass-transect-metadata-figshare,transect,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,
+Seagrass Monitoring Figshare,3,Seagrass Site Metadata (Figshare),seagrass-site-metadata-figshare,sites,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,
+Seagrass Monitoring Figshare,3,Seagrass Data Dictionary (Figshare),seagrass-data-dictionary-figshare,dictionary,marinegeo-to-DwC/data-publications/figshare/marinegeo-seagrass-monitoring,

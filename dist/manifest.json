@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T21:21:38Z",
+  "generated_at": "2026-12-24T20:45:06Z",
   "generator": "R/generate-metadata-dist.R",
   "bundles": {
     "qc-metadata": {
@@ -145,8 +145,8 @@
     },
     "sites": {
       "path": "dist/sites.json",
-      "sha256": "aa2b909799339de4e94f486c815db0fdc362ca910fa202afa487b4fbfbb5901d",
-      "bytes": 60987,
+      "sha256": "358f78735e0a819ae37c497aa3d42a6f0d456bbad4fb2cfe937ba960d07a6cb8",
+      "bytes": 56851,
       "tables": {
         "partner_codes": {
           "rows": 73,
@@ -203,7 +203,7 @@
           ]
         },
         "data_index": {
-          "rows": 51,
+          "rows": 46,
           "columns": [
             {
               "name": "protocol",
@@ -227,10 +227,6 @@
             },
             {
               "name": "directory",
-              "type": "character"
-            },
-            {
-              "name": "script_directory",
               "type": "character"
             },
             {
@@ -403,6 +399,6 @@
     "taxonomy-and-functional-groups/nested-labelsets/vegetation.csv": "26c12e36a3f1f884340d6ad2ed500724a6300199f8f06ded20493881d59aa3f2",
     "taxonomy-and-functional-groups/observation-lookup/marinegeo_observation_ids.csv": "4839436ff12a7fc9252c710ce2ae05ce47498807573f5591263892b6e5640a32",
     "taxonomy-and-functional-groups/taxonomic-lookup/marinegeo_taxonomic_lookup.csv": "448863d9a22aeb30c37bb3ed847c8065129351313206ed8bf0b6338e743941ad",
-    "marinegeo_data_index.csv": "c72f4ed9ca7e017432716a63a3ca848c96d4ce74fbc93c12f2de707ce6fade3e"
+    "marinegeo_data_index.csv": "15faf9470bb4a8187edb8acfe3bf109b8a31ea68adcf0ca5d469c436c04b3dee"
   }
 }
