@@ -15,7 +15,14 @@ cover_method,visual estimation
 cover_quadrat_dimensions,100x100cm
 cover_quadrat_dimensions,150x150cm
 cover_quadrat_dimensions,50x50cm
+dash_policy,EOV
+dwc_policy,embargo
+dwc_policy,IPT monitoring
+dwc_policy,IPT monitoring - EOV
+dwc_policy,public
 flowers_present,FALSE
 flowers_present,TRUE
 grazing_scars_present,FALSE
 grazing_scars_present,TRUE
+pub_policy,embargo
+pub_policy,public

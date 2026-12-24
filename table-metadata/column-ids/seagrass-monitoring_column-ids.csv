@@ -8,6 +8,8 @@ cover_code,Cover code,Braun-Blanquet ordinal scale: 0 = no cover; 0.1 = a single
 cover_method,Cover method,The method used to estimate cover: visual estimation; Braun-Blanquet; point count (in-situ with quadrat); 5% bins; photoquadrats,
 cover_quadrat_dimensions,Cover quadrat dimensions,The size of the quadrat used for cover estimation; recommended as ".5m x .5m" in the MarineGEO protocol,
 cover_sample_notes,Cover sample notes,,
+dash_policy,Dashboard policy,Data policy governing whether a sample event is shown in MarineGEO dashboards (e.g. EOV),
+dwc_policy,Darwin Core policy,Data policy governing whether a sample event is published as Darwin Core to OBIS via IPT,
 epibiont_dry_mass_g,Epibiont dry mass,The dry mass of epibiont material,g
 epifauna_count,Epifauna count,,individuals
 epifauna_notes,Epifauna notes,,
@@ -27,6 +29,7 @@ median_leaf_length_mm,Median leaf length,The median leaf length of the five leav
 percent_cover_seagrass,Percent cover,The estimated percent cover. Note that if the method is Braun-Blanquet then percent cover represents the estimated cover for a given class in the ordinal scale. Point count results represent the product of the point count with the number of points sampled.,percent
 point_count_seagrass_cover,Point count,The number of points intersecting overlaying the target species; only used with the point count method,
 points_in_quadrat_seagrass_cover,Points in quadrat,The number of points in the quadrat; only used with the point count method,
+pub_policy,Publication policy,Data policy governing whether a sample event is included in public data publications (public) or withheld (embargo),
 quadrat_in_transect_50m,Quadrat number in a 50 m transect,The quadrat number along the transect that the sample was collected from. Usually  represented as an integer 1 - 6. Alternatively may represent the distance along the transect that the sample was collected (1-50m). In either case quadrats will be consistant across tables for a given sample event.,
 sample_data_notes,Sample data notes,,
 sample_dry_mass_g,Sample dry mass,,g
