@@ -1,0 +1,4 @@
+column_id,label,definition,unit
+dash_policy,Dashboard policy,Data policy governing whether a sample event is shown in MarineGEO dashboards (e.g. EOV),
+dwc_policy,Darwin Core policy,Data policy governing whether a sample event is published as Darwin Core to OBIS via IPT,
+pub_policy,Publication policy,Data policy governing whether a sample event is included in public data publications (public) or withheld (embargo),
