@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:56:06Z",
+  "generated_at": "2026-12-28T20:30:39Z",
   "generator": "R/generate-metadata-dist.R",
   "bundles": {
     "qc-metadata": {
       "path": "dist/qc-metadata.json",
-      "sha256": "ff6a28ebf8538bfa5799093e37f343f1e0582b01a49bbb2c0d83791d7f293f7b",
-      "bytes": 201171,
+      "sha256": "ea1786721d29a19716a39a6d73dd4430955145e5df39bbbcfdcc9bcc83bc155f",
+      "bytes": 202692,
       "tables": {
         "database_structure": {
-          "rows": 707,
+          "rows": 711,
           "columns": [
             {
               "name": "protocol",
@@ -42,7 +42,7 @@
           ]
         },
         "column_ids": {
-          "rows": 258,
+          "rows": 260,
           "columns": [
             {
               "name": "column_id",
@@ -341,7 +341,7 @@
     "table-metadata/column-ids/oyster-experiment-2025_column-ids.csv": "2232c6a426276e0160aa13f6f8d1894fe402a8453e8530d7fa465d7ebb18b818",
     "table-metadata/column-ids/oyster-reef-monitoring_column-ids.csv": "7bbb2772391077f43638e2929aeb12146be6ae571b0da73679a12f21687eb82d",
     "table-metadata/column-ids/reef-life-survey_column-ids.csv": "c7193e8a74f7ca02e8ad61b42bcaad7f12a364ba54de6d4422bd8938fcff6659",
-    "table-metadata/column-ids/seagrass-monitoring_column-ids.csv": "206ee7ca7639677782ba2f36b27e17130ad0d9cadc37a690181ef60b828365b7",
+    "table-metadata/column-ids/seagrass-monitoring_column-ids.csv": "1bc23f0ff825802d1ec5151feefb8f5253bd1912b5f67524ab3c340d4977e12e",
     "table-metadata/column-ids/sites-and-partners_column-ids.csv": "609bfb0f132de6cfc6489a3de11f3d84b1b04ffe03fd514a499c3051f629d247",
     "table-metadata/column-ids/taxonomy-and-functional-groups_column-ids.csv": "9c33e15ff4f3e86daf156d739b279e82b1ec30fa07f911b6d978215063b7d800",
     "table-metadata/column-lookups/column_lookups.csv": "6aa00d668cc1cca6cd76a027d192357fb54c1e5f2640ffe02efe1a2b8d07ca65",
@@ -358,7 +358,7 @@
     "table-metadata/data-structure/oyster-experiment-2025_data-structure.csv": "8545956a24a0baf56b002092645a96fc40db4a063fd69b24ffea76ee9ea467a4",
     "table-metadata/data-structure/oyster-reef-monitoring_data-structure.csv": "4ea42cae81ce03b74a45c42686572927122289f474bba66321a2366a22920812",
     "table-metadata/data-structure/reef-life-survey_data-structure.csv": "ab98334ab104c5264f0fbdf6e02598ade5e0d53eda6b022d35f53b042fb84287",
-    "table-metadata/data-structure/seagrass-monitoring_data-structure.csv": "96e41957bb97a760878b9abf7897510ad9150b57686d9206ad60be7c6795087a",
+    "table-metadata/data-structure/seagrass-monitoring_data-structure.csv": "4d14c4c97b05c1a90e0ba6b3967bf9a6230bbca36fe5751ba7995112d49771ea",
     "table-metadata/numeric-ranges/cross_protocol_ranges.csv": "56a6a457314a7f32eae478a5a0e10b4f478295b11e65a97a4fc29cf0bc56ed6f",
     "table-metadata/numeric-ranges/oyster-reef-monitoring_numeric-ranges.csv": "8891db027a577bd93bdd0f3903d70289d6e028309edc3d08b6dccd682050d502",
     "table-metadata/numeric-ranges/reef-life-survey_numeric-ranges.csv": "16966871e3171c6e7033688ba8b92abd14bb438f6cb99ad70734da2be99e4c1b",
