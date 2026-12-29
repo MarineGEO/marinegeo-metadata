@@ -4,17 +4,14 @@ Sessile invertebrates,Seagrass Cover,FUNCTIONAL:SESSILE_INVERTEBRATES,primary,NA
 No species observed,Seagrass Cover,FUNCTIONAL:BARE,primary,NA,NA,No organisms observed in the sampling unit.,seagrass_cover
 Seagrass,Vegetation,FUNCTIONAL:SAV,primary,NA,NA,"Rooted, vascular plants that grow underwater or just up to the water's surface, often forming large stands or beds.",seagrass_cover
 Algae,Vegetation,FUNCTIONAL:ALGAE,primary,NA,NA,"Plantlike photosynthetic organisms, from single-celled to large, multicellular marine algae.",seagrass_cover
-Porifera,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:558,NA,NA,Phylum,NA,seagrass_cover
+Sponges,Sessile invertebrates,FUNCTIONAL:SPONGE,NA,NA,NA,Sponges (phylum Porifera).,seagrass_cover
+Tube worms,Sessile invertebrates,FUNCTIONAL:TUBE_WORMS,NA,NA,NA,Tube-building polychaetes.,seagrass_cover
 Bryozoa,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:146142,NA,NA,Phylum,NA,seagrass_cover
 Entoprocta,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:1271,NA,NA,Phylum,NA,seagrass_cover
 Anthozoa,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:1292,NA,NA,Subphylum,NA,seagrass_cover
 Hydrozoa,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:1337,NA,NA,Class,NA,seagrass_cover
 Ascidiacea,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:1839,NA,NA,Class,NA,seagrass_cover
 Cirripedia,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:1082,NA,NA,Subclass,NA,seagrass_cover
-Serpulidae,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:988,NA,NA,Family,NA,seagrass_cover
-Spirorbidae,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:1021266,NA,NA,Family,NA,seagrass_cover
-Sabellidae,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:985,NA,NA,Family,NA,seagrass_cover
-Sabellariidae,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:979,NA,NA,Family,NA,seagrass_cover
 Ostreidae,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:215,NA,NA,Family,NA,seagrass_cover
 Isognomonidae,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:23060,NA,NA,Family,NA,seagrass_cover
 Mytilidae,Sessile invertebrates,urn:lsid:marinespecies.org:taxname:211,NA,NA,Family,NA,seagrass_cover
@@ -25,8 +22,11 @@ Marine Seagrass,Seagrass,FUNCTIONAL:SEAGRASS,NA,NA,NA,SAV species found in brack
 Macroalgae,Algae,FUNCTIONAL:MACROALGAE,NA,NA,NA,NA,seagrass_cover
 Cyanobacteria,Algae,urn:lsid:marinespecies.org:taxname:146537,NA,NA,Phylum,NA,seagrass_cover
 Filamentous Algae,Algae,FUNCTIONAL:FILAMENTOUS_ALGAE,NA,NA,NA,NA,seagrass_cover
-Calcarea,Porifera,urn:lsid:marinespecies.org:taxname:559,NA,NA,Class,NA,seagrass_cover
-Demospongiae,Porifera,urn:lsid:marinespecies.org:taxname:164811,NA,NA,Class,NA,seagrass_cover
+Porifera,Sponges,urn:lsid:marinespecies.org:taxname:558,NA,NA,Phylum,NA,seagrass_cover
+Serpulidae,Tube worms,urn:lsid:marinespecies.org:taxname:988,NA,NA,Family,NA,seagrass_cover
+Spirorbidae,Tube worms,urn:lsid:marinespecies.org:taxname:1021266,NA,NA,Family,NA,seagrass_cover
+Sabellidae,Tube worms,urn:lsid:marinespecies.org:taxname:985,NA,NA,Family,NA,seagrass_cover
+Sabellariidae,Tube worms,urn:lsid:marinespecies.org:taxname:979,NA,NA,Family,NA,seagrass_cover
 Stenolaemata,Bryozoa,urn:lsid:marinespecies.org:taxname:1794,NA,NA,Class,NA,seagrass_cover
 Gymnolaemata,Bryozoa,urn:lsid:marinespecies.org:taxname:1795,NA,NA,Class,NA,seagrass_cover
 Barentsiidae,Entoprocta,urn:lsid:marinespecies.org:taxname:154527,NA,NA,Family,NA,seagrass_cover
@@ -37,11 +37,6 @@ Aplousobranchia,Ascidiacea,urn:lsid:marinespecies.org:taxname:103434,NA,NA,Order
 Phlebobranchia,Ascidiacea,urn:lsid:marinespecies.org:taxname:103435,NA,NA,Order,NA,seagrass_cover
 Stolidobranchia,Ascidiacea,urn:lsid:marinespecies.org:taxname:103436,NA,NA,Order,NA,seagrass_cover
 Thoracica,Cirripedia,urn:lsid:marinespecies.org:taxname:1107,NA,NA,Infraclass,NA,seagrass_cover
-Spirorbinae,Serpulidae,urn:lsid:marinespecies.org:taxname:989,NA,NA,Subfamily,NA,seagrass_cover
-Filograninae,Serpulidae,urn:lsid:marinespecies.org:taxname:886860,NA,NA,Subfamily,NA,seagrass_cover
-Serpulinae,Serpulidae,urn:lsid:marinespecies.org:taxname:1636466,NA,NA,Subfamily,NA,seagrass_cover
-Sabellinae,Sabellidae,urn:lsid:marinespecies.org:taxname:154917,NA,NA,Subfamily,NA,seagrass_cover
-Phragmatopoma,Sabellariidae,urn:lsid:marinespecies.org:taxname:325241,NA,NA,Genus,NA,seagrass_cover
 Crassostreinae,Ostreidae,urn:lsid:marinespecies.org:taxname:510732,NA,NA,Subfamily,NA,seagrass_cover
 Isognomon,Isognomonidae,urn:lsid:marinespecies.org:taxname:138091,NA,NA,Genus,NA,seagrass_cover
 Mytilinae,Mytilidae,urn:lsid:marinespecies.org:taxname:224589,NA,NA,Subfamily,NA,seagrass_cover
@@ -64,10 +59,13 @@ Green Algae,Macroalgae,FUNCTIONAL:GREEN_ALGAE,NA,NA,NA,NA,seagrass_cover
 Red Algae,Macroalgae,FUNCTIONAL:RED_ALGAE,NA,NA,NA,NA,seagrass_cover
 Brown Algae,Macroalgae,FUNCTIONAL:BROWN_ALGAE,NA,NA,NA,NA,seagrass_cover
 Cyanophyceae,Cyanobacteria,urn:lsid:marinespecies.org:taxname:146542,NA,NA,Class,NA,seagrass_cover
-Calcaronea,Calcarea,urn:lsid:marinespecies.org:taxname:131584,NA,NA,Subclass,NA,seagrass_cover
-Calcinea,Calcarea,urn:lsid:marinespecies.org:taxname:131585,NA,NA,Subclass,NA,seagrass_cover
-Keratosa,Demospongiae,urn:lsid:marinespecies.org:taxname:366651,NA,NA,Subclass,NA,seagrass_cover
-Heteroscleromorpha,Demospongiae,urn:lsid:marinespecies.org:taxname:607950,NA,NA,Subclass,NA,seagrass_cover
+Calcarea,Porifera,urn:lsid:marinespecies.org:taxname:559,NA,NA,Class,NA,seagrass_cover
+Demospongiae,Porifera,urn:lsid:marinespecies.org:taxname:164811,NA,NA,Class,NA,seagrass_cover
+Spirorbinae,Serpulidae,urn:lsid:marinespecies.org:taxname:989,NA,NA,Subfamily,NA,seagrass_cover
+Filograninae,Serpulidae,urn:lsid:marinespecies.org:taxname:886860,NA,NA,Subfamily,NA,seagrass_cover
+Serpulinae,Serpulidae,urn:lsid:marinespecies.org:taxname:1636466,NA,NA,Subfamily,NA,seagrass_cover
+Sabellinae,Sabellidae,urn:lsid:marinespecies.org:taxname:154917,NA,NA,Subfamily,NA,seagrass_cover
+Phragmatopoma,Sabellariidae,urn:lsid:marinespecies.org:taxname:325241,NA,NA,Genus,NA,seagrass_cover
 Cyclostomatida,Stenolaemata,urn:lsid:marinespecies.org:taxname:110724,NA,NA,Order,NA,seagrass_cover
 Cheilostomatida,Gymnolaemata,urn:lsid:marinespecies.org:taxname:110722,NA,NA,Order,NA,seagrass_cover
 Ctenostomatida,Gymnolaemata,urn:lsid:marinespecies.org:taxname:110723,NA,NA,Order,NA,seagrass_cover
@@ -91,15 +89,6 @@ Molgulidae,Stolidobranchia,urn:lsid:marinespecies.org:taxname:103448,NA,NA,Famil
 Pyuridae,Stolidobranchia,urn:lsid:marinespecies.org:taxname:103449,NA,NA,Family,NA,seagrass_cover
 Styelidae,Stolidobranchia,urn:lsid:marinespecies.org:taxname:103450,NA,NA,Family,NA,seagrass_cover
 Thoracicalcarea,Thoracica,urn:lsid:marinespecies.org:taxname:1422167,NA,NA,Superorder,NA,seagrass_cover
-Spirorbini,Spirorbinae,urn:lsid:marinespecies.org:taxname:719188,NA,NA,Tribe,NA,seagrass_cover
-Filograna,Filograninae,urn:lsid:marinespecies.org:taxname:129563,NA,NA,Genus,NA,seagrass_cover
-Salmacina,Filograninae,urn:lsid:marinespecies.org:taxname:129578,NA,NA,Genus,NA,seagrass_cover
-Serpulini,Serpulinae,urn:lsid:marinespecies.org:taxname:1647419,NA,NA,Tribe,NA,seagrass_cover
-Ficopomatini,Serpulinae,urn:lsid:marinespecies.org:taxname:1647424,NA,NA,Tribe,NA,seagrass_cover
-Bispira,Sabellinae,urn:lsid:marinespecies.org:taxname:129523,NA,NA,Genus,NA,seagrass_cover
-Branchiomma,Sabellinae,urn:lsid:marinespecies.org:taxname:129524,NA,NA,Genus,NA,seagrass_cover
-Parasabella,Sabellinae,urn:lsid:marinespecies.org:taxname:325958,NA,NA,Genus,NA,seagrass_cover
-Phragmatopoma caudata,Phragmatopoma,urn:lsid:marinespecies.org:taxname:330550,NA,NA,Species,NA,seagrass_cover
 Crassostrea,Crassostreinae,urn:lsid:marinespecies.org:taxname:138297,NA,NA,Genus,NA,seagrass_cover
 Isognomon alatus,Isognomon,urn:lsid:marinespecies.org:taxname:420736,NA,NA,Species,NA,seagrass_cover
 Mytilus,Mytilinae,urn:lsid:marinespecies.org:taxname:138228,NA,NA,Genus,NA,seagrass_cover
@@ -131,16 +120,19 @@ Red branching macroalgae,Red Algae,FUNCTIONAL:RED_BRANCHING_MACROALGAE,NA,NA,NA,
 Phaeophyceae,Brown Algae,urn:lsid:marinespecies.org:taxname:830,NA,NA,Class,NA,seagrass_cover
 Oscillatoriophycidae,Cyanophyceae,urn:lsid:marinespecies.org:taxname:368682,NA,NA,Subclass,NA,seagrass_cover
 Coleofasciculales,Cyanophyceae,urn:lsid:marinespecies.org:taxname:1653506,NA,NA,Order,NA,seagrass_cover
-Leucosolenida,Calcaronea,urn:lsid:marinespecies.org:taxname:131591,NA,NA,Order,NA,seagrass_cover
-Clathrinida,Calcinea,urn:lsid:marinespecies.org:taxname:131593,NA,NA,Order,NA,seagrass_cover
-Dendroceratida,Keratosa,urn:lsid:marinespecies.org:taxname:131594,NA,NA,Order,NA,seagrass_cover
-Haplosclerida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:131598,NA,NA,Order,NA,seagrass_cover
-Poecilosclerida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:131599,NA,NA,Order,NA,seagrass_cover
-Agelasida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:164813,NA,NA,Order,NA,seagrass_cover
-Tetractinellida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:597812,NA,NA,Order,NA,seagrass_cover
-Biemnida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:736911,NA,NA,Order,NA,seagrass_cover
-Clionaida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:845506,NA,NA,Order,NA,seagrass_cover
-Suberitida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:845509,NA,NA,Order,NA,seagrass_cover
+Calcaronea,Calcarea,urn:lsid:marinespecies.org:taxname:131584,NA,NA,Subclass,NA,seagrass_cover
+Calcinea,Calcarea,urn:lsid:marinespecies.org:taxname:131585,NA,NA,Subclass,NA,seagrass_cover
+Keratosa,Demospongiae,urn:lsid:marinespecies.org:taxname:366651,NA,NA,Subclass,NA,seagrass_cover
+Heteroscleromorpha,Demospongiae,urn:lsid:marinespecies.org:taxname:607950,NA,NA,Subclass,NA,seagrass_cover
+Spirorbini,Spirorbinae,urn:lsid:marinespecies.org:taxname:719188,NA,NA,Tribe,NA,seagrass_cover
+Filograna,Filograninae,urn:lsid:marinespecies.org:taxname:129563,NA,NA,Genus,NA,seagrass_cover
+Salmacina,Filograninae,urn:lsid:marinespecies.org:taxname:129578,NA,NA,Genus,NA,seagrass_cover
+Serpulini,Serpulinae,urn:lsid:marinespecies.org:taxname:1647419,NA,NA,Tribe,NA,seagrass_cover
+Ficopomatini,Serpulinae,urn:lsid:marinespecies.org:taxname:1647424,NA,NA,Tribe,NA,seagrass_cover
+Bispira,Sabellinae,urn:lsid:marinespecies.org:taxname:129523,NA,NA,Genus,NA,seagrass_cover
+Branchiomma,Sabellinae,urn:lsid:marinespecies.org:taxname:129524,NA,NA,Genus,NA,seagrass_cover
+Parasabella,Sabellinae,urn:lsid:marinespecies.org:taxname:325958,NA,NA,Genus,NA,seagrass_cover
+Phragmatopoma caudata,Phragmatopoma,urn:lsid:marinespecies.org:taxname:330550,NA,NA,Species,NA,seagrass_cover
 Articulina,Cyclostomatida,urn:lsid:marinespecies.org:taxname:238293,NA,NA,Suborder,NA,seagrass_cover
 Flustrina,Cheilostomatida,urn:lsid:marinespecies.org:taxname:153575,NA,NA,Suborder,NA,seagrass_cover
 Membraniporina,Cheilostomatida,urn:lsid:marinespecies.org:taxname:1371726,NA,NA,Suborder,NA,seagrass_cover
@@ -189,17 +181,6 @@ Polyandrocarpa,Styelidae,urn:lsid:marinespecies.org:taxname:103537,NA,NA,Genus,N
 Styela,Styelidae,urn:lsid:marinespecies.org:taxname:103543,NA,NA,Genus,NA,seagrass_cover
 Symplegma,Styelidae,urn:lsid:marinespecies.org:taxname:206885,NA,NA,Genus,NA,seagrass_cover
 Balanomorpha,Thoracicalcarea,urn:lsid:marinespecies.org:taxname:106039,NA,NA,Order,NA,seagrass_cover
-Spirorbis,Spirorbini,urn:lsid:marinespecies.org:taxname:129642,NA,NA,Genus,NA,seagrass_cover
-Salmacina dysteri,Salmacina,urn:lsid:marinespecies.org:taxname:131038,NA,NA,Species,NA,seagrass_cover
-Salmacina huxleyi,Salmacina,urn:lsid:marinespecies.org:taxname:369269,NA,NA,Species,NA,seagrass_cover
-Hydroides,Serpulini,urn:lsid:marinespecies.org:taxname:129566,NA,NA,Genus,NA,seagrass_cover
-Spirobranchus,Ficopomatini,urn:lsid:marinespecies.org:taxname:129582,NA,NA,Genus,NA,seagrass_cover
-Bispira brunnea,Bispira,urn:lsid:marinespecies.org:taxname:421069,NA,NA,Species,NA,seagrass_cover
-Branchiomma nigromaculatum,Branchiomma,urn:lsid:marinespecies.org:taxname:209930,NA,NA,Species,NA,seagrass_cover
-Branchiomma bairdi,Branchiomma,urn:lsid:marinespecies.org:taxname:421070,NA,NA,Species,NA,seagrass_cover
-Parasabella aberrans,Parasabella,urn:lsid:marinespecies.org:taxname:530659,NA,NA,Species,NA,seagrass_cover
-Parasabella microphthalma,Parasabella,urn:lsid:marinespecies.org:taxname:530927,NA,NA,Species,NA,seagrass_cover
-Parasabella crassichaetae,Parasabella,urn:lsid:marinespecies.org:taxname:1299057,NA,NA,Species,NA,seagrass_cover
 Crassostrea virginica,Crassostrea,urn:lsid:marinespecies.org:taxname:140657,NA,NA,Species,NA,seagrass_cover
 Mytilus edulis,Mytilus,urn:lsid:marinespecies.org:taxname:140480,NA,NA,Species,NA,seagrass_cover
 Mytilus trossulus,Mytilus,urn:lsid:marinespecies.org:taxname:140482,NA,NA,Species,NA,seagrass_cover
@@ -248,18 +229,27 @@ Fucophycidae,Phaeophyceae,urn:lsid:marinespecies.org:taxname:1304856,NA,NA,Subcl
 Chroococcales,Oscillatoriophycidae,urn:lsid:marinespecies.org:taxname:146543,NA,NA,Order,NA,seagrass_cover
 Oscillatoriales,Oscillatoriophycidae,urn:lsid:marinespecies.org:taxname:146603,NA,NA,Order,NA,seagrass_cover
 Coleofasciculaceae,Coleofasciculales,urn:lsid:marinespecies.org:taxname:836365,NA,NA,Family,NA,seagrass_cover
-Amphoriscidae,Leucosolenida,urn:lsid:marinespecies.org:taxname:131613,NA,NA,Family,NA,seagrass_cover
-Syconidae,Leucosolenida,urn:lsid:marinespecies.org:taxname:1447711,NA,NA,Family,NA,seagrass_cover
-Clathrinidae,Clathrinida,urn:lsid:marinespecies.org:taxname:131619,NA,NA,Family,NA,seagrass_cover
-Darwinellidae,Dendroceratida,urn:lsid:marinespecies.org:taxname:131623,NA,NA,Family,NA,seagrass_cover
-Chalinidae,Haplosclerida,urn:lsid:marinespecies.org:taxname:131636,NA,NA,Family,NA,seagrass_cover
-Mycalidae,Poecilosclerida,urn:lsid:marinespecies.org:taxname:131649,NA,NA,Family,NA,seagrass_cover
-Tedaniidae,Poecilosclerida,urn:lsid:marinespecies.org:taxname:131659,NA,NA,Family,NA,seagrass_cover
-Hymerhabdiidae,Agelasida,urn:lsid:marinespecies.org:taxname:598619,NA,NA,Family,NA,seagrass_cover
-Astrophorina,Tetractinellida,urn:lsid:marinespecies.org:taxname:131602,NA,NA,Suborder,NA,seagrass_cover
-Biemnidae,Biemnida,urn:lsid:marinespecies.org:taxname:150266,NA,NA,Family,NA,seagrass_cover
-Clionaidae,Clionaida,urn:lsid:marinespecies.org:taxname:170417,NA,NA,Family,NA,seagrass_cover
-Halichondriidae,Suberitida,urn:lsid:marinespecies.org:taxname:131633,NA,NA,Family,NA,seagrass_cover
+Leucosolenida,Calcaronea,urn:lsid:marinespecies.org:taxname:131591,NA,NA,Order,NA,seagrass_cover
+Clathrinida,Calcinea,urn:lsid:marinespecies.org:taxname:131593,NA,NA,Order,NA,seagrass_cover
+Dendroceratida,Keratosa,urn:lsid:marinespecies.org:taxname:131594,NA,NA,Order,NA,seagrass_cover
+Haplosclerida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:131598,NA,NA,Order,NA,seagrass_cover
+Poecilosclerida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:131599,NA,NA,Order,NA,seagrass_cover
+Agelasida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:164813,NA,NA,Order,NA,seagrass_cover
+Tetractinellida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:597812,NA,NA,Order,NA,seagrass_cover
+Biemnida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:736911,NA,NA,Order,NA,seagrass_cover
+Clionaida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:845506,NA,NA,Order,NA,seagrass_cover
+Suberitida,Heteroscleromorpha,urn:lsid:marinespecies.org:taxname:845509,NA,NA,Order,NA,seagrass_cover
+Spirorbis,Spirorbini,urn:lsid:marinespecies.org:taxname:129642,NA,NA,Genus,NA,seagrass_cover
+Salmacina dysteri,Salmacina,urn:lsid:marinespecies.org:taxname:131038,NA,NA,Species,NA,seagrass_cover
+Salmacina huxleyi,Salmacina,urn:lsid:marinespecies.org:taxname:369269,NA,NA,Species,NA,seagrass_cover
+Hydroides,Serpulini,urn:lsid:marinespecies.org:taxname:129566,NA,NA,Genus,NA,seagrass_cover
+Spirobranchus,Ficopomatini,urn:lsid:marinespecies.org:taxname:129582,NA,NA,Genus,NA,seagrass_cover
+Bispira brunnea,Bispira,urn:lsid:marinespecies.org:taxname:421069,NA,NA,Species,NA,seagrass_cover
+Branchiomma nigromaculatum,Branchiomma,urn:lsid:marinespecies.org:taxname:209930,NA,NA,Species,NA,seagrass_cover
+Branchiomma bairdi,Branchiomma,urn:lsid:marinespecies.org:taxname:421070,NA,NA,Species,NA,seagrass_cover
+Parasabella aberrans,Parasabella,urn:lsid:marinespecies.org:taxname:530659,NA,NA,Species,NA,seagrass_cover
+Parasabella microphthalma,Parasabella,urn:lsid:marinespecies.org:taxname:530927,NA,NA,Species,NA,seagrass_cover
+Parasabella crassichaetae,Parasabella,urn:lsid:marinespecies.org:taxname:1299057,NA,NA,Species,NA,seagrass_cover
 Crisiidae,Articulina,urn:lsid:marinespecies.org:taxname:110806,NA,NA,Family,NA,seagrass_cover
 Buguloidea,Flustrina,urn:lsid:marinespecies.org:taxname:153582,NA,NA,Superfamily,NA,seagrass_cover
 Schizoporelloidea,Flustrina,urn:lsid:marinespecies.org:taxname:153661,NA,NA,Superfamily,NA,seagrass_cover
@@ -350,13 +340,6 @@ Symplegma rubra,Symplegma,urn:lsid:marinespecies.org:taxname:212500,NA,NA,Specie
 Symplegma brakenhielmi,Symplegma,urn:lsid:marinespecies.org:taxname:251435,NA,NA,Species,NA,seagrass_cover
 Balanoidea,Balanomorpha,urn:lsid:marinespecies.org:taxname:106041,NA,NA,Superfamily,NA,seagrass_cover
 Chthamaloidea,Balanomorpha,urn:lsid:marinespecies.org:taxname:106042,NA,NA,Superfamily,NA,seagrass_cover
-Spirorbis marioni,Spirorbis,urn:lsid:marinespecies.org:taxname:131229,NA,NA,Species,NA,seagrass_cover
-Hydroides dianthus,Hydroides,urn:lsid:marinespecies.org:taxname:131000,NA,NA,Species,NA,seagrass_cover
-Hydroides dirampha,Hydroides,urn:lsid:marinespecies.org:taxname:131001,NA,NA,Species,NA,seagrass_cover
-Hydroides elegans,Hydroides,urn:lsid:marinespecies.org:taxname:131002,NA,NA,Species,NA,seagrass_cover
-Hydroides sanctaecrucis,Hydroides,urn:lsid:marinespecies.org:taxname:333645,NA,NA,Species,NA,seagrass_cover
-Hydroides diramphus,Hydroides,urn:lsid:marinespecies.org:taxname:872636,NA,NA,Species,NA,seagrass_cover
-Spirobranchus triqueter,Spirobranchus,urn:lsid:marinespecies.org:taxname:555935,NA,NA,Species,NA,seagrass_cover
 Ulvophyceae,Chlorophytina,urn:lsid:marinespecies.org:taxname:146216,NA,NA,Class,NA,seagrass_cover
 Florideophyceae,Eurhodophytina,urn:lsid:marinespecies.org:taxname:368670,NA,NA,Class,NA,seagrass_cover
 Dictyotales,Dictyotophycidae,urn:lsid:marinespecies.org:taxname:839,NA,NA,Order,NA,seagrass_cover
@@ -365,21 +348,25 @@ Fucales,Fucophycidae,urn:lsid:marinespecies.org:taxname:844,NA,NA,Order,NA,seagr
 Geminocystaceae,Chroococcales,urn:lsid:marinespecies.org:taxname:1653525,NA,NA,Family,NA,seagrass_cover
 Microcoleaceae,Oscillatoriales,urn:lsid:marinespecies.org:taxname:836366,NA,NA,Family,NA,seagrass_cover
 Symploca,Coleofasciculaceae,urn:lsid:marinespecies.org:taxname:178510,NA,NA,Genus,NA,seagrass_cover
-Paraleucilla,Amphoriscidae,urn:lsid:marinespecies.org:taxname:164221,NA,NA,Genus,NA,seagrass_cover
-Sycon,Syconidae,urn:lsid:marinespecies.org:taxname:131723,NA,NA,Genus,NA,seagrass_cover
-Clathrina,Clathrinidae,urn:lsid:marinespecies.org:taxname:131729,NA,NA,Genus,NA,seagrass_cover
-Darwinella,Darwinellidae,urn:lsid:marinespecies.org:taxname:131740,NA,NA,Genus,NA,seagrass_cover
-Haliclona,Chalinidae,urn:lsid:marinespecies.org:taxname:131834,NA,NA,Genus,NA,seagrass_cover
-Mycale,Mycalidae,urn:lsid:marinespecies.org:taxname:131907,NA,NA,Genus,NA,seagrass_cover
-Tedania,Tedaniidae,urn:lsid:marinespecies.org:taxname:131974,NA,NA,Genus,NA,seagrass_cover
-Prosuberites,Hymerhabdiidae,urn:lsid:marinespecies.org:taxname:132068,NA,NA,Genus,NA,seagrass_cover
-Geodiidae,Astrophorina,urn:lsid:marinespecies.org:taxname:131664,NA,NA,Family,NA,seagrass_cover
-Theneidae,Astrophorina,urn:lsid:marinespecies.org:taxname:131666,NA,NA,Family,NA,seagrass_cover
-Biemna,Biemnidae,urn:lsid:marinespecies.org:taxname:131897,NA,NA,Genus,NA,seagrass_cover
-Cliona,Clionaidae,urn:lsid:marinespecies.org:taxname:132026,NA,NA,Genus,NA,seagrass_cover
-Ciocalypta,Halichondriidae,urn:lsid:marinespecies.org:taxname:131804,NA,NA,Genus,NA,seagrass_cover
-Halichondria,Halichondriidae,urn:lsid:marinespecies.org:taxname:131807,NA,NA,Genus,NA,seagrass_cover
-Hymeniacidon,Halichondriidae,urn:lsid:marinespecies.org:taxname:131808,NA,NA,Genus,NA,seagrass_cover
+Amphoriscidae,Leucosolenida,urn:lsid:marinespecies.org:taxname:131613,NA,NA,Family,NA,seagrass_cover
+Syconidae,Leucosolenida,urn:lsid:marinespecies.org:taxname:1447711,NA,NA,Family,NA,seagrass_cover
+Clathrinidae,Clathrinida,urn:lsid:marinespecies.org:taxname:131619,NA,NA,Family,NA,seagrass_cover
+Darwinellidae,Dendroceratida,urn:lsid:marinespecies.org:taxname:131623,NA,NA,Family,NA,seagrass_cover
+Chalinidae,Haplosclerida,urn:lsid:marinespecies.org:taxname:131636,NA,NA,Family,NA,seagrass_cover
+Mycalidae,Poecilosclerida,urn:lsid:marinespecies.org:taxname:131649,NA,NA,Family,NA,seagrass_cover
+Tedaniidae,Poecilosclerida,urn:lsid:marinespecies.org:taxname:131659,NA,NA,Family,NA,seagrass_cover
+Hymerhabdiidae,Agelasida,urn:lsid:marinespecies.org:taxname:598619,NA,NA,Family,NA,seagrass_cover
+Astrophorina,Tetractinellida,urn:lsid:marinespecies.org:taxname:131602,NA,NA,Suborder,NA,seagrass_cover
+Biemnidae,Biemnida,urn:lsid:marinespecies.org:taxname:150266,NA,NA,Family,NA,seagrass_cover
+Clionaidae,Clionaida,urn:lsid:marinespecies.org:taxname:170417,NA,NA,Family,NA,seagrass_cover
+Halichondriidae,Suberitida,urn:lsid:marinespecies.org:taxname:131633,NA,NA,Family,NA,seagrass_cover
+Spirorbis marioni,Spirorbis,urn:lsid:marinespecies.org:taxname:131229,NA,NA,Species,NA,seagrass_cover
+Hydroides dianthus,Hydroides,urn:lsid:marinespecies.org:taxname:131000,NA,NA,Species,NA,seagrass_cover
+Hydroides dirampha,Hydroides,urn:lsid:marinespecies.org:taxname:131001,NA,NA,Species,NA,seagrass_cover
+Hydroides elegans,Hydroides,urn:lsid:marinespecies.org:taxname:131002,NA,NA,Species,NA,seagrass_cover
+Hydroides sanctaecrucis,Hydroides,urn:lsid:marinespecies.org:taxname:333645,NA,NA,Species,NA,seagrass_cover
+Hydroides diramphus,Hydroides,urn:lsid:marinespecies.org:taxname:872636,NA,NA,Species,NA,seagrass_cover
+Spirobranchus triqueter,Spirobranchus,urn:lsid:marinespecies.org:taxname:555935,NA,NA,Species,NA,seagrass_cover
 Crisia,Crisiidae,urn:lsid:marinespecies.org:taxname:111032,NA,NA,Genus,NA,seagrass_cover
 Bugulidae,Buguloidea,urn:lsid:marinespecies.org:taxname:110731,NA,NA,Family,NA,seagrass_cover
 Candidae,Buguloidea,urn:lsid:marinespecies.org:taxname:110734,NA,NA,Family,NA,seagrass_cover
@@ -447,21 +434,21 @@ Sargassaceae,Fucales,urn:lsid:marinespecies.org:taxname:143725,NA,NA,Family,NA,s
 Cyanobacterium,Geminocystaceae,urn:lsid:marinespecies.org:taxname:573277,NA,NA,Genus,NA,seagrass_cover
 Lyngbya,Microcoleaceae,urn:lsid:marinespecies.org:taxname:146538,NA,NA,Genus,NA,seagrass_cover
 Dapis,Microcoleaceae,urn:lsid:marinespecies.org:taxname:1660763,NA,NA,Genus,NA,seagrass_cover
-Paraleucilla magna,Paraleucilla,urn:lsid:marinespecies.org:taxname:362608,NA,NA,Species,NA,seagrass_cover
-Sycon ciliatum,Sycon,urn:lsid:marinespecies.org:taxname:132251,NA,NA,Species,NA,seagrass_cover
-Darwinella rosacea,Darwinella,urn:lsid:marinespecies.org:taxname:164872,NA,NA,Species,NA,seagrass_cover
-Haliclona tubulifera,Haliclona,urn:lsid:marinespecies.org:taxname:166490,NA,NA,Species,NA,seagrass_cover
-Haliclona implexiformis,Haliclona,urn:lsid:marinespecies.org:taxname:345570,NA,NA,Species,NA,seagrass_cover
-Mycale (Carmia),Mycale,urn:lsid:marinespecies.org:taxname:168568,NA,NA,Subgenus,NA,seagrass_cover
-Mycale microsigmatosa,Mycale,urn:lsid:marinespecies.org:taxname:192555,NA,NA,Species,NA,seagrass_cover
-Mycale senegalensis,Mycale,urn:lsid:marinespecies.org:taxname:192581,NA,NA,Species,NA,seagrass_cover
-Tedania (Tedania),Tedania,urn:lsid:marinespecies.org:taxname:169545,NA,NA,Subgenus,NA,seagrass_cover
-Tedania ignis,Tedania,urn:lsid:marinespecies.org:taxname:404078,NA,NA,Species,NA,seagrass_cover
-Prosuberites longispinus,Prosuberites,urn:lsid:marinespecies.org:taxname:134252,NA,NA,Species,NA,seagrass_cover
-Geodiinae,Geodiidae,urn:lsid:marinespecies.org:taxname:597252,NA,NA,Subfamily,NA,seagrass_cover
-Dorvillia,Theneidae,urn:lsid:marinespecies.org:taxname:184684,NA,NA,Genus,NA,seagrass_cover
-Biemna caribea,Biemna,urn:lsid:marinespecies.org:taxname:168252,NA,NA,Species,NA,seagrass_cover
-Hymeniacidon heliophila,Hymeniacidon,urn:lsid:marinespecies.org:taxname:132652,NA,NA,Species,NA,seagrass_cover
+Paraleucilla,Amphoriscidae,urn:lsid:marinespecies.org:taxname:164221,NA,NA,Genus,NA,seagrass_cover
+Sycon,Syconidae,urn:lsid:marinespecies.org:taxname:131723,NA,NA,Genus,NA,seagrass_cover
+Clathrina,Clathrinidae,urn:lsid:marinespecies.org:taxname:131729,NA,NA,Genus,NA,seagrass_cover
+Darwinella,Darwinellidae,urn:lsid:marinespecies.org:taxname:131740,NA,NA,Genus,NA,seagrass_cover
+Haliclona,Chalinidae,urn:lsid:marinespecies.org:taxname:131834,NA,NA,Genus,NA,seagrass_cover
+Mycale,Mycalidae,urn:lsid:marinespecies.org:taxname:131907,NA,NA,Genus,NA,seagrass_cover
+Tedania,Tedaniidae,urn:lsid:marinespecies.org:taxname:131974,NA,NA,Genus,NA,seagrass_cover
+Prosuberites,Hymerhabdiidae,urn:lsid:marinespecies.org:taxname:132068,NA,NA,Genus,NA,seagrass_cover
+Geodiidae,Astrophorina,urn:lsid:marinespecies.org:taxname:131664,NA,NA,Family,NA,seagrass_cover
+Theneidae,Astrophorina,urn:lsid:marinespecies.org:taxname:131666,NA,NA,Family,NA,seagrass_cover
+Biemna,Biemnidae,urn:lsid:marinespecies.org:taxname:131897,NA,NA,Genus,NA,seagrass_cover
+Cliona,Clionaidae,urn:lsid:marinespecies.org:taxname:132026,NA,NA,Genus,NA,seagrass_cover
+Ciocalypta,Halichondriidae,urn:lsid:marinespecies.org:taxname:131804,NA,NA,Genus,NA,seagrass_cover
+Halichondria,Halichondriidae,urn:lsid:marinespecies.org:taxname:131807,NA,NA,Genus,NA,seagrass_cover
+Hymeniacidon,Halichondriidae,urn:lsid:marinespecies.org:taxname:131808,NA,NA,Genus,NA,seagrass_cover
 Crisia eburnea,Crisia,urn:lsid:marinespecies.org:taxname:111696,NA,NA,Species,NA,seagrass_cover
 Crisia noronhai,Crisia,urn:lsid:marinespecies.org:taxname:1668879,NA,NA,Species,NA,seagrass_cover
 Bugula,Bugulidae,urn:lsid:marinespecies.org:taxname:110839,NA,NA,Genus,NA,seagrass_cover
@@ -577,8 +564,21 @@ Cystoseira,Sargassaceae,urn:lsid:marinespecies.org:taxname:144126,NA,NA,Genus,NA
 Sargassum,Sargassaceae,urn:lsid:marinespecies.org:taxname:144132,NA,NA,Genus,NA,seagrass_cover
 Turbinaria,Sargassaceae,urn:lsid:marinespecies.org:taxname:206630,NA,NA,Genus,NA,seagrass_cover
 Dapis pleousa,Dapis,urn:lsid:marinespecies.org:taxname:1660764,NA,NA,Species,NA,seagrass_cover
-Mycale (Carmia) microsigmatosa,Mycale (Carmia),urn:lsid:marinespecies.org:taxname:168590,NA,NA,Species,NA,seagrass_cover
-Geodia,Geodiinae,urn:lsid:marinespecies.org:taxname:132005,NA,NA,Genus,NA,seagrass_cover
+Paraleucilla magna,Paraleucilla,urn:lsid:marinespecies.org:taxname:362608,NA,NA,Species,NA,seagrass_cover
+Sycon ciliatum,Sycon,urn:lsid:marinespecies.org:taxname:132251,NA,NA,Species,NA,seagrass_cover
+Darwinella rosacea,Darwinella,urn:lsid:marinespecies.org:taxname:164872,NA,NA,Species,NA,seagrass_cover
+Haliclona tubulifera,Haliclona,urn:lsid:marinespecies.org:taxname:166490,NA,NA,Species,NA,seagrass_cover
+Haliclona implexiformis,Haliclona,urn:lsid:marinespecies.org:taxname:345570,NA,NA,Species,NA,seagrass_cover
+Mycale (Carmia),Mycale,urn:lsid:marinespecies.org:taxname:168568,NA,NA,Subgenus,NA,seagrass_cover
+Mycale microsigmatosa,Mycale,urn:lsid:marinespecies.org:taxname:192555,NA,NA,Species,NA,seagrass_cover
+Mycale senegalensis,Mycale,urn:lsid:marinespecies.org:taxname:192581,NA,NA,Species,NA,seagrass_cover
+Tedania (Tedania),Tedania,urn:lsid:marinespecies.org:taxname:169545,NA,NA,Subgenus,NA,seagrass_cover
+Tedania ignis,Tedania,urn:lsid:marinespecies.org:taxname:404078,NA,NA,Species,NA,seagrass_cover
+Prosuberites longispinus,Prosuberites,urn:lsid:marinespecies.org:taxname:134252,NA,NA,Species,NA,seagrass_cover
+Geodiinae,Geodiidae,urn:lsid:marinespecies.org:taxname:597252,NA,NA,Subfamily,NA,seagrass_cover
+Dorvillia,Theneidae,urn:lsid:marinespecies.org:taxname:184684,NA,NA,Genus,NA,seagrass_cover
+Biemna caribea,Biemna,urn:lsid:marinespecies.org:taxname:168252,NA,NA,Species,NA,seagrass_cover
+Hymeniacidon heliophila,Hymeniacidon,urn:lsid:marinespecies.org:taxname:132652,NA,NA,Species,NA,seagrass_cover
 Bugula neritina,Bugula,urn:lsid:marinespecies.org:taxname:111158,NA,NA,Species,NA,seagrass_cover
 Bugula stolonifera,Bugula,urn:lsid:marinespecies.org:taxname:111164,NA,NA,Species,NA,seagrass_cover
 Caulibugula armata,Caulibugula,urn:lsid:marinespecies.org:taxname:448282,NA,NA,Species,NA,seagrass_cover
@@ -672,6 +672,8 @@ Ectocarpus siliculosus,Ectocarpus,urn:lsid:marinespecies.org:taxname:145410,NA,N
 Colpomenia,Hydroclathreae,urn:lsid:marinespecies.org:taxname:144253,NA,NA,Genus,NA,seagrass_cover
 Hydroclathrus,Hydroclathreae,urn:lsid:marinespecies.org:taxname:144255,NA,NA,Genus,NA,seagrass_cover
 Fucus serratus,Fucus,urn:lsid:marinespecies.org:taxname:145546,NA,NA,Species,NA,seagrass_cover
+Mycale (Carmia) microsigmatosa,Mycale (Carmia),urn:lsid:marinespecies.org:taxname:168590,NA,NA,Species,NA,seagrass_cover
+Geodia,Geodiinae,urn:lsid:marinespecies.org:taxname:132005,NA,NA,Genus,NA,seagrass_cover
 Balanus trigonus,Balanus,urn:lsid:marinespecies.org:taxname:106223,NA,NA,Species,NA,seagrass_cover
 Megabalanus tintinnabulum,Megabalanus,urn:lsid:marinespecies.org:taxname:106225,NA,NA,Species,NA,seagrass_cover
 Megabalanus coccopoma,Megabalanus,urn:lsid:marinespecies.org:taxname:149682,NA,NA,Species,NA,seagrass_cover
