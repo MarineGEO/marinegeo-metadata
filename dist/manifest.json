@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:30:36Z",
+  "generated_at": "2026-12-29T16:24:08Z",
   "generator": "R/generate-metadata-dist.R",
   "bundles": {
     "qc-metadata": {
@@ -239,11 +239,11 @@
     },
     "taxonomy": {
       "path": "dist/taxonomy.json",
-      "sha256": "d76d782ffc361f645bd72731fc7c6ad2cd906ae263b4da8841fe8ec81f8fcf36",
-      "bytes": 1853763,
+      "sha256": "6f80a538997c86dd5453176394059517ddd0366f218fe6d540cdf996affc55d1",
+      "bytes": 1853677,
       "tables": {
         "observation_lookup": {
-          "rows": 1731,
+          "rows": 1730,
           "columns": [
             {
               "name": "scientific_name",
@@ -394,7 +394,7 @@
     "taxonomy-and-functional-groups/nested-labelsets/reef_life_survey.csv": "6cd224c480fe6ebced57093722c353881f4fd953f2b1e9b3b40b9ffec49c56b5",
     "taxonomy-and-functional-groups/nested-labelsets/seagrass_cover.csv": "c40314e341ee70351b853d03573bb32a3cede3c8ed4c77705d98a23d8e5a8684",
     "taxonomy-and-functional-groups/nested-labelsets/vegetation.csv": "26c12e36a3f1f884340d6ad2ed500724a6300199f8f06ded20493881d59aa3f2",
-    "taxonomy-and-functional-groups/observation-lookup/marinegeo_observation_ids.csv": "4839436ff12a7fc9252c710ce2ae05ce47498807573f5591263892b6e5640a32",
+    "taxonomy-and-functional-groups/observation-lookup/marinegeo_observation_ids.csv": "2a5037a9c775a233caa85a8538bade6e99c81c83d970e7d33b7e74b77e2c4bcc",
     "taxonomy-and-functional-groups/taxonomic-lookup/marinegeo_taxonomic_lookup.csv": "448863d9a22aeb30c37bb3ed847c8065129351313206ed8bf0b6338e743941ad",
     "marinegeo_data_index.csv": "98ae6b2e6a90e4c6a5f25e3e157eb13baee6283de7f268402a0a62e71e64a9fe"
   }
