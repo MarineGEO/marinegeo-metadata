@@ -14,6 +14,7 @@ epibiont_dry_mass_g,Epibiont dry mass,The dry mass of epibiont material,g
 epifauna_count,Epifauna count,,individuals
 epifauna_notes,Epifauna notes,,
 flowers_present,Flowers present,The presence or absence of flowers on shoots within the density quadrat.,
+functional_group_seagrass_cover,Group,"Organism group from the MarineGEO seagrass cover labelset: Seagrass, Algae, or Sessile invertebrates. Blank when no species was observed or the name is not placed in the labelset.",
 grazing_scars_present,Grazing scars present,The presence or absence of grazing scars on the seagrass shoot. ,
 initial_scientific_name,Initial scientific name,Scientific name as recorded in the source data. May use open nomenclature (e.g. sp. or spp.); an outdated synonym; genus or higher classification; or a functional group when the organism could not be identified to species.,
 leaf_length_mm,Leaf length,The length of the seagrass leaf in millimeters,mm

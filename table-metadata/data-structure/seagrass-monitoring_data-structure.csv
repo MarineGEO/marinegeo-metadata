@@ -167,6 +167,7 @@ Seagrass Monitoring,seagrass-cover-L3,sample_collection_date,DATE,fail,TRUE,samp
 Seagrass Monitoring,seagrass-cover-L3,initial_scientific_name,STRING,fail,TRUE,initial_scientific_name
 Seagrass Monitoring,seagrass-cover-L3,scientific_name,STRING,fail,,scientific_name_standardized
 Seagrass Monitoring,seagrass-cover-L3,scientific_id,STRING,warn,,scientific_id
+Seagrass Monitoring,seagrass-cover-L3,group,STRING,allow,,functional_group_seagrass_cover
 Seagrass Monitoring,seagrass-cover-L3,cover_method,STRING,warn,,cover_method
 Seagrass Monitoring,seagrass-cover-L3,point_count,INT,allow,,point_count_seagrass_cover
 Seagrass Monitoring,seagrass-cover-L3,points_in_quadrat,INT,allow,,points_in_quadrat_seagrass_cover
