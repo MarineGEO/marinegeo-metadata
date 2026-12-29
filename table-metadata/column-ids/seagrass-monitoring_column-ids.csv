@@ -14,7 +14,9 @@ epibiont_dry_mass_g,Epibiont dry mass,The dry mass of epibiont material,g
 epifauna_count,Epifauna count,,individuals
 epifauna_notes,Epifauna notes,,
 flowers_present,Flowers present,The presence or absence of flowers on shoots within the density quadrat.,
+functional_group_seagrass_cover,Group,"Organism group from the MarineGEO seagrass cover labelset: Seagrass, Algae, or Sessile invertebrates. Blank when no species was observed or the name is not placed in the labelset.",
 grazing_scars_present,Grazing scars present,The presence or absence of grazing scars on the seagrass shoot. ,
+initial_scientific_name,Initial scientific name,Scientific name as recorded in the source data. May use open nomenclature (e.g. sp. or spp.); an outdated synonym; genus or higher classification; or a functional group when the organism could not be identified to species.,
 leaf_length_mm,Leaf length,The length of the seagrass leaf in millimeters,mm
 leaf_measurement_notes,Leaf measurement notes,,
 leaf_rank,Leaf rank,The age rank of the leaf; innermost/youngest =1; next = 2; etc.,
@@ -35,6 +37,7 @@ sample_data_notes,Sample data notes,,
 sample_dry_mass_g,Sample dry mass,,g
 scientific_name_seagrass_cover,Scientific name,Scientific name using standard scientific nomenclature. If the species cannot be identified to species; genus or higher classification or a functional group may be provided.,
 scientific_name_seagrass_only,Scientific name,Scientific name using standard scientific nomenclature. If the species cannot be identified to species; genus or higher classification or a functional group may be provided.,
+scientific_name_standardized,Scientific name,Accepted scientific name for scientific_id from the World Register of Marine Species (WoRMS) via the MarineGEO taxonomic lookup. Where scientific_id is missing or is not a WoRMS ID (e.g. functional groups) the initial scientific name is repeated.,
 sediment_type,Sediment type,The type of sediment: mixed; sand; mud; shell; rock,
 sheath_and_epibiont_notes,Sheath and epibiont notes,,
 sheath_length_mm,Sheath length,The length of the sheath measured for the sample,mm

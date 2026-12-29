@@ -22,6 +22,9 @@ dwc_policy,IPT monitoring - EOV
 dwc_policy,public
 flowers_present,FALSE
 flowers_present,TRUE
+functional_group_seagrass_cover,Algae
+functional_group_seagrass_cover,Seagrass
+functional_group_seagrass_cover,Sessile invertebrates
 grazing_scars_present,FALSE
 grazing_scars_present,TRUE
 pub_policy,embargo

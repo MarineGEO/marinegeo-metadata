@@ -164,8 +164,10 @@ Seagrass Monitoring,seagrass-cover-L3,site_name,STRING,fail,,site_name_marinegeo
 Seagrass Monitoring,seagrass-cover-L3,transect,TINYINT,fail,TRUE,transect
 Seagrass Monitoring,seagrass-cover-L3,quadrat,INT,fail,TRUE,quadrat_in_transect_50m
 Seagrass Monitoring,seagrass-cover-L3,sample_collection_date,DATE,fail,TRUE,sample_collection_date
-Seagrass Monitoring,seagrass-cover-L3,scientific_name,STRING,fail,TRUE,scientific_name_seagrass_cover
+Seagrass Monitoring,seagrass-cover-L3,initial_scientific_name,STRING,fail,TRUE,initial_scientific_name
+Seagrass Monitoring,seagrass-cover-L3,scientific_name,STRING,fail,,scientific_name_standardized
 Seagrass Monitoring,seagrass-cover-L3,scientific_id,STRING,warn,,scientific_id
+Seagrass Monitoring,seagrass-cover-L3,group,STRING,allow,,functional_group_seagrass_cover
 Seagrass Monitoring,seagrass-cover-L3,cover_method,STRING,warn,,cover_method
 Seagrass Monitoring,seagrass-cover-L3,point_count,INT,allow,,point_count_seagrass_cover
 Seagrass Monitoring,seagrass-cover-L3,points_in_quadrat,INT,allow,,points_in_quadrat_seagrass_cover
@@ -188,7 +190,8 @@ Seagrass Monitoring,seagrass-density-L3,site_name,STRING,fail,,site_name_marineg
 Seagrass Monitoring,seagrass-density-L3,transect,TINYINT,fail,TRUE,transect
 Seagrass Monitoring,seagrass-density-L3,quadrat,INT,fail,TRUE,quadrat_in_transect_50m
 Seagrass Monitoring,seagrass-density-L3,sample_collection_date,DATE,fail,TRUE,sample_collection_date
-Seagrass Monitoring,seagrass-density-L3,scientific_name,STRING,fail,TRUE,scientific_name_seagrass_only
+Seagrass Monitoring,seagrass-density-L3,initial_scientific_name,STRING,fail,TRUE,initial_scientific_name
+Seagrass Monitoring,seagrass-density-L3,scientific_name,STRING,fail,,scientific_name_standardized
 Seagrass Monitoring,seagrass-density-L3,scientific_id,STRING,warn,,scientific_id
 Seagrass Monitoring,seagrass-density-L3,shoot_count,INT,warn,,shoot_count
 Seagrass Monitoring,seagrass-density-L3,flowers_present,BOOL,allow,,flowers_present
@@ -209,7 +212,8 @@ Seagrass Monitoring,seagrass-shoot-metrics-L3,site_name,STRING,fail,,site_name_m
 Seagrass Monitoring,seagrass-shoot-metrics-L3,transect,TINYINT,fail,TRUE,transect
 Seagrass Monitoring,seagrass-shoot-metrics-L3,quadrat,INT,fail,TRUE,quadrat_in_transect_50m
 Seagrass Monitoring,seagrass-shoot-metrics-L3,sample_collection_date,DATE,fail,TRUE,sample_collection_date
-Seagrass Monitoring,seagrass-shoot-metrics-L3,scientific_name,STRING,fail,TRUE,scientific_name_seagrass_only
+Seagrass Monitoring,seagrass-shoot-metrics-L3,initial_scientific_name,STRING,fail,TRUE,initial_scientific_name
+Seagrass Monitoring,seagrass-shoot-metrics-L3,scientific_name,STRING,fail,,scientific_name_standardized
 Seagrass Monitoring,seagrass-shoot-metrics-L3,scientific_id,STRING,warn,,scientific_id
 Seagrass Monitoring,seagrass-shoot-metrics-L3,sheath_length_mm,DOUBLE,warn,,sheath_length_mm
 Seagrass Monitoring,seagrass-shoot-metrics-L3,median_leaf_length_mm,DOUBLE,warn,,median_leaf_length_mm
@@ -232,7 +236,8 @@ Seagrass Monitoring,seagrass-leaf-metrics-L3,site_name,STRING,fail,,site_name_ma
 Seagrass Monitoring,seagrass-leaf-metrics-L3,transect,TINYINT,fail,TRUE,transect
 Seagrass Monitoring,seagrass-leaf-metrics-L3,quadrat,INT,fail,TRUE,quadrat_in_transect_50m
 Seagrass Monitoring,seagrass-leaf-metrics-L3,sample_collection_date,DATE,fail,TRUE,sample_collection_date
-Seagrass Monitoring,seagrass-leaf-metrics-L3,scientific_name,STRING,fail,TRUE,scientific_name_seagrass_only
+Seagrass Monitoring,seagrass-leaf-metrics-L3,initial_scientific_name,STRING,fail,TRUE,initial_scientific_name
+Seagrass Monitoring,seagrass-leaf-metrics-L3,scientific_name,STRING,fail,,scientific_name_standardized
 Seagrass Monitoring,seagrass-leaf-metrics-L3,scientific_id,STRING,warn,,scientific_id
 Seagrass Monitoring,seagrass-leaf-metrics-L3,leaf_rank,INT,warn,TRUE,leaf_rank
 Seagrass Monitoring,seagrass-leaf-metrics-L3,leaf_length_mm,DOUBLE,warn,,leaf_length_mm
