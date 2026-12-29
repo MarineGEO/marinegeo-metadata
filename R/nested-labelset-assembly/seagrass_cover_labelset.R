@@ -112,38 +112,60 @@ filamentous_algae <- algae$AddChild("Filamentous Algae", scientific_id = "FUNCTI
 # at the rank that defines it; only groups present in the taxonomic lookup are
 # enrolled, so a group (e.g. Brachiopoda) joins automatically once its first
 # taxon is added to the lookup.
-sessile_invert_groups <- list(
-  Phylum = c("Porifera", "Bryozoa", "Brachiopoda", "Entoprocta"),
-  Subphylum = c("Anthozoa"), # Corals and anemones (Cnidaria). Scyphozoa (jellyfish) excluded.
-  Class = c("Hydrozoa", "Ascidiacea"), # Hydroids; sea squirts (not pelagic tunicates)
-  Subclass = c("Cirripedia"), # Barnacles
-  Family = c("Serpulidae", "Spirorbidae", "Sabellidae", "Sabellariidae", # Tube-building polychaetes
-             "Ostreidae", "Isognomonidae", "Mytilidae", # Attached bivalves
-             "Vermetidae"), # Worm snails
-  Genus = c("Crepidula") # Slipper snails
-)
 
-sessile_ranks <- intersect(names(sessile_invert_groups), names(classifications_df))
+# Taxa named in `groups` (a list of rank -> names) that are present in the
+# taxonomic lookup, in the order given.
+present_taxa <- function(groups){
+  ranks <- intersect(names(groups), names(classifications_df))
+  imap(groups[ranks], function(group_names, rank){
+    intersect(group_names, classifications_df[[rank]])
+  }) %>%
+    unlist(use.names = FALSE)
+}
 
-sessile_inverts_wide <- classifications_df %>%
-  filter(reduce(sessile_ranks, function(matched, rank){
-    matched | classifications_df[[rank]] %in% sessile_invert_groups[[rank]]
-  }, .init = FALSE))
+add_taxa <- function(parent, ids){
+  lapply(ids, function(x){
+    new_node <- Clone(FindNode(taxa_tree, x))
+    parent$AddChildNode(new_node)
+  })
+}
 
 sessile_inverts <- seagrass_cover$AddChild("Sessile invertebrates",
                                            scientific_id = "FUNCTIONAL:SESSILE_INVERTEBRATES",
                                            type = "primary",
                                            definition = "Invertebrates that live permanently attached to the substrate or to other organisms, including tube-dwelling polychaetes.")
 
-ids <- imap(sessile_invert_groups, function(group_names, rank){
-  intersect(group_names, sessile_inverts_wide[[rank]])
-}) %>%
-  unlist(use.names = FALSE)
+### Sponges ####
 
-lapply(ids, function(x){
-  new_node <- Clone(FindNode(taxa_tree, x))
-  sessile_inverts$AddChildNode(new_node)
-})
+# Same ID as the fouling tree's "sponges" group (observation labels "sponge", "spg")
+sponges <- sessile_inverts$AddChild("Sponges",
+                                    scientific_id = "FUNCTIONAL:SPONGE",
+                                    definition = "Sponges (phylum Porifera).")
+
+add_taxa(sponges, present_taxa(list(Phylum = c("Porifera"))))
+
+### Tube worms ####
+
+# Observation label "tube worms"
+tube_worms <- sessile_inverts$AddChild("Tube worms",
+                                       scientific_id = "FUNCTIONAL:TUBE_WORMS",
+                                       definition = "Tube-building polychaetes.")
+
+add_taxa(tube_worms, present_taxa(list(
+  Family = c("Serpulidae", "Spirorbidae", "Sabellidae", "Sabellariidae")
+)))
+
+### Other sessile invertebrates ####
+
+add_taxa(sessile_inverts, present_taxa(list(
+  Phylum = c("Bryozoa", "Brachiopoda", "Entoprocta"),
+  Subphylum = c("Anthozoa"), # Corals and anemones (Cnidaria). Scyphozoa (jellyfish) excluded.
+  Class = c("Hydrozoa", "Ascidiacea"), # Hydroids; sea squirts (not pelagic tunicates)
+  Subclass = c("Cirripedia"), # Barnacles
+  Family = c("Ostreidae", "Isognomonidae", "Mytilidae", # Attached bivalves
+             "Vermetidae"), # Worm snails
+  Genus = c("Crepidula") # Slipper snails
+)))
 
 # No species observed ####
 

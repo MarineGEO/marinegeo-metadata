@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T01:32:05Z",
+  "generated_at": "2026-12-29T15:30:36Z",
   "generator": "R/generate-metadata-dist.R",
   "bundles": {
     "qc-metadata": {
@@ -239,8 +239,8 @@
     },
     "taxonomy": {
       "path": "dist/taxonomy.json",
-      "sha256": "2fe25d101a24b49d16d2bc6c0011dcea687568597420717364cd8c79d8503fef",
-      "bytes": 1853432,
+      "sha256": "d76d782ffc361f645bd72731fc7c6ad2cd906ae263b4da8841fe8ec81f8fcf36",
+      "bytes": 1853763,
       "tables": {
         "observation_lookup": {
           "rows": 1731,
@@ -281,7 +281,7 @@
           ]
         },
         "nested_labelsets": {
-          "rows": 5890,
+          "rows": 5892,
           "columns": [
             {
               "name": "from",
@@ -392,7 +392,7 @@
     "taxonomy-and-functional-groups/nested-labelsets/oyster_composition.csv": "d3741ee45d0539aa7c3a1ef4f44aafb0731926ebf8fb2257d5a9c804446b4d18",
     "taxonomy-and-functional-groups/nested-labelsets/oyster_density.csv": "cae70ce5b6725f8fb4ff23d0f19a85aec8d054934ce09b27d85d2af628c0829f",
     "taxonomy-and-functional-groups/nested-labelsets/reef_life_survey.csv": "6cd224c480fe6ebced57093722c353881f4fd953f2b1e9b3b40b9ffec49c56b5",
-    "taxonomy-and-functional-groups/nested-labelsets/seagrass_cover.csv": "58575ae57b6d1e9cbd526226d0fbe6516b2fcd1b40dedf5582c6cb8f48dace85",
+    "taxonomy-and-functional-groups/nested-labelsets/seagrass_cover.csv": "c40314e341ee70351b853d03573bb32a3cede3c8ed4c77705d98a23d8e5a8684",
     "taxonomy-and-functional-groups/nested-labelsets/vegetation.csv": "26c12e36a3f1f884340d6ad2ed500724a6300199f8f06ded20493881d59aa3f2",
     "taxonomy-and-functional-groups/observation-lookup/marinegeo_observation_ids.csv": "4839436ff12a7fc9252c710ce2ae05ce47498807573f5591263892b6e5640a32",
     "taxonomy-and-functional-groups/taxonomic-lookup/marinegeo_taxonomic_lookup.csv": "448863d9a22aeb30c37bb3ed847c8065129351313206ed8bf0b6338e743941ad",
