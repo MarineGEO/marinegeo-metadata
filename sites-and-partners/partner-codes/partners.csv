@@ -5,11 +5,11 @@ AUS-PRB,AUS-PRB Project Partner,NA,project
 AUS-SEQ,AUS-SEQ Project Partner,NA,project
 AUS-USC,AUS-USC Project Partner,NA,project
 BLZ-CBC,"Carrie Bow Cay, Belize",Carrie Bow Cay field station Belize,observatory
-BRA-SSC,São Sebastião Channel,CEBIMAR,observatory
+BRA-SSC,"São Sebastião Channel, Brazil",CEBIMAR,observatory
 CAN-BCC,"British Columbia, Canada",Hakai Institute,observatory
 CAN-SLR,"St. Lawrence River, Canada",,observatory
-CHI-HKG,Hong Kong,Hong Kong University,observatory
-CHL-CQB,CHL-CQB Project Partner,Universidad Catolica del Norte,project
+CHI-HKG,"Hong Kong, China",Hong Kong University,observatory
+CHL-CQB,"Puerto Aldea, Chile",Universidad Catolica del Norte,project
 FIN-GOF,FIN-GOF Project Partner,NA,project
 FRA-SUD,FRA-SUD Project Partner,NA,project
 HRV-ZAD,HRV-ZAD Project Partner,NA,project
@@ -41,8 +41,8 @@ USA-MIA,"Miami-Dade, USA",,observatory
 USA-NCC,USA-NCC Project Partner,NA,project
 USA-NCT,USA-NCT Project Partner,NA,project
 USA-ORC,USA-ORC Project Partner,NA,project
-USA-SFB,San Francisco Bay,NA,observatory
-USA-TXS,"Gulf Coast, Texas, USA",Texas A&M University Corpus Christi,observatory
+USA-SFB,"San Francisco Bay, USA",NA,observatory
+USA-TXS,"Gulf Coast, USA",Texas A&M University Corpus Christi,observatory
 USA-VAS,USA-VAS Project Partner,NA,project
 USA-VAY,"Lower Chesapeake Bay, USA",Virginia Institute of Marine Sceince,observatory
 USA-WAR,USA-WAR Project Partner,NA,project
@@ -66,9 +66,9 @@ USA-CHC,USA-CHC,,project
 CAN-PEI,CAN-PEI,,project
 USA-SGI,USA-SGI,,project
 USA-HTR,USA-HTR,,project
-PRI-PAR,PRI-PAR,,project
+PRI-PAR,"La Parguera, Puerto Rico",Magueyes Marine Station,project
 URY-ROC,URY-ROC,,project
-USA-KEN,USA-KEN,,project
+USA-KEN,"Kachemak Bay, USA",Kasitsna Bay Lab,project
 USA-ORE,USA-ORE,,project
 GBR-SCT,"Loch Craignish, Scotland",SAMS,
 USA-CHS,"Charleston, USA",College of Charleston,

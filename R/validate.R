@@ -1265,9 +1265,9 @@ tryCatch(
     got <- marinegeo.utils::utl_mg_assign_functional_groups(
       "vegetation",
       groups,
-      c("Zostera marina", "unidentified macroalgae")
+      c("Zostera marina", "Ulva lactuca")
     )
-    if (all(got == groups)) {
+    if (identical(as.character(got), groups)) {
       message("  seagrass functional group test: passed")
     } else {
       fail(
@@ -1348,5 +1348,6 @@ if (length(failures) > 0) {
   for (f in failures) {
     message("  - ", f)
   }
+  quit(save = "no", status = 1)
 }
 message("== all checks passed ==")
