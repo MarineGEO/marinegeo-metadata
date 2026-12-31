@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:34:09Z",
+  "generated_at": "2026-12-31T14:51:21Z",
   "generator": "R/generate-metadata-dist.R",
   "bundles": {
     "qc-metadata": {
@@ -145,8 +145,8 @@
     },
     "sites": {
       "path": "dist/sites.json",
-      "sha256": "d560da546d83fc1f13b2637213f40437d61237d2c77a871189721e150636277d",
-      "bytes": 54995,
+      "sha256": "5570067c21daf9b75009f0717e31df15fa5fe7010522acf972eac64abd0e45a0",
+      "bytes": 55066,
       "tables": {
         "partner_codes": {
           "rows": 73,
@@ -363,7 +363,7 @@
     "table-metadata/numeric-ranges/oyster-reef-monitoring_numeric-ranges.csv": "8891db027a577bd93bdd0f3903d70289d6e028309edc3d08b6dccd682050d502",
     "table-metadata/numeric-ranges/reef-life-survey_numeric-ranges.csv": "16966871e3171c6e7033688ba8b92abd14bb438f6cb99ad70734da2be99e4c1b",
     "table-metadata/numeric-ranges/seagrass-monitoring_numeric-ranges.csv": "8ca11c25f73bbfe30967d1238e44bf2283fd4ec30812fc977e8e1779ce6df6d8",
-    "sites-and-partners/partner-codes/partners.csv": "a58966a09845fa2faabf2adc97bb76576e00af54aece5ada6fd615c27da255ac",
+    "sites-and-partners/partner-codes/partners.csv": "edee42ea08402a1c35fdd386c32ad49a5e86966a0a19063dfca9b4fe006029fa",
     "sites-and-partners/site-names/3M_partners_locations.csv": "003b4036590893d2e65588527b2d51ae752cd83290c9be5f83cb697c04602fc9",
     "sites-and-partners/site-names/BLZ-CBC_locations.csv": "e01aafd9115be9ad1be19c5d2371c49182891120c2979394f4988cba067efa07",
     "sites-and-partners/site-names/BRA-SSC_locations.csv": "1f8de1e16efa63229c76425b28f13d661cc8fa0d4c8cc70fa99dbcb5b5ca493f",
