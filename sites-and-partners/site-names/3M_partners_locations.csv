@@ -1,7 +1,7 @@
 partner_code,site_code,site_name,country,habitat,latitude,longitude
-PRI-PAR,BFS-001,Bahia Fosforescénte Seagrass,PRI,seagrass,NA,NA
-PRI-PAR,PPS-001,Playa Papayo Seagrass,PRI,seagrass,NA,NA
-PRI-PAR,CCS-001,Cayo Collado Seagrass,PRI,seagrass,NA,NA
+PRI-PAR,BFS-001,Bahia Fosforescénte Seagrass,PRI,seagrass,17.97040,-67.01461
+PRI-PAR,PPS-001,Playa Papayo Seagrass,PRI,seagrass,17.96770,-67.02278
+PRI-PAR,CCS-001,Cayo Collado Seagrass,PRI,seagrass,17.95364,-67.07933
 URY-ROC,LRS-001,Laguna De Rocha Seagrass,URY,seagrass,NA,NA
-USA-KEN,MBS-001,Mud Bay Seagrass,USA,seagrass,NA,NA
+USA-KEN,MBS-001,Mud Bay Seagrass,USA,seagrass,59.61412,-151.44006
 USA-ORE,PMS-003,Portside Mudflats Seagrass,USA,seagrass,,
